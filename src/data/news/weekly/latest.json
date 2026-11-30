@@ -1,114 +1,109 @@
 {
-  "generatedAt": "2026-11-25T01:37:22.896Z",
-  "periodStart": "2026-11-16",
-  "periodEnd": "2026-11-22",
+  "generatedAt": "2026-11-30T01:38:31.486Z",
+  "periodStart": "2026-11-23",
+  "periodEnd": "2026-11-29",
   "model": "gpt-5.6-luna",
   "archiveDates": [
-    "2026-11-16",
-    "2026-11-17",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
   ],
-  "itemCount": 19,
-  "content": "# 本周信号\n\n本期覆盖 2026-11-16 至 2026-11-22 的七个公开归档日。技术信号集中在长上下文注意力、agent serving、kernel/编译路径、FlashInfer 与 TensorRT-LLM 的 serving 演进；同时覆盖联储公开材料、GPU 安全运营和国际风险。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain](https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/)讨论面向科学领域的 Nemotron 后训练；[NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/)记录 Vera Rubin 在 agentic inference 基准中的表现。归档未提供完整复现实验矩阵，因此不能外推到所有模型和集群。\n- 报道事实：[Co-Designing Sparse Attention for Efficient Long-Context Inference](https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/)把稀疏注意力与长上下文推理协同设计；[Keep the Agent Warm: How ATOM Serves AgentX Workloads on AMD Instinct MI355X GPUs](https://rocm.blogs.amd.com/software-tools-optimization/agentx-atom-serving/README.html)聚焦长历史、多次调用和中断式 agent serving。综合判断：上下文复用与 decode 交互性正在成为 serving 的核心约束，而不只是峰值 FLOPS。\n- 报道事实：[Keeping Agents Fast: High-Interactivity Decode with FlyDSL MonoKernels in vLLM](https://vllm.ai/blog/2026-11-18-flydsl-monokernels)讨论面向高交互 decode 的模型特定融合；归档中的版本条目摘要不足，不能补写未给出的能力边界。\n\n## 科技\n\n- 报道事实：[An AITER Pin Keyed by Kernel Text: Faster Glue Than the Inductor Default](https://rocm.blogs.amd.com/software-tools-optimization/inductor-aiter-conversion/README.html)关注编译图中小型 glue kernels 的缓存与替换；[FlashInfer on ROCm 10.1: The FlashInfer API with Automatic Kernel Routing](https://rocm.blogs.amd.com/artificial-intelligence/flashinfer-release3/README.html)记录 ROCm 上的 attention、MLA、RoPE、FP8 与路由能力推进。综合判断：kernel 选择与 serving API 的硬件适配正在从单算子优化扩展为运行时路由问题。\n- 报道事实：[v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0)条目列出 Rubin 预览、DeepSeek-V4、Kimi K3、Qwen3.5 与多节点 serving 支持；[Release v0.7.6rc1](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6rc1)条目包含 SM120 CuTe DSL backend、attention 与 Windows 构建相关变更。综合判断：框架版本对新 GPU、模型和多节点形态的跟进速度，已成为部署路线的一部分。\n- 报道事实：[Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo](https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/)把 RL rollout 的推理吞吐作为系统瓶颈；[Build Tool-Calling Parsers in Rust with AI Agents](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/)讨论流式工具调用解析。综合判断：推理基础设施需要同时处理 token 生成、工具边界和 rollout 调度，单一 decode 指标不足以描述体验。\n- 报道事实：[How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection/)记录针对 Java4Shell 的 WAF 规则与修复提醒。它不是 AI 专项新闻，但说明 serving 平台的运行时依赖与安全响应仍是基础设施可用性的组成部分。\n\n## 金融\n\n- 报道事实：[Minutes of the Federal Open Market Committee, October 27-28, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm)、[Federal Reserve Board issues enforcement action with former employee of First Security Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm)和[Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances](https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm)均为联储机构原文，分别涉及会议纪要、执法行动和银行储备管理调查。综合判断：这些材料可作为宏观金融与流动性观察，但归档没有提供 AI 基础设施资本开支或 GPU 采购的直接数据。\n- 报道事实：[v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0)的摘要涉及新硬件与模型支持；这只能说明软件栈适配节奏，不能据此推导芯片收入、交付周期或估值。\n\n## 国际形势\n\n- 报道事实：[Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño](https://news.un.org/feed/view/en/story/2026/11/1168834)记录海地安全、粮食与气候冲击；[Russia attacks Zelensky's hometown, Ukraine reaffirms wish to join NATO](https://www.france24.com/en/europe/20261121-russia-attacks-zelensky-s-hometown-ukraine-reaffirms-wish-to-join-nato)报道乌克兰遭袭及其 NATO 立场；[FBI national crime database suffers suspected breach: Reports](https://www.aljazeera.com/news/2026/11/21/fbi-national-crime-database-suffers-suspected-breach-reports?traffic_source=rss)记录美国执法数据库疑似遭入侵的报道。\n- 综合判断：国际安全、网络安全与人道危机都可能影响供应链、公共云和数据中心运营环境，但本期归档没有提供具体 AI Infra 中断、成本或迁移数据，证据不足以量化影响。\n- 报道事实：[Major anti-gang offensive in Haiti kills 34 suspected gang members](https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members)报道海地安全行动；这是区域局势信息，不应被改写成基础设施预测。\n\n## 跨板块观察\n\n- 综合判断：稀疏注意力、agent warm serving、MonoKernels、FlashInfer 路由和 TensorRT-LLM 的硬件适配共同指向“按工作负载选择执行路径”；需要继续观察这些优化是否在公开基准中带来稳定的尾延迟收益。\n- 综合判断：RL rollout、工具调用解析与安全规则表明 serving 的边界已从模型内核延伸到调度、协议和依赖治理；当前归档缺乏统一端到端指标，证据不足以比较不同栈的总拥有成本。\n- 综合判断：联储原文与国际新闻只能提供外部约束背景，尚不足以证明金融条件或地缘风险已经改变 AI 算力供给。\n\n## 下周观察清单\n\n- 关注稀疏注意力和 agent serving 是否给出可复现的长上下文、交互式 decode 与尾延迟数据：[Co-Designing Sparse Attention for Efficient Long-Context Inference](https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/)。\n- 跟踪 FlashInfer、TensorRT-LLM 与 vLLM 的新 GPU、FP8、MLA、路由和多节点支持是否进入稳定版本：[FlashInfer on ROCm 10.1: The FlashInfer API with Automatic Kernel Routing](https://rocm.blogs.amd.com/artificial-intelligence/flashinfer-release3/README.html)。\n- 继续观察 RL rollout 与 tool-calling parser 是否形成可测的系统级吞吐和错误率指标：[Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo](https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/)。\n- 关注联储后续原文、网络安全事件和区域冲突是否出现直接影响数据；当前证据不足：[Minutes of the Federal Open Market Committee, October 27-28, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm)。\n",
+  "itemCount": 18,
+  "content": "# 本周信号\n\n本期覆盖 2026-11-23 至 2026-11-29 的七个公开归档日。AI Infra 技术信号集中在 KV cache 分层、量化注意力、流水线并行、MoE 内核和 serving 框架版本；金融与国际材料用于补充外部约束。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)讨论在 AMD Instinct MI355X 上把 agent KV cache 放到 NVMe；摘要给出 Kimi-K3 的对比结果。综合判断：KV cache 的容量层级正在从显存扩展到更便宜的存储，但需要继续核对尾延迟、耐久性和故障恢复。\n- 报道事实：[vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)记录 vLLM 插件对 ERNIE 5.5 Flash Preview 的支持，并列出结构感知融合、FlashIndexer、W4A8 QAT 与 speculative decoding。\n- 报道事实：[How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/)关注在本地设备运行视频生成模型时的权重和中间数据显存约束；归档没有提供完整硬件兼容矩阵。\n\n## 科技\n\n- 报道事实：[How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/)针对 Blackwell 上的 NVFP4 attention 和寄存器复用；[Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL](https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html)讨论在 MI300 系列上实现 MXFP4 MoE 的软件路径。综合判断：低精度推理的瓶颈已深入到寄存器、权重格式和硬件代际适配。\n- 报道事实：[PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving](https://arxiv.org/abs/2611.34615v1)提出把流水线并行中的计算切片与通信粒度解耦；[Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts](https://arxiv.org/abs/2611.32975v1)研究用模型和编译产物估计 Roofline arithmetic intensity。综合判断：性能工程一方面要协调通信与交互式 decode，另一方面要更早获得可用的算术强度估计；当前归档不足以替代真实硬件 profiling。\n- 报道事实：[Release v0.7.6](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6)摘要列出 NVFP4、MXFP8 MoE、线性 attention、Mamba2、稀疏 MLA 和 token-sparse attention 等变更；[Patch release v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1)列出 vLLM 兼容性、分布式与模型修复。\n- 报道事实：[Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)把本地推理 benchmark 结果按 AMD Ryzen 与 Radeon 设备组织；[Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension](https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/)关注 GPU 加速分析。综合判断：从 kernel 级数据到设备级 benchmark，再到分析 workload，AI 基础设施的可观测范围在扩大，但跨平台比较仍需统一负载和测量方法。\n\n## 金融\n\n- 报道事实：[CNA Explains: Why are stock markets falling so sharply, and could this become another dotcom crash?](https://www.channelnewsasia.com/business/cna-explains-ai-stock-market-correction-dotcom-crash-6574601)记录美股和亚洲市场回调及市场担忧；[General insurance stress test highlights value of rehearsing crisis response and recovery](https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery)是英格兰银行关于保险压力测试和恢复演练的机构原文；[Philip R. Lane: Climate change and monetary policy](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf)是欧洲央行关于气候与货币政策的演讲材料。综合判断：本期可见的是风险定价和韧性议题，归档没有提供 AI 芯片订单、GPU 资本开支或数据中心融资的直接数据。\n\n## 国际形势\n\n- 报道事实：[Maritime trade stagnates amid geopolitical uncertainty](https://news.un.org/feed/view/en/story/2026/11/1168884)记录冲突与气候因素对海运贸易的影响；[Three days in the dark: How prepared are we for the lights to go out?](https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security)报道欧洲对网络攻击、基础设施故障和极端天气的韧性讨论。\n- 报道事实：[Taiwan mayoral candidate criticised by Beijing concedes defeat](https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze)记录台湾地方选举及其背后的两岸关注；[Solomon Islands signs security deal with Australia](https://www.aljazeera.com/news/2026/11/25/solomon-islands-signs-security-deal-with-australia?traffic_source=rss)记录所罗门群岛与澳大利亚的安全协议。综合判断：海运、网络韧性和区域安全都可能影响数据中心供应链，但本期没有足够证据量化对 AI Infra 的具体中断或成本影响。\n\n## 跨板块观察\n\n- 综合判断：KV cache 分层、低精度 attention/MoE、FlashInfer 版本和流水线并行共同指向 serving 的“存储—计算—互联”协同；下一步关键是公开的端到端尾延迟、能耗和恢复数据。\n- 综合判断：本地 benchmark、Roofline 估计和 GPU 加速分析显示 profiling 正从单一硬件指标转向多层 workload 证据；归档不足以证明 LLM 估计可以替代实机测量。\n- 综合判断：金融市场回调、海运不确定性与网络韧性报道构成外部风险背景，但不能直接推导 GPU 供给或 AI 资本开支走势。\n\n## 下周观察清单\n\n- 跟踪 KV cache 放到 NVMe 后的真实交互式尾延迟、容量收益和故障恢复：[Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)。\n- 观察 FlashInfer、Transformers 和 vLLM 的量化、MoE、speculative decoding 变化是否进入稳定版本：[Release v0.7.6](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6)。\n- 验证 NVFP4/MXFP4 attention 与 pipeline-parallel serving 是否有跨硬件可复现数据：[PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving](https://arxiv.org/abs/2611.34615v1)。\n- 关注海运、网络韧性和区域安全是否出现直接供应链或数据中心运行数据；当前证据不足：[Maritime trade stagnates amid geopolitical uncertainty](https://news.un.org/feed/view/en/story/2026/11/1168884)。\n",
   "sources": [
     {
-      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
-      "source": "NVIDIA Technical Blog"
-    },
-    {
-      "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
-      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/",
-      "source": "NVIDIA Technical Blog"
-    },
-    {
-      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
-      "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/",
-      "source": "NVIDIA Technical Blog"
-    },
-    {
-      "title": "Keep the Agent Warm: How ATOM Serves AgentX Workloads on AMD Instinct MI355X GPUs",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/agentx-atom-serving/README.html",
-      "source": "AMD ROCm Blog"
-    },
-    {
-      "title": "An AITER Pin Keyed by Kernel Text: Faster Glue Than the Inductor Default",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/inductor-aiter-conversion/README.html",
-      "source": "AMD ROCm Blog"
-    },
-    {
-      "title": "Keeping Agents Fast: High-Interactivity Decode with FlyDSL MonoKernels in vLLM",
-      "url": "https://vllm.ai/blog/2026-11-18-flydsl-monokernels",
+      "title": "Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe",
+      "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
       "source": "vLLM Blog"
     },
     {
-      "title": "FlashInfer on ROCm 10.1: The FlashInfer API with Automatic Kernel Routing",
-      "url": "https://rocm.blogs.amd.com/artificial-intelligence/flashinfer-release3/README.html",
+      "title": "vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration",
+      "url": "https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html",
       "source": "AMD ROCm Blog"
     },
     {
-      "title": "v1.3.0",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0",
-      "source": "TensorRT-LLM Releases"
+      "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
+      "url": "https://arxiv.org/abs/2611.34615v1",
+      "source": "arXiv Distributed Systems"
     },
     {
-      "title": "Release v0.7.6rc1",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6rc1",
+      "title": "Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts",
+      "url": "https://arxiv.org/abs/2611.32975v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Release v0.7.6",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6",
       "source": "FlashInfer Releases"
     },
     {
-      "title": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo",
-      "url": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/",
+      "title": "Patch release v5.24.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+      "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
       "source": "NVIDIA Technical Blog"
     },
     {
-      "title": "Build Tool-Calling Parsers in Rust with AI Agents",
-      "url": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
-      "source": "NVIDIA Technical Blog"
+      "title": "CNA Explains: Why are stock markets falling so sharply, and could this become another dotcom crash?",
+      "url": "https://www.channelnewsasia.com/business/cna-explains-ai-stock-market-correction-dotcom-crash-6574601",
+      "source": "CNA Business"
     },
     {
-      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-      "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
-      "source": "Cloudflare Engineering"
+      "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "source": "Bank of England"
     },
     {
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "source": "U.S. Federal Reserve"
+      "title": "Philip R. Lane: Climate change and monetary policy",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
+      "source": "European Central Bank"
     },
     {
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "source": "U.S. Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "source": "U.S. Federal Reserve"
-    },
-    {
-      "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168834",
+      "title": "Maritime trade stagnates amid geopolitical uncertainty",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
       "source": "UN News"
     },
     {
-      "title": "Russia attacks Zelensky's hometown, Ukraine reaffirms wish to join NATO",
-      "url": "https://www.france24.com/en/europe/20261121-russia-attacks-zelensky-s-hometown-ukraine-reaffirms-wish-to-join-nato",
+      "title": "Three days in the dark: How prepared are we for the lights to go out?",
+      "url": "https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security",
       "source": "France 24"
     },
     {
-      "title": "FBI national crime database suffers suspected breach: Reports",
-      "url": "https://www.aljazeera.com/news/2026/11/21/fbi-national-crime-database-suffers-suspected-breach-reports?traffic_source=rss",
+      "title": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
+      "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
+      "source": "France 24"
+    },
+    {
+      "title": "Solomon Islands signs security deal with Australia",
+      "url": "https://www.aljazeera.com/news/2026/11/25/solomon-islands-signs-security-deal-with-australia?traffic_source=rss",
       "source": "Al Jazeera"
-    },
-    {
-      "title": "Major anti-gang offensive in Haiti kills 34 suspected gang members",
-      "url": "https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members",
-      "source": "France 24"
     }
   ]
 }

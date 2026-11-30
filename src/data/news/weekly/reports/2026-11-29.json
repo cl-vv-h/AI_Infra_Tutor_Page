@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-11-30T01:38:31.486Z",
+  "periodStart": "2026-11-23",
+  "periodEnd": "2026-11-29",
+  "model": "gpt-5.6-luna",
+  "archiveDates": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+  ],
+  "itemCount": 18,
+  "content": "# 本周信号\n\n本期覆盖 2026-11-23 至 2026-11-29 的七个公开归档日。AI Infra 技术信号集中在 KV cache 分层、量化注意力、流水线并行、MoE 内核和 serving 框架版本；金融与国际材料用于补充外部约束。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)讨论在 AMD Instinct MI355X 上把 agent KV cache 放到 NVMe；摘要给出 Kimi-K3 的对比结果。综合判断：KV cache 的容量层级正在从显存扩展到更便宜的存储，但需要继续核对尾延迟、耐久性和故障恢复。\n- 报道事实：[vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration](https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview)记录 vLLM 插件对 ERNIE 5.5 Flash Preview 的支持，并列出结构感知融合、FlashIndexer、W4A8 QAT 与 speculative decoding。\n- 报道事实：[How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/)关注在本地设备运行视频生成模型时的权重和中间数据显存约束；归档没有提供完整硬件兼容矩阵。\n\n## 科技\n\n- 报道事实：[How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/)针对 Blackwell 上的 NVFP4 attention 和寄存器复用；[Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL](https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html)讨论在 MI300 系列上实现 MXFP4 MoE 的软件路径。综合判断：低精度推理的瓶颈已深入到寄存器、权重格式和硬件代际适配。\n- 报道事实：[PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving](https://arxiv.org/abs/2611.34615v1)提出把流水线并行中的计算切片与通信粒度解耦；[Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts](https://arxiv.org/abs/2611.32975v1)研究用模型和编译产物估计 Roofline arithmetic intensity。综合判断：性能工程一方面要协调通信与交互式 decode，另一方面要更早获得可用的算术强度估计；当前归档不足以替代真实硬件 profiling。\n- 报道事实：[Release v0.7.6](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6)摘要列出 NVFP4、MXFP8 MoE、线性 attention、Mamba2、稀疏 MLA 和 token-sparse attention 等变更；[Patch release v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1)列出 vLLM 兼容性、分布式与模型修复。\n- 报道事实：[Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)把本地推理 benchmark 结果按 AMD Ryzen 与 Radeon 设备组织；[Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension](https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/)关注 GPU 加速分析。综合判断：从 kernel 级数据到设备级 benchmark，再到分析 workload，AI 基础设施的可观测范围在扩大，但跨平台比较仍需统一负载和测量方法。\n\n## 金融\n\n- 报道事实：[CNA Explains: Why are stock markets falling so sharply, and could this become another dotcom crash?](https://www.channelnewsasia.com/business/cna-explains-ai-stock-market-correction-dotcom-crash-6574601)记录美股和亚洲市场回调及市场担忧；[General insurance stress test highlights value of rehearsing crisis response and recovery](https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery)是英格兰银行关于保险压力测试和恢复演练的机构原文；[Philip R. Lane: Climate change and monetary policy](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf)是欧洲央行关于气候与货币政策的演讲材料。综合判断：本期可见的是风险定价和韧性议题，归档没有提供 AI 芯片订单、GPU 资本开支或数据中心融资的直接数据。\n\n## 国际形势\n\n- 报道事实：[Maritime trade stagnates amid geopolitical uncertainty](https://news.un.org/feed/view/en/story/2026/11/1168884)记录冲突与气候因素对海运贸易的影响；[Three days in the dark: How prepared are we for the lights to go out?](https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security)报道欧洲对网络攻击、基础设施故障和极端天气的韧性讨论。\n- 报道事实：[Taiwan mayoral candidate criticised by Beijing concedes defeat](https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze)记录台湾地方选举及其背后的两岸关注；[Solomon Islands signs security deal with Australia](https://www.aljazeera.com/news/2026/11/25/solomon-islands-signs-security-deal-with-australia?traffic_source=rss)记录所罗门群岛与澳大利亚的安全协议。综合判断：海运、网络韧性和区域安全都可能影响数据中心供应链，但本期没有足够证据量化对 AI Infra 的具体中断或成本影响。\n\n## 跨板块观察\n\n- 综合判断：KV cache 分层、低精度 attention/MoE、FlashInfer 版本和流水线并行共同指向 serving 的“存储—计算—互联”协同；下一步关键是公开的端到端尾延迟、能耗和恢复数据。\n- 综合判断：本地 benchmark、Roofline 估计和 GPU 加速分析显示 profiling 正从单一硬件指标转向多层 workload 证据；归档不足以证明 LLM 估计可以替代实机测量。\n- 综合判断：金融市场回调、海运不确定性与网络韧性报道构成外部风险背景，但不能直接推导 GPU 供给或 AI 资本开支走势。\n\n## 下周观察清单\n\n- 跟踪 KV cache 放到 NVMe 后的真实交互式尾延迟、容量收益和故障恢复：[Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe](https://vllm.ai/blog/2026-11-23-skip-the-dram-tier)。\n- 观察 FlashInfer、Transformers 和 vLLM 的量化、MoE、speculative decoding 变化是否进入稳定版本：[Release v0.7.6](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6)。\n- 验证 NVFP4/MXFP4 attention 与 pipeline-parallel serving 是否有跨硬件可复现数据：[PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving](https://arxiv.org/abs/2611.34615v1)。\n- 关注海运、网络韧性和区域安全是否出现直接供应链或数据中心运行数据；当前证据不足：[Maritime trade stagnates amid geopolitical uncertainty](https://news.un.org/feed/view/en/story/2026/11/1168884)。\n",
+  "sources": [
+    {
+      "title": "Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe",
+      "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration",
+      "url": "https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html",
+      "source": "AMD ROCm Blog"
+    },
+    {
+      "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
+      "url": "https://arxiv.org/abs/2611.34615v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts",
+      "url": "https://arxiv.org/abs/2611.32975v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Release v0.7.6",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.6",
+      "source": "FlashInfer Releases"
+    },
+    {
+      "title": "Patch release v5.24.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+      "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "CNA Explains: Why are stock markets falling so sharply, and could this become another dotcom crash?",
+      "url": "https://www.channelnewsasia.com/business/cna-explains-ai-stock-market-correction-dotcom-crash-6574601",
+      "source": "CNA Business"
+    },
+    {
+      "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Philip R. Lane: Climate change and monetary policy",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Maritime trade stagnates amid geopolitical uncertainty",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
+      "source": "UN News"
+    },
+    {
+      "title": "Three days in the dark: How prepared are we for the lights to go out?",
+      "url": "https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security",
+      "source": "France 24"
+    },
+    {
+      "title": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
+      "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
+      "source": "France 24"
+    },
+    {
+      "title": "Solomon Islands signs security deal with Australia",
+      "url": "https://www.aljazeera.com/news/2026/11/25/solomon-islands-signs-security-deal-with-australia?traffic_source=rss",
+      "source": "Al Jazeera"
+    }
+  ]
+}
