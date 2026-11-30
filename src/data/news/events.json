@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-11-29T22:49:33.242Z",
-    "releasesCollectedAt": "2026-11-29T22:49:45.576Z",
-    "libraryCollectedAt": "2026-11-29T22:49:33.242Z",
+    "dailyCollectedAt": "2026-11-30T08:54:28.666Z",
+    "releasesCollectedAt": "2026-11-30T08:54:39.824Z",
+    "libraryCollectedAt": "2026-11-30T08:54:28.666Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -92,10 +92,18 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30"
     ],
     "missingArchiveDates": [],
-    "failedSources": [],
+    "failedSources": [
+      "FlashInfer Releases",
+      "SGLang Releases",
+      "TensorRT-LLM Releases",
+      "Transformers Releases",
+      "Triton Releases",
+      "vLLM Releases"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -527,6 +535,19 @@
           "ruleIds": [
             "policy-minutes"
           ]
+        },
+        {
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+          "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
+          "publisher": "Bank of Japan",
+          "publisherCountry": "Japan",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-30T08:54:28.666Z",
+          "lastCollectedAt": "2026-11-30T08:54:28.666Z",
+          "revisionCount": 0,
+          "ruleIds": [
+            "policy-documents"
+          ]
         }
       ]
     },
@@ -640,5 +661,5 @@
       ]
     }
   ],
-  "fingerprint": "362732038cb5fc9fb7b3fe432558e989c1c5ad4cbffdc2b1e5997afd1a6b186b"
+  "fingerprint": "2eb6ec12f8d134746c4eaa2ab6aa7639cdc12ae24404f16e782cee7dc221798a"
 }
