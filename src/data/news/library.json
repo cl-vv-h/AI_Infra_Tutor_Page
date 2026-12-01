@@ -1,7 +1,124 @@
 {
-  "generatedAt": "2026-12-01T02:59:23.718Z",
+  "generatedAt": "2026-12-01T23:00:01.670Z",
   "lookbackDays": 90,
   "items": [
+    {
+      "id": "0a30194a6b9168d8",
+      "category": "technology",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-01T19:58:05.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 34.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "62309bd315b56ab9",
+      "category": "technology",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 30,
+      "topics": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "efddc921ab3d6a00",
+      "category": "technology",
+      "title": "TorchTLX",
+      "summary": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor across NVIDIA (Hopper/Blackwell) and AMD (Instinct MI300X/MI350X/MI450X) GPUs. Integration: TorchTLX extends TorchInductor’s kernel selection and fusion capabilities, providing... The post TorchTLX appeared first on PyTorch .",
+      "url": "https://pytorch.org/blog/torchtlx/",
+      "source": "PyTorch Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-01T16:45:17.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 33.4,
+      "topics": [
+        "kernels",
+        "hardware"
+      ]
+    },
+    {
+      "id": "4700bc6870cabdd5",
+      "category": "technology",
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving real-world workload demand. Even SOTA kernels optimized for specific cases can be... The post TLX.ops: Bridging Kernel Research and Real-World Performance appeared first on PyTorch .",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+      "source": "PyTorch Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-01T13:45:53.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 32.7,
+      "topics": [
+        "kernels",
+        "hardware"
+      ]
+    },
+    {
+      "id": "8c3efe6b3ccc167f",
+      "category": "ai",
+      "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+      "summary": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements that enable independent draft attention architectures.",
+      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 29.2,
+      "topics": [
+        "inference",
+        "models"
+      ]
+    },
+    {
+      "id": "5c357cbd3d442a3a",
+      "category": "ai",
+      "title": "Day 0 support for Amazon Ergo on vLLM",
+      "summary": "vLLM supports Amazon Ergo (1.1T MoE, 55B active, 1M context) on day 0 across GB300, GB200, B300, and H200 with DeepGEMM MegaMoE, selective FP8 KV cache, DSpark speculative decoding, and Day-0 LoRA RL.",
+      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 25.2,
+      "topics": [
+        "inference",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "cf1d4ae52dc66274",
+      "category": "technology",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 26.2,
+      "topics": [
+        "security"
+      ]
+    },
     {
       "id": "874ce5628723ecec",
       "category": "ai",
@@ -12,8 +129,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 32,
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 27,
       "topics": [
         "models"
       ]
@@ -28,8 +145,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 28.3,
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 23.2,
       "topics": [
         "inference",
         "hardware"
@@ -186,7 +303,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "models"
@@ -219,7 +336,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -237,7 +354,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -253,7 +370,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T19:30:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -271,7 +388,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T18:03:15.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "inference",
@@ -288,7 +405,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -305,7 +422,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "inference"
@@ -321,7 +438,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "inference",
@@ -339,7 +456,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T18:44:05.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -355,7 +472,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -372,7 +489,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -389,7 +506,7 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "models"
@@ -405,7 +522,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T17:09:28.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -421,7 +538,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -439,7 +556,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "inference",
@@ -456,7 +573,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "inference",
@@ -475,7 +592,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -493,7 +610,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -513,7 +630,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-19T20:28:13.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -530,7 +647,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-19T17:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -562,7 +679,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T19:54:56.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "training"
@@ -578,7 +695,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T18:53:43.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "training"
@@ -594,28 +711,11 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T17:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "training",
         "security"
-      ]
-    },
-    {
-      "id": "3ca09830224932ad",
-      "category": "technology",
-      "title": "Tackling GPU Bottlenecks in Plane-Wave DFT with K-Point Batching and Mixed Precision",
-      "summary": "Training a next-generation machine learning interatomic potential (MLIP) requires ground truth: tens to hundreds of millions of density functional theory (DFT)...",
-      "url": "https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-18T15:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 19,
-      "topics": [
-        "hardware",
-        "training"
       ]
     },
     {
@@ -628,7 +728,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T14:52:10.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 22,
       "topics": [
         "inference"
@@ -644,7 +744,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -662,7 +762,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -678,24 +778,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 19,
-      "topics": [
-        "inference",
-        "models"
-      ]
-    },
-    {
-      "id": "07abb7f0d89d365f",
-      "category": "technology",
-      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
-      "summary": "Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thousands. At those lengths,...",
-      "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-17T17:30:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "inference",
@@ -712,7 +795,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -728,7 +811,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-13T19:26:07.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 22,
       "topics": [
         "security"
@@ -751,6 +834,22 @@
       ]
     },
     {
+      "id": "c7225b1d0c5477c6",
+      "category": "technology",
+      "title": "GitHub availability report: October 2026",
+      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "source": "GitHub Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-11-13T00:20:16.000Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "score": 18,
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "86a9c6ed31854ab2",
       "category": "technology",
       "title": "Fast by Default: Compile-Time Heuristics for Helion Kernels",
@@ -760,7 +859,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-12T16:45:26.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -776,7 +875,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-12T14:45:25.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference"
@@ -792,47 +891,12 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-12T12:00:19.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "hardware",
         "models",
         "training"
-      ]
-    },
-    {
-      "id": "2fcd8b267bc9a637",
-      "category": "ai",
-      "title": "Reinforcement Learning: Optimizing 0.6B Dense Models on TPU v7 via vLLM",
-      "summary": "Co-designing RL for a Qwen3-0.6B dense policy on Google Cloud TPU v7 across vLLM, Tunix, MaxText, and Pallas, with a 107x end-to-end speedup from ~100 minutes to ~56 seconds per true-8K RL cycle.",
-      "url": "https://vllm.ai/blog/2026-11-12-rl-small-dense-tpu-v7",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 23,
-      "topics": [
-        "inference",
-        "training"
-      ]
-    },
-    {
-      "id": "8bcdffed4935cd17",
-      "category": "ai",
-      "title": "DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s",
-      "summary": "On one NVIDIA Vera Rubin NVL72 rack, vLLM serves DeepSeek-V4.1-Flash on SemiAnalysis AgentX at 1.7M tokens/s per GPU at a P90 of 387 tokens/s per user, 58x GB300 NVL72 at the same interactivity.",
-      "url": "https://vllm.ai/blog/2026-11-12-deepseek-v41-flash-vera-rubin",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 19,
-      "topics": [
-        "inference",
-        "hardware",
-        "models"
       ]
     },
     {
@@ -877,7 +941,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-11-09T19:51:47.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 22,
       "topics": [
         "security"
@@ -893,26 +957,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-06T14:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 18,
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "16ed25a6a2a9ebde",
-      "category": "technology",
-      "title": "Announcing the Special Interest Group (SIG) for Ray on Accelerators",
-      "summary": "Today, we are announcing the Special Interest Group (SIG) for Ray on hardware accelerators. When Ray was created in UC Berkeley over 10 years ago, the computing landscape looked very... The post Announcing the Special Interest Group (SIG) for Ray on Accelerators appeared first on PyTorch .",
-      "url": "https://pytorch.org/blog/announcing-the-special-interest-group-sig-for-ray-on-accelerators/",
-      "source": "PyTorch Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-02T17:45:32.000Z",
-      "fetchedAt": "2026-11-24T15:10:20.599Z",
-      "score": 19,
-      "topics": [
-        "hardware"
       ]
     },
     {
@@ -997,22 +1045,6 @@
       ]
     },
     {
-      "id": "8c6125b07580d4e4",
-      "category": "technology",
-      "title": "TorchTitan Update: New SOTA Models, Performance at Scale, TitanRL",
-      "summary": "TorchTitan is a PyTorch-native platform for rapid experimentation and large-scale pre- and post-training of generative AI models. It is designed as a minimal, clean-room implementation of PyTorch-native techniques, with flexible... The post TorchTitan Update: New SOTA Models, Performance at Scale, TitanRL appeared first on PyTorch .",
-      "url": "https://pytorch.org/blog/torchtitan-update-new-sota-models-performance-at-scale-titanrl/",
-      "source": "PyTorch Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-10-21T19:45:44.000Z",
-      "fetchedAt": "2026-11-12T07:36:16.498Z",
-      "score": 23,
-      "topics": [
-        "training"
-      ]
-    },
-    {
       "id": "46d14f81c943df53",
       "category": "technology",
       "title": "Cloudflare deploys protections against php2shell vulnerability",
@@ -1070,7 +1102,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 22,
       "topics": [
         "models"
@@ -1102,7 +1134,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 22,
       "topics": [
         "inference"
@@ -1118,7 +1150,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "inference",
@@ -1136,7 +1168,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -1153,7 +1185,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1169,7 +1201,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
+      "fetchedAt": "2026-12-01T23:00:01.670Z",
       "score": 19,
       "topics": [
         "kernels",
