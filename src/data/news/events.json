@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-11-30T08:54:28.666Z",
-    "releasesCollectedAt": "2026-11-30T08:54:39.824Z",
-    "libraryCollectedAt": "2026-11-30T08:54:28.666Z",
+    "dailyCollectedAt": "2026-12-01T02:59:23.718Z",
+    "releasesCollectedAt": "2026-12-01T02:59:36.999Z",
+    "libraryCollectedAt": "2026-12-01T02:59:23.718Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -93,17 +93,11 @@
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "missingArchiveDates": [],
-    "failedSources": [
-      "FlashInfer Releases",
-      "SGLang Releases",
-      "TensorRT-LLM Releases",
-      "Transformers Releases",
-      "Triton Releases",
-      "vLLM Releases"
-    ],
+    "failedSources": [],
     "invalidItems": 30
   },
   "tracks": [
@@ -143,7 +137,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-09-05T02:27:42.000Z",
           "firstCollectedAt": "2026-09-28T05:43:26.836Z",
-          "lastCollectedAt": "2026-11-29T22:49:45.576Z",
+          "lastCollectedAt": "2026-12-01T02:59:36.999Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -156,7 +150,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-09-18T22:41:33.000Z",
           "firstCollectedAt": "2026-09-19T04:53:01.330Z",
-          "lastCollectedAt": "2026-11-29T22:49:45.576Z",
+          "lastCollectedAt": "2026-12-01T02:59:36.999Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -169,7 +163,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-02T01:09:04.000Z",
           "firstCollectedAt": "2026-10-01T06:25:58.028Z",
-          "lastCollectedAt": "2026-11-29T22:49:45.576Z",
+          "lastCollectedAt": "2026-12-01T02:59:36.999Z",
           "revisionCount": 3,
           "ruleIds": [
             "official-releases"
@@ -182,7 +176,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-19T02:55:19.000Z",
           "firstCollectedAt": "2026-10-16T04:52:38.724Z",
-          "lastCollectedAt": "2026-11-29T22:49:45.576Z",
+          "lastCollectedAt": "2026-12-01T02:59:36.999Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -195,7 +189,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-11-02T22:14:10.000Z",
           "firstCollectedAt": "2026-10-30T06:19:01.932Z",
-          "lastCollectedAt": "2026-11-29T22:49:45.576Z",
+          "lastCollectedAt": "2026-12-01T02:59:36.999Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -209,6 +203,19 @@
           "publishedAt": "2026-11-18T00:34:15.000Z",
           "firstCollectedAt": "2026-11-18T07:51:58.434Z",
           "lastCollectedAt": "2026-11-19T13:46:45.131Z",
+          "revisionCount": 0,
+          "ruleIds": [
+            "official-releases"
+          ]
+        },
+        {
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "title": "v1.0.0",
+          "publisher": "SGLang Releases",
+          "publisherCountry": "International",
+          "publishedAt": "2026-12-01T00:44:14.000Z",
+          "firstCollectedAt": "2026-12-01T02:59:23.718Z",
+          "lastCollectedAt": "2026-12-01T02:59:23.718Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -543,7 +550,7 @@
           "publisherCountry": "Japan",
           "publishedAt": "2026-11-30T08:00:00.000Z",
           "firstCollectedAt": "2026-11-30T08:54:28.666Z",
-          "lastCollectedAt": "2026-11-30T08:54:28.666Z",
+          "lastCollectedAt": "2026-12-01T02:59:23.718Z",
           "revisionCount": 0,
           "ruleIds": [
             "policy-documents"
@@ -661,5 +668,5 @@
       ]
     }
   ],
-  "fingerprint": "2eb6ec12f8d134746c4eaa2ab6aa7639cdc12ae24404f16e782cee7dc221798a"
+  "fingerprint": "5be4d0e93f99bee1ba6e09159fcfd32b0edbeee5012f72b5f3e1781712b5f5f9"
 }
