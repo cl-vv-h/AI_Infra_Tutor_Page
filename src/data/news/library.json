@@ -1,7 +1,87 @@
 {
-  "generatedAt": "2026-12-01T23:00:01.670Z",
+  "generatedAt": "2026-12-02T21:56:52.764Z",
   "lookbackDays": 90,
   "items": [
+    {
+      "id": "1c48262df5636188",
+      "category": "technology",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 33.1,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "ef88c66cb0ce120b",
+      "category": "technology",
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 33.8,
+      "topics": [
+        "training"
+      ]
+    },
+    {
+      "id": "f7211049c9422e21",
+      "category": "ai",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 29.5,
+      "topics": [
+        "training"
+      ]
+    },
+    {
+      "id": "5e0ca83abe6eaa44",
+      "category": "technology",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-02T15:10:00.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 29.3,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "fa85ce583339834e",
+      "category": "technology",
+      "title": "Varlock is joining Cloudflare",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "Cloudflare Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 32,
+      "topics": [
+        "security"
+      ]
+    },
     {
       "id": "0a30194a6b9168d8",
       "category": "technology",
@@ -12,8 +92,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T19:58:05.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 34.2,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 28.5,
       "topics": [
         "security"
       ]
@@ -28,8 +108,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T19:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 30,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 24.3,
       "topics": [
         "hardware"
       ]
@@ -44,8 +124,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T16:45:17.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 33.4,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 27.7,
       "topics": [
         "kernels",
         "hardware"
@@ -61,9 +141,96 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T13:45:53.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 32.7,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 27,
       "topics": [
+        "kernels",
+        "hardware"
+      ]
+    },
+    {
+      "id": "55b427bf393c023b",
+      "category": "ai",
+      "title": "Preserving Optimizer Updates When Experts Move in MoE Training",
+      "summary": "Moving an expert between GPUs in mixture-of-experts training can change an optimizer update even with identical gradients. In one Qwen3 update, regrouping the squared gradients for clipping shifted the FP32 norm by one unit in the last place and changed the stored BF16 weights. We preserve token order and the timing of gradient writes relative to scaling. The new owners compute FP32 partial sums and the original ranks accumulate them in native order. With AdamW on the new owners, all four pretrained models matched ",
+      "url": "https://arxiv.org/abs/2612.01222v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-01T08:01:36.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 23.5,
+      "topics": [
+        "inference",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "afd03732e77df817",
+      "category": "ai",
+      "title": "When GPU Price Measures Disagree: A Multi-Source Analysis of Benchmark Sensitivity",
+      "summary": "Identical GPU rental quotes can support opposite conclusions about whether compute is getting cheaper or dearer. We quantify how much of an observed GPU price trend is a property of the quotes and how much is a property of the measurement rule, using five heterogeneous sources: a grouped marketplace panel of 756,152 observations, a cloud price aggregation series, a research-curated provider panel, a published composite index and a provider-region quote panel. On one H100 sample whose five strata are all present in ",
+      "url": "https://arxiv.org/abs/2612.00970v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-01T04:59:00.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 22.8,
+      "topics": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "b6eb6fc66c0dc901",
+      "category": "ai",
+      "title": "HPC Navigator: A Researcher's App for Using Shared GPU Clusters with AI Agents",
+      "summary": "Researchers without cluster expertise increasingly use AI agents to work on shared GPU clusters. An instruction file can teach an agent the cluster's rules, but cannot enforce them or show the researcher what the agent did. HPC Navigator is a researcher-facing application between agent and scheduler. It contains no AI: the agent interprets requests, while HPC Navigator provides tested commands, enforced rules, a record of every action, and cluster facts in plain words for both agent and researcher. Its four goals a",
+      "url": "https://arxiv.org/abs/2612.00960v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-01T04:50:07.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 22.7,
+      "topics": [
+        "hardware",
+        "security"
+      ]
+    },
+    {
+      "id": "29a33fb176781eff",
+      "category": "ai",
+      "title": "LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations",
+      "summary": "Large language models transform parallel scientific code faster than humans can review. Existing pipelines accept transformations that compile, run, and satisfy an LLM judge, none of which provides evidence for behavior preservation, while whole-program formal proof remains impractical for kernels lacking formal specifications. We present LASSI-Verify, a work-in-progress adaptive empirical verification framework treating the source's observable behavior as its specification and grounding acceptance in three tiers: ",
+      "url": "https://arxiv.org/abs/2612.00686v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-01T01:30:16.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 21.9,
+      "topics": [
+        "inference",
+        "kernels",
+        "models"
+      ]
+    },
+    {
+      "id": "3a97f0f1089d5210",
+      "category": "ai",
+      "title": "RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving",
+      "summary": "Flow-based vision-language-action (VLA) models generate actions via iterative denoising. In multi-tenant serving, diverse robot tasks naturally require varying numbers of denoising steps. However, executing complete trajectories as indivisible units restricts batching efficiency across differing step counts, while per-step continuous batching incurs prohibitive kernel launch and scheduling overheads. We propose RONDO, a serving framework that partitions denoising trajectories into schedulable segments. Adapting res",
+      "url": "https://arxiv.org/abs/2612.00673v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-01T01:24:43.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 21.9,
+      "topics": [
+        "inference",
         "kernels",
         "hardware"
       ]
@@ -78,8 +245,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 29.2,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 23.5,
       "topics": [
         "inference",
         "models"
@@ -95,8 +262,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 25.2,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 19.5,
       "topics": [
         "inference",
         "models",
@@ -113,8 +280,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T16:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 26.2,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 22,
       "topics": [
         "security"
       ]
@@ -129,8 +296,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 27,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 23,
       "topics": [
         "models"
       ]
@@ -145,8 +312,25 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 23.2,
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 23,
+      "topics": [
+        "inference",
+        "hardware"
+      ]
+    },
+    {
+      "id": "a5564ca9469a8fd9",
+      "category": "technology",
+      "title": "Benchmarking and Optimizing Inference on SWE-bench Pro with Qwen3.8-27B on AMD Instinct™ MI350X",
+      "summary": "In agentic LLM workloads, the model is dropped into a task, given tools, and left to work: reading files, running commands, editing code, checking the result, and trying again. A task is not solved in one shot; it is solved over many turns of back-and-forth with the task environment. This is exactly the shape of a software-engineering benchmark like SWE-bench Pro, where “success” means an actual code change that makes a hidden test suite pass after churning over it for multiple turns.",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/agentic-rl-swebenchpro/README.html",
+      "source": "AMD ROCm Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
+      "score": 23,
       "topics": [
         "inference",
         "hardware"
@@ -205,95 +389,6 @@
       ]
     },
     {
-      "id": "3ae34691bd48da21",
-      "category": "ai",
-      "title": "Anatomy of a Data Pipeline in Deep Learning Training",
-      "summary": "Modern Deep Learning (DL) training runs on deeply layered software stacks that make the journey of data from storage to an accelerator hard to understand. Performance problems are therefore often attributed to data movement, and mitigation strategies are designed for it without analyzing where time actually goes. To better characterize the end-to-end performance and resource utilization of diverse modern DL pipelines, we study these pipelines across four domains of Natural Language Processing (NLP), Computer Vision",
-      "url": "https://arxiv.org/abs/2611.37532v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-11-27T14:32:00.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 21,
-      "topics": [
-        "hardware",
-        "models",
-        "training"
-      ]
-    },
-    {
-      "id": "bf56cd102719eacf",
-      "category": "ai",
-      "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
-      "summary": "Matrix-Vector (MVM) and Matrix-Matrix Multiplications (MMM) are critical kernels in LLM inference. While prefill processes multiple tokens concurrently and is dominated by compute-intensive MMM, decode repeatedly executes memory-intensive MVM for single-token generation. This work investigates the memory-hierarchy and scalability of SIMD based LLM inference on multicore systems without GPUs. We propose LinScaleLLM, a memory hierarchy organization for SIMD multicore architectures, featuring private L1 and L2 caches ",
-      "url": "https://arxiv.org/abs/2611.37426v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-11-27T13:18:59.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "kernels",
-        "models"
-      ]
-    },
-    {
-      "id": "b72c11e4dc0c067b",
-      "category": "ai",
-      "title": "Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent Serving",
-      "summary": "LLM agents execute queries as workflows of dependent inference and tool stages, with different agent and model choices yielding different answer quality and resource demands. The latency of a configuration changes with server load and model residency, while uncertain stage durations and stage dependencies obscure which agents will finish soon and when each model will be needed. We present Presage, an end-to-end serving system that addresses these challenges through server-aware adaptation and predictive scheduling.",
-      "url": "https://arxiv.org/abs/2611.36851v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-11-27T03:44:56.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "hardware"
-      ]
-    },
-    {
-      "id": "349d3f91d1dcca56",
-      "category": "ai",
-      "title": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B",
-      "summary": "Token-and-duration transducer (TDT) models enable accurate speech transcription, but translating their model-level efficiency into high-performance GPU serving requires execution strategies tailored to the distinct demands of encoding and decoding. We present an optimized inference engine for Parakeet TDT 0.6B on an NVIDIA H100 GPU. Our stage-specific engine combines row-packed FP8 encoding, shape-specialized fusion and persistent megakernel decoding without per-step launches or host synchronization. It overlaps fr",
-      "url": "https://arxiv.org/abs/2611.36848v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-11-27T03:33:53.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "training"
-      ]
-    },
-    {
-      "id": "a83b859452b2480e",
-      "category": "ai",
-      "title": "Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving",
-      "summary": "Whether accelerators are connected by PCIe or NVLink, serving a model that outgrows a tightly coupled accelerator group requires pipeline parallelism (PP), yet pipeline bubbles keep PP from turning its communication advantage into throughput. We target four types of bubbles, across stages, microbatches, memory, and the prefill/decode (P/D) handoff, and show that the levers serving engines already expose (layer partitioning, prefill chunk size, speculative draft length, request admission, and prefill microbatching) ",
-      "url": "https://arxiv.org/abs/2611.36722v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-11-26T23:21:52.000Z",
-      "fetchedAt": "2026-12-01T02:59:23.718Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "hardware"
-      ]
-    },
-    {
       "id": "236dbb936afea9e6",
       "category": "ai",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -303,7 +398,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "models"
@@ -336,7 +431,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -354,7 +449,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -370,7 +465,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T19:30:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -388,7 +483,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T18:03:15.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "inference",
@@ -405,7 +500,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -422,7 +517,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "inference"
@@ -438,7 +533,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "inference",
@@ -456,7 +551,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T18:44:05.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -472,7 +567,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -489,7 +584,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -506,7 +601,7 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "models"
@@ -522,7 +617,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T17:09:28.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -538,7 +633,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -556,7 +651,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "inference",
@@ -573,7 +668,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "inference",
@@ -592,7 +687,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -610,7 +705,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -630,27 +725,11 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-19T20:28:13.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
         "training"
-      ]
-    },
-    {
-      "id": "1c119890a43c8225",
-      "category": "technology",
-      "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
-      "summary": "In science and industry, analyzing sensor measurements in real time can enable AI to adjust processes, guide experiments, and search for better operating...",
-      "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 19,
-      "topics": [
-        "hardware"
       ]
     },
     {
@@ -679,7 +758,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T19:54:56.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "training"
@@ -695,27 +774,10 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T18:53:43.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "training"
-      ]
-    },
-    {
-      "id": "b1bfbd29f52932e8",
-      "category": "technology",
-      "title": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos",
-      "summary": "World model accuracy starts with high-quality, diverse training datasets. Yet capturing rare defects, nighttime incidents, and other challenging scenarios is...",
-      "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-18T17:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 23,
-      "topics": [
-        "training",
-        "security"
       ]
     },
     {
@@ -728,7 +790,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T14:52:10.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 22,
       "topics": [
         "inference"
@@ -744,27 +806,11 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
         "kernels",
-        "hardware"
-      ]
-    },
-    {
-      "id": "6ef9b65a57b035f4",
-      "category": "technology",
-      "title": "ROCm 10.2.0: Advancing Performance, Stability, and Developer Experience",
-      "summary": "ROCm 10.2.0 is the latest in our six-week release cadence with a set of focused, incremental improvements across the stack. This release prioritizes stability, refreshing the frameworks, libraries, and tools developers already rely on so they can upgrade with confidence.",
-      "url": "https://rocm.blogs.amd.com/ecosystems-and-partners/rocm-10.2-blog/README.html",
-      "source": "AMD ROCm Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 23,
-      "topics": [
         "hardware"
       ]
     },
@@ -778,7 +824,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "inference",
@@ -795,7 +841,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -811,26 +857,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-13T19:26:07.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 22,
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "f094b6c5704633cd",
-      "category": "ai",
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "source": "Hugging Face Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-13T14:05:22.000Z",
-      "fetchedAt": "2026-11-26T00:36:43.651Z",
-      "score": 19,
-      "topics": [
-        "models"
       ]
     },
     {
@@ -843,7 +873,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-13T00:20:16.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 18,
       "topics": [
         "security"
@@ -859,7 +889,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-12T16:45:26.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -875,7 +905,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-12T14:45:25.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference"
@@ -941,7 +971,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-11-09T19:51:47.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 22,
       "topics": [
         "security"
@@ -957,7 +987,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-06T14:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 18,
       "topics": [
         "security"
@@ -1045,22 +1075,6 @@
       ]
     },
     {
-      "id": "46d14f81c943df53",
-      "category": "technology",
-      "title": "Cloudflare deploys protections against php2shell vulnerability",
-      "summary": "Cloudflare has deployed default web application firewall (WAF) protections for newly disclosed PHP vulnerabilities before public disclosure. The rules use request and response signals to stop exploit attempts and prevent exposed data from reaching attackers.",
-      "url": "https://blog.cloudflare.com/php-vulnerabilities-waf-protection/",
-      "source": "Cloudflare Engineering",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-10-21T13:56:45.000Z",
-      "fetchedAt": "2026-11-13T12:32:16.890Z",
-      "score": 18,
-      "topics": [
-        "security"
-      ]
-    },
-    {
       "id": "6415b2c690b14566",
       "category": "technology",
       "title": "The Human Fingerprint on Earth’s Water Cycle",
@@ -1102,7 +1116,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 22,
       "topics": [
         "models"
@@ -1134,7 +1148,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 22,
       "topics": [
         "inference"
@@ -1150,7 +1164,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "inference",
@@ -1168,7 +1182,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -1185,7 +1199,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1201,7 +1215,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
+      "fetchedAt": "2026-12-02T21:56:52.764Z",
       "score": 19,
       "topics": [
         "kernels",
