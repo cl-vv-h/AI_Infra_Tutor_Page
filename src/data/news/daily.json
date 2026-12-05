@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:27:26.370Z",
+  "generatedAt": "2026-12-05T08:18:43.447Z",
   "status": "ready",
   "lookbackHours": 48,
   "sourceCount": 39,
@@ -13,8 +13,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 37,
-      "latestPublishedAt": "2026-12-04T22:26:29.000Z",
+      "entryCount": 32,
+      "latestPublishedAt": "2026-12-05T06:57:02.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -27,7 +27,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 54,
-      "latestPublishedAt": "2026-12-04T21:14:42.000Z",
+      "latestPublishedAt": "2026-12-05T07:16:33.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -39,8 +39,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 149,
-      "latestPublishedAt": "2026-12-04T23:22:00.000Z",
+      "entryCount": 150,
+      "latestPublishedAt": "2026-12-05T07:46:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-04T21:50:58.000Z",
+      "latestPublishedAt": "2026-12-05T07:31:48.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -66,7 +66,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-04T22:00:00.000Z",
+      "latestPublishedAt": "2026-12-05T01:32:09.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,8 +105,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-04T22:07:35.000Z",
-      "selectedCount": 2,
+      "latestPublishedAt": "2026-12-05T01:29:08.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -144,7 +144,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-04T17:19:39.000Z",
+      "latestPublishedAt": "2026-12-05T05:05:00.000Z",
       "selectedCount": 3,
       "libraryCount": 6
     },
@@ -197,7 +197,7 @@
       "channel": "feed",
       "entryCount": 46,
       "latestPublishedAt": "2026-12-04T07:00:00.000Z",
-      "selectedCount": 2,
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -236,7 +236,7 @@
       "channel": "feed",
       "entryCount": 4,
       "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-04T21:16:54.000Z",
+      "latestPublishedAt": "2026-12-05T07:38:10.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -275,7 +275,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-04T17:45:22.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -287,7 +287,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-04T20:57:39.000Z",
+      "latestPublishedAt": "2026-12-05T07:34:55.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -300,8 +300,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 100,
-      "latestPublishedAt": "2026-12-04T21:06:00.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-05T03:30:00.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -350,13 +350,9 @@
       "category": "ai",
       "type": "release",
       "state": "ok",
-      "channel": "github-api",
-      "feedFailure": {
-        "state": "unavailable",
-        "httpStatus": 500
-      },
-      "entryCount": 30,
-      "latestPublishedAt": "2026-12-04T22:25:32.000Z",
+      "channel": "feed",
+      "entryCount": 10,
+      "latestPublishedAt": "2026-12-04T23:33:38.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -383,7 +379,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-04T01:43:47.000Z",
-      "selectedCount": 2,
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -521,15 +517,15 @@
     {
       "id": "5dde9adaf4cf6fe0",
       "category": "ai",
-      "title": "sglang · v1.0.0",
+      "title": "v1.0.0",
       "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. A cleaner interface. The options deprecated in 0.5 are removed, and admin routes need their own key. Invalid requests get a 4xx. In the cases fixed in this r",
       "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
       "source": "SGLang Releases",
       "sourceCountry": "International",
       "sourceType": "release",
-      "publishedAt": "2026-12-04T22:25:32.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 33.7,
+      "publishedAt": "2026-12-04T23:33:38.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 31.8,
       "topics": [
         "inference",
         "kernels",
@@ -549,8 +545,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T17:49:23.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 33.6,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 31.4,
       "topics": [
         "inference"
       ]
@@ -565,8 +561,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-04T16:05:12.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 33.2,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 30.9,
       "topics": [
         "training"
       ]
@@ -581,8 +577,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 33.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 30.9,
       "topics": [
         "hardware",
         "training"
@@ -598,14 +594,108 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T12:19:57.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 31.2,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 29,
       "topics": [
         "inference",
         "kernels",
         "models",
         "training"
       ]
+    },
+    {
+      "id": "48a66a7b3cc9c3d3",
+      "category": "world",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:25:00.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 28.5,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "71862b5e79252e7a",
+      "category": "world",
+      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+      "summary": "Around 30 workers including at least two Australians have been taken hostage, authorities said Saturday in what has been described as a militant attack on a Canadian-run copper and gold project, as security fears threaten Islamabad’s drive to attract foreign investment.",
+      "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:12:11.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 28.5,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "7bf3af44f3754681",
+      "category": "world",
+      "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+      "summary": "US President Donald Trump has named UN Ambassador Mike Waltz as his next press secretary, returning the former national security adviser to the administration’s inner circle despite the security scandal that forced him from the role. Waltz, will take office on Jan 01, fills a post that has largely been vacant since Karoline Leavitt left in August 2026, except for a five-day stint filled by Katie Zacharia in October 2026.",
+      "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:00:46.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 28.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "89060252d3720cec",
+      "category": "world",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T05:25:10.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 28.3,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "05e9ed3c92d7b8e6",
+      "category": "world",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T03:48:08.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 27.9,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "600c086745235344",
+      "category": "technology",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-05T00:20:06.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 27,
+      "topics": []
     },
     {
       "id": "f0807b27a48c9f53",
@@ -617,8 +707,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 29.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 26.9,
       "topics": [
         "kernels",
         "hardware",
@@ -635,27 +725,11 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 29.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 26.9,
       "topics": [
         "inference",
         "hardware"
-      ]
-    },
-    {
-      "id": "05e9ed3c92d7b8e6",
-      "category": "world",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T22:26:29.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28.7,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -668,8 +742,8 @@
       "sourceCountry": "Qatar",
       "sourceType": "news",
       "publishedAt": "2026-12-04T21:35:44.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28.5,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 26.3,
       "topics": [
         "security"
       ]
@@ -684,26 +758,10 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T17:25:36.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28.5,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 26.3,
       "topics": [
         "kernels"
-      ]
-    },
-    {
-      "id": "dba2efbfabdca79a",
-      "category": "world",
-      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-      "summary": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28.4,
-      "topics": [
-        "hardware"
       ]
     },
     {
@@ -716,8 +774,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T16:45:45.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28.3,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 26.1,
       "topics": []
     },
     {
@@ -730,8 +788,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-04T20:27:04.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28.2,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 26,
       "topics": [
         "security"
       ]
@@ -746,8 +804,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T15:30:06.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 28,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 25.8,
       "topics": []
     },
     {
@@ -760,24 +818,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-04T18:42:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.8,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "5fa7d046b894ef23",
-      "category": "world",
-      "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-      "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T18:31:20.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.8,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 25.6,
       "topics": [
         "security"
       ]
@@ -792,8 +834,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-04T18:19:52.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.7,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 25.5,
       "topics": [
         "security"
       ]
@@ -808,8 +850,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T18:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.6,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 25.4,
       "topics": [
         "kernels",
         "hardware"
@@ -825,24 +867,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-04T16:18:47.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.2,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "ae41f9d3129b5661",
-      "category": "world",
-      "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
-      "summary": "Senior Hezbollah official Wafiq Safa vowed on Friday to \"cut off the hand\" of anyone targeting the group's members or weapons, as supporters clashed with security forces near the prime minister's office in Beirut on a fourth day of protests against government moves to disarm the Iran-backed movement.",
-      "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T16:13:15.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.2,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 25,
       "topics": [
         "security"
       ]
@@ -857,10 +883,40 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T15:55:32.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 27.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 24.9,
       "topics": [
         "models"
+      ]
+    },
+    {
+      "id": "d561b0ffe0b8f915",
+      "category": "technology",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-05T05:05:00.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 24.2,
+      "topics": []
+    },
+    {
+      "id": "9d4e96af3d951faf",
+      "category": "world",
+      "title": "Man in hospital after being shot by ICE officer in Texas",
+      "summary": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T04:33:57.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 24.1,
+      "topics": [
+        "security"
       ]
     },
     {
@@ -873,8 +929,24 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-04T12:41:08.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 26.3,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 24.1,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "4dece30dd6952da5",
+      "category": "world",
+      "title": "US immigration agent shoots, critically injures man in Texas",
+      "summary": "The man was hospitalized and is undergoing surgery, according to police officials in San Antonio. It is the latest such incident amid the Trump administration's immigration crackdown.",
+      "url": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T03:24:00.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 23.8,
       "topics": [
         "security"
       ]
@@ -889,8 +961,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-04T14:59:01.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 25.9,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 23.7,
       "topics": [
         "security"
       ]
@@ -905,11 +977,25 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-04T14:45:33.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 25.8,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 23.6,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "a1ee3bd70efbf559",
+      "category": "world",
+      "title": "Why Europe is struggling to contain the rise of the far right",
+      "summary": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:08:25.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 23.5,
+      "topics": []
     },
     {
       "id": "0f2a13bdfd193088",
@@ -921,8 +1007,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 25.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 22.9,
       "topics": [
         "models"
       ]
@@ -937,8 +1023,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 25.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 22.9,
       "topics": [
         "inference",
         "models"
@@ -954,8 +1040,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 25.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 22.9,
       "topics": [
         "inference",
         "kernels",
@@ -973,8 +1059,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-03T15:31:39.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 25,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 22.8,
       "topics": [
         "inference",
         "hardware",
@@ -991,29 +1077,13 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-03T14:33:49.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 24.8,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 22.6,
       "topics": [
         "inference",
         "kernels",
         "hardware",
         "models"
-      ]
-    },
-    {
-      "id": "c26cc7bbdfef3ce5",
-      "category": "world",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T20:54:46.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 24.4,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -1026,8 +1096,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-03T13:13:12.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 24.4,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 22.2,
       "topics": [
         "inference",
         "kernels",
@@ -1046,8 +1116,22 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "institution",
       "publishedAt": "2026-12-04T12:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 24.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.9,
+      "topics": []
+    },
+    {
+      "id": "d2371872e3fae0c8",
+      "category": "world",
+      "title": "The world is leaving people behind",
+      "summary": "The contrast between the market value of a handful of talented individuals and that of the tens of millions of hard-working men and women who were able to thrive in yesterday’s economic environment could hardly be more striking. Leer más",
+      "url": "https://www.batimes.com.ar/news/opinion-and-analysis/the-world-is-leaving-people-behind.phtml",
+      "source": "Buenos Aires Times",
+      "sourceCountry": "Argentina",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T03:30:00.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.8,
       "topics": []
     },
     {
@@ -1060,8 +1144,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-04T22:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 23.6,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.4,
       "topics": []
     },
     {
@@ -1074,8 +1158,8 @@
       "sourceCountry": "United States",
       "sourceType": "institution",
       "publishedAt": "2026-12-04T21:30:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 23.5,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.3,
       "topics": []
     },
     {
@@ -1088,25 +1172,51 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-04T17:19:39.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 23.5,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.3,
       "topics": []
     },
     {
-      "id": "e853881808d7b0c9",
+      "id": "b9cb619736d6ecbd",
       "category": "world",
-      "title": "Estonia's border closure with Russia leaves families divided as others dig in",
-      "summary": "On Monday, Estonia closed its three border crossings with Russia in response to an attempted sabotage attack on a drone manufacturer in the capital. Estonia blames Moscow for that and numerous other incidents - as tensions between the two countries rise. While nearly two thirds of Estonia’s population say they would contribute to national defense in the event of Russian aggression, opinions in the border areas are divided. For some - the border closure is a tragedy while others are helping the army dig trenches. Ou",
-      "url": "https://www.france24.com/en/video/20261204-estonia-s-border-closure-with-russia-leaves-families-divided-as-others-dig-in",
-      "source": "France 24",
-      "sourceCountry": "France",
+      "title": "OECD cuts Argentina 2026 growth forecast to just 0.8%",
+      "summary": "Adding to string of negative headlines for President Javier Milei, Organisation for Economic Co-operation and Development downgrades its growth projection for the third consecutive time, predicting 0.8% improvement in GDP this year and inflation of 33%. Leer más",
+      "url": "https://www.batimes.com.ar/news/economy/oecd-cuts-argentina-2026-growth-forecast-to-just-08.phtml",
+      "source": "Buenos Aires Times",
+      "sourceCountry": "Argentina",
       "sourceType": "news",
-      "publishedAt": "2026-12-04T16:17:53.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 23.2,
-      "topics": [
-        "security"
-      ]
+      "publishedAt": "2026-12-05T01:06:19.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.2,
+      "topics": []
+    },
+    {
+      "id": "bb4d512232116e6a",
+      "category": "finance",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-04T21:14:42.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21.2,
+      "topics": []
+    },
+    {
+      "id": "d4a1462523892efc",
+      "category": "ai",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 21,
+      "topics": []
     },
     {
       "id": "67ac496023f96a7a",
@@ -1118,39 +1228,11 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 23.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.9,
       "topics": [
         "security"
       ]
-    },
-    {
-      "id": "af3092a7bbe941c1",
-      "category": "technology",
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-04T15:22:27.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 23,
-      "topics": []
-    },
-    {
-      "id": "7fee33d40f890487",
-      "category": "technology",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-04T15:01:22.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.9,
-      "topics": []
     },
     {
       "id": "2345823731e3ed33",
@@ -1162,8 +1244,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-04T07:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.9,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.7,
       "topics": []
     },
     {
@@ -1176,8 +1258,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T19:00:02.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.9,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.7,
       "topics": []
     },
     {
@@ -1190,29 +1272,9 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-04T22:07:35.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.5,
       "topics": []
-    },
-    {
-      "id": "5549ddd326f4b225",
-      "category": "ai",
-      "title": "Release v0.7.7rc1",
-      "summary": "What's Changed perf(batch_invariant): sampling host overhead, precompile pools and kernel variants by @bkryu in #9695 test(attention): decline the cuDNN paged auto plan with a soft cap, not FP16 by @jimmyzho in #9785 fix(fa3): prevent silent numerical errors in Hopper FP16/BF16 prefill by @moonlightleaf in #6160 Add Nemotron tanh clamped sqrelu to TRTLLM path by @mathemakitten in #7496 fix(autotuner): re-rank rank_tactics shortlists when the tactic pool changes by @leejnau in #9790 refactor(moe_ep): organize kernel",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7rc1",
-      "source": "FlashInfer Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-03T06:18:27.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.7,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training"
-      ]
     },
     {
       "id": "4ff9f9d6259f935f",
@@ -1224,22 +1286,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T01:43:47.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.6,
-      "topics": []
-    },
-    {
-      "id": "1a171578e3a94f9c",
-      "category": "world",
-      "title": "Stories that caught our eye: November 27 to December 4 2026",
-      "summary": "A selection of the stories that caught our eye over the last seven days (or so) in Argentina. Leer más",
-      "url": "https://www.batimes.com.ar/news/argentina/stories-that-caught-our-eye-november-27-to-december-4-2026.phtml",
-      "source": "Buenos Aires Times",
-      "sourceCountry": "Argentina",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T21:06:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.4,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.4,
       "topics": []
     },
     {
@@ -1252,25 +1300,9 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-04T21:02:42.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.4,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.2,
       "topics": []
-    },
-    {
-      "id": "7cacdc130a3c778f",
-      "category": "world",
-      "title": "Why more Sri Lankans choose Germany for vocational training",
-      "summary": "Germany's shortage of skilled workers is creating new opportunities for young Sri Lankans through vocational training programs that combine education with paid work.",
-      "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T13:14:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.4,
-      "topics": [
-        "training"
-      ]
     },
     {
       "id": "35622af0bb03c934",
@@ -1282,8 +1314,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-03T17:11:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22.4,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 20.2,
       "topics": []
     },
     {
@@ -1296,22 +1328,22 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-04T19:39:23.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 22,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 19.8,
       "topics": []
     },
     {
-      "id": "b18eb55f83008743",
-      "category": "world",
-      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-      "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-      "source": "NPR World",
-      "sourceCountry": "United States",
+      "id": "7063ffed36fb5d93",
+      "category": "finance",
+      "title": "Thousands of toys on offer from £1 at charity sale",
+      "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
       "sourceType": "news",
-      "publishedAt": "2026-12-04T17:45:22.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 21.6,
+      "publishedAt": "2026-12-05T07:16:33.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 19.7,
       "topics": []
     },
     {
@@ -1324,22 +1356,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-04T17:10:18.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 21.4,
-      "topics": []
-    },
-    {
-      "id": "e12b99cc2c4171a0",
-      "category": "world",
-      "title": "Looking at Afghanistan's failed 'Bonn Agreement' 25 years later",
-      "summary": "In 2001, an agreement envisioning a post-Taliban political order in Afghanistan led to optimism for the future. Twenty-five years later, DW looks at what went wrong.",
-      "url": "https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T13:01:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 21.4,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 19.2,
       "topics": []
     },
     {
@@ -1352,36 +1370,22 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-04T13:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 21.4,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 19.2,
       "topics": []
     },
     {
-      "id": "cb3bd523ee1bece4",
+      "id": "e8ae38187ce5fe2e",
       "category": "finance",
-      "title": "Designer Sir Paul Smith pledges estate to foundation",
-      "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
-      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
+      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
       "sourceType": "news",
-      "publishedAt": "2026-12-04T12:37:44.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 21.3,
-      "topics": []
-    },
-    {
-      "id": "8e90a804ec88d7d1",
-      "category": "finance",
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T12:17:21.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 21.2,
+      "publishedAt": "2026-12-05T01:32:09.000Z",
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 18.3,
       "topics": []
     },
     {
@@ -1394,22 +1398,8 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-04T08:15:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 20.2,
-      "topics": []
-    },
-    {
-      "id": "543964fe79ae292d",
-      "category": "finance",
-      "title": "Malaysia's AirAsia to add carbon surcharge on international routes",
-      "summary": "The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15.",
-      "url": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T08:06:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 20.2,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 18,
       "topics": []
     },
     {
@@ -1422,8 +1412,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T12:13:29.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 20.2,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 18,
       "topics": []
     },
     {
@@ -1436,36 +1426,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T17:00:20.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 18.4,
-      "topics": []
-    },
-    {
-      "id": "d84a9a974233742c",
-      "category": "finance",
-      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
-      "summary": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
-      "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
-      "source": "Bank for International Settlements",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 11.1,
-      "topics": []
-    },
-    {
-      "id": "7a81e62a64d2954e",
-      "category": "finance",
-      "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-02T23:50:00.000Z",
-      "fetchedAt": "2026-12-04T23:27:26.370Z",
-      "score": 11.1,
+      "fetchedAt": "2026-12-05T08:18:43.447Z",
+      "score": 16.2,
       "topics": []
     }
   ]
