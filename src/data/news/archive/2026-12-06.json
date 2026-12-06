@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T13:51:54.516Z",
+  "generatedAt": "2026-12-06T22:53:21.985Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 39,
-  "failedSourceCount": 0,
+  "sourceCount": 38,
+  "failedSourceCount": 1,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -13,8 +13,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 26,
-      "latestPublishedAt": "2026-12-06T13:24:41.000Z",
+      "entryCount": 34,
+      "latestPublishedAt": "2026-12-06T21:27:27.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -26,8 +26,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 54,
-      "latestPublishedAt": "2026-12-06T13:49:15.000Z",
+      "entryCount": 55,
+      "latestPublishedAt": "2026-12-06T18:46:09.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 149,
-      "latestPublishedAt": "2026-12-06T11:56:00.000Z",
+      "latestPublishedAt": "2026-12-06T19:30:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-06T13:08:52.000Z",
+      "latestPublishedAt": "2026-12-06T22:19:56.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,8 +65,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 20,
-      "latestPublishedAt": "2026-12-06T08:03:34.000Z",
+      "entryCount": 9,
+      "latestPublishedAt": "2026-12-06T14:48:19.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-05T20:22:40.000Z",
+      "latestPublishedAt": "2026-12-06T21:42:49.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -118,7 +118,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-06T12:15:42.000Z",
+      "latestPublishedAt": "2026-12-06T17:29:12.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -141,11 +141,12 @@
       "country": "United States",
       "category": "technology",
       "type": "research",
-      "state": "ok",
+      "state": "unavailable",
       "channel": "feed",
-      "entryCount": 10,
-      "latestPublishedAt": "2026-12-06T05:05:00.000Z",
-      "selectedCount": 3,
+      "httpStatus": 429,
+      "entryCount": 0,
+      "latestPublishedAt": null,
+      "selectedCount": 0,
       "libraryCount": 6
     },
     {
@@ -171,7 +172,7 @@
       "channel": "feed",
       "entryCount": 20,
       "latestPublishedAt": "2026-12-04T21:30:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -248,7 +249,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 30,
-      "latestPublishedAt": "2026-12-05T12:00:00.000Z",
+      "latestPublishedAt": "2026-12-06T12:00:00.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -261,7 +262,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-06T12:45:25.000Z",
+      "latestPublishedAt": "2026-12-06T21:46:25.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,8 +275,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-06T09:20:25.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-06T22:49:07.000Z",
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -287,8 +288,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-06T13:31:59.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-06T21:52:04.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -301,7 +302,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-06T03:19:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -314,7 +315,7 @@
       "channel": "feed",
       "entryCount": 928,
       "latestPublishedAt": "2026-12-04T15:30:06.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -340,7 +341,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-04T16:05:12.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 4
     },
     {
@@ -365,7 +366,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-04T17:25:36.000Z",
+      "latestPublishedAt": "2026-12-06T19:43:58.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -418,7 +419,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-04T16:45:45.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -431,7 +432,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-04T17:49:23.000Z",
-      "selectedCount": 2,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -515,6 +516,449 @@
   ],
   "items": [
     {
+      "id": "216fbb7bdcaee846",
+      "category": "ai",
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "source": "vLLM Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-06T19:43:58.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 29.2,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "3838c0d0d6800f09",
+      "category": "world",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T22:19:56.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 28.9,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "3335ae38f49326b2",
+      "category": "world",
+      "title": "Hezbollah supporters block Beirut airport route amid government clashes",
+      "summary": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Joseph Aoun called for demonstrations to remain peaceful.",
+      "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T21:46:25.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 28.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "6fa44753640a9066",
+      "category": "world",
+      "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+      "summary": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
+      "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T09:55:01.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 25.8,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "0cefa3eb49c2386c",
+      "category": "world",
+      "title": "Thousands take to Mexico's streets to protest electoral rules",
+      "summary": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party, Morena.",
+      "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T20:35:09.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.4,
+      "topics": []
+    },
+    {
+      "id": "d758a770db7d0238",
+      "category": "world",
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.3,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "14ab1d23742b1be4",
+      "category": "world",
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T19:37:35.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.2,
+      "topics": []
+    },
+    {
+      "id": "a7aa72dbafeca8c4",
+      "category": "world",
+      "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+      "summary": "Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
+      "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T19:30:00.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.2,
+      "topics": []
+    },
+    {
+      "id": "9565b289604bcf24",
+      "category": "world",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T19:28:45.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.1,
+      "topics": []
+    },
+    {
+      "id": "54c054b7392b9760",
+      "category": "world",
+      "title": "Gambian president wins third term in tight election",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:53:33.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23,
+      "topics": []
+    },
+    {
+      "id": "75677ff4a9fa86a1",
+      "category": "world",
+      "title": "Gambia: President Adama Barrow wins re-election",
+      "summary": "Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term.",
+      "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:11:00.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.8,
+      "topics": []
+    },
+    {
+      "id": "eab68759e8878233",
+      "category": "world",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:02:44.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.8,
+      "topics": []
+    },
+    {
+      "id": "095009cb52343b48",
+      "category": "ai",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.7,
+      "topics": []
+    },
+    {
+      "id": "74405e844b47ad79",
+      "category": "world",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T16:45:42.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.5,
+      "topics": []
+    },
+    {
+      "id": "ddce24482df0640e",
+      "category": "world",
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "summary": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T20:01:00.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.3,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "5dde9adaf4cf6fe0",
+      "category": "ai",
+      "title": "v1.0.0",
+      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. A cleaner interface. The options deprecated in 0.5 are removed, and admin routes need their own key. Invalid requests get a 4xx. In the cases fixed in this r",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "source": "SGLang Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-04T23:33:38.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.2,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training",
+        "security"
+      ]
+    },
+    {
+      "id": "1fe8680c826adda9",
+      "category": "finance",
+      "title": "Business secretary warns against laws to slow AI development",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T14:43:37.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22,
+      "topics": []
+    },
+    {
+      "id": "d7749aa856b6d3ba",
+      "category": "world",
+      "title": "Zamane festival celebrates Ahidous song, an Amazigh heritage",
+      "summary": "In the Drâa Valley, more than 150 Ahidous musicians gather on stage and on the dunes. This Amazigh chant, passed down orally, is at the heart of the festival",
+      "url": "https://www.africanews.com/2026/12/06/zamane-festival-celebrates-ahidous-song-an-amazigh-heritage/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T16:33:50.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 21.4,
+      "topics": []
+    },
+    {
+      "id": "17b14a740190204a",
+      "category": "ai",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 21.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "25e4fc612b1e23ae",
+      "category": "world",
+      "title": "New fighting in Somalia's Baidoa as state forces, ex-leader's loyalists clash",
+      "summary": "The clashes are the latest escalation in a dispute over control of South West State. Somalia’s federal government rejected the disputed reelection of regional President Abdiaziz Hassan Mohamed Laftagareen in March",
+      "url": "https://www.africanews.com/2026/12/06/new-fighting-in-somalias-baidoa-as-state-forces-ex-leaders-loyalists-clash/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T14:06:13.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 20.8,
+      "topics": []
+    },
+    {
+      "id": "413ddb58a4197a4b",
+      "category": "world",
+      "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
+      "summary": "Around 500 people dressed as Santa Claus paraded through the streets of Chișinău on Saturday 5 December 2026, marking the start of the festive season. The festivities culminated in the lighting of the city's Christmas tree as heavy snow began to fall.",
+      "url": "https://www.africanews.com/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T13:31:59.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 20.7,
+      "topics": []
+    },
+    {
+      "id": "5f3a9762f8b5b07f",
+      "category": "finance",
+      "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T08:03:34.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 20.3,
+      "topics": []
+    },
+    {
+      "id": "cda74a728c94930b",
+      "category": "technology",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T12:00:40.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 19.3,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "860d232bb7f9e8da",
+      "category": "finance",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:46:09.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 19,
+      "topics": []
+    },
+    {
+      "id": "c980cfe339ca431a",
+      "category": "ai",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 18.5,
+      "topics": []
+    },
+    {
+      "id": "2284e21cf8ba3494",
+      "category": "finance",
+      "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/blanche-says-us-investigating-nvidia-because-who-they-are-6607936",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T14:48:19.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 18,
+      "topics": []
+    },
+    {
+      "id": "c8d9ccf8a1551cdc",
+      "category": "technology",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T17:29:12.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 17.6,
+      "topics": []
+    },
+    {
+      "id": "19a816fc402ed098",
+      "category": "finance",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T12:58:27.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 17.5,
+      "topics": []
+    },
+    {
+      "id": "afd4df332ad6e651",
+      "category": "technology",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 16.3,
+      "topics": []
+    },
+    {
+      "id": "8ea36adc7d4d5477",
+      "category": "finance",
+      "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:32:50.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 14.7,
+      "topics": []
+    },
+    {
       "id": "2e4a2783d98c70f5",
       "category": "world",
       "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
@@ -547,54 +991,6 @@
       ]
     },
     {
-      "id": "6fa44753640a9066",
-      "category": "world",
-      "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-      "summary": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
-      "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T09:55:01.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 28,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "d758a770db7d0238",
-      "category": "world",
-      "title": "‘Paralysed’ Security Council stalls UN chief election",
-      "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 25.5,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "ddce24482df0640e",
-      "category": "world",
-      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-      "summary": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
-      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T20:01:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24.5,
-      "topics": [
-        "security"
-      ]
-    },
-    {
       "id": "13c8d07af9714340",
       "category": "world",
       "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
@@ -611,41 +1007,6 @@
       ]
     },
     {
-      "id": "5dde9adaf4cf6fe0",
-      "category": "ai",
-      "title": "v1.0.0",
-      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. A cleaner interface. The options deprecated in 0.5 are removed, and admin routes need their own key. Invalid requests get a 4xx. In the cases fixed in this r",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "source": "SGLang Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-04T23:33:38.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24.4,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training",
-        "security"
-      ]
-    },
-    {
-      "id": "1fe8680c826adda9",
-      "category": "finance",
-      "title": "Business secretary warns against laws to slow AI development",
-      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T13:49:15.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24,
-      "topics": []
-    },
-    {
       "id": "0fba8412088af764",
       "category": "technology",
       "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
@@ -659,22 +1020,6 @@
       "score": 24,
       "topics": [
         "inference"
-      ]
-    },
-    {
-      "id": "17b14a740190204a",
-      "category": "ai",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.6,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -769,20 +1114,6 @@
       ]
     },
     {
-      "id": "413ddb58a4197a4b",
-      "category": "world",
-      "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
-      "summary": "Around 500 people dressed as Santa Claus paraded through the streets of Chișinău on Saturday 5 December 2026, marking the start of the festive season. The festivities culminated in the lighting of the city's Christmas tree as heavy snow began to fall.",
-      "url": "https://www.africanews.com/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T13:31:59.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 22.9,
-      "topics": []
-    },
-    {
       "id": "a4b5ccf9d70ad8a5",
       "category": "technology",
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
@@ -794,20 +1125,6 @@
       "publishedAt": "2026-12-06T05:05:00.000Z",
       "fetchedAt": "2026-12-06T13:51:54.516Z",
       "score": 22.8,
-      "topics": []
-    },
-    {
-      "id": "5f3a9762f8b5b07f",
-      "category": "finance",
-      "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T08:03:34.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 22.5,
       "topics": []
     },
     {
@@ -823,22 +1140,6 @@
       "fetchedAt": "2026-12-06T13:51:54.516Z",
       "score": 22.1,
       "topics": []
-    },
-    {
-      "id": "cda74a728c94930b",
-      "category": "technology",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T12:00:40.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 21.5,
-      "topics": [
-        "security"
-      ]
     },
     {
       "id": "75125446569c969c",
@@ -901,20 +1202,6 @@
       "topics": []
     },
     {
-      "id": "19a816fc402ed098",
-      "category": "finance",
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T12:58:27.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 19.8,
-      "topics": []
-    },
-    {
       "id": "600c086745235344",
       "category": "technology",
       "title": "Sols 5091-5096: The Little Camera That Could",
@@ -973,20 +1260,6 @@
       "topics": []
     },
     {
-      "id": "afd4df332ad6e651",
-      "category": "technology",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T12:15:42.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 18.6,
-      "topics": []
-    },
-    {
       "id": "38b9cd993f3b3ebe",
       "category": "ai",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -1029,20 +1302,6 @@
       "topics": [
         "security"
       ]
-    },
-    {
-      "id": "8ea36adc7d4d5477",
-      "category": "finance",
-      "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T09:32:50.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 16.9,
-      "topics": []
     },
     {
       "id": "d561b0ffe0b8f915",

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T13:51:54.516Z",
+  "generatedAt": "2026-12-06T22:53:21.985Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 39,
-  "failedSourceCount": 0,
+  "sourceCount": 38,
+  "failedSourceCount": 1,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -13,8 +13,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 26,
-      "latestPublishedAt": "2026-12-06T13:24:41.000Z",
+      "entryCount": 34,
+      "latestPublishedAt": "2026-12-06T21:27:27.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -26,8 +26,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 54,
-      "latestPublishedAt": "2026-12-06T13:49:15.000Z",
+      "entryCount": 55,
+      "latestPublishedAt": "2026-12-06T18:46:09.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 149,
-      "latestPublishedAt": "2026-12-06T11:56:00.000Z",
+      "latestPublishedAt": "2026-12-06T19:30:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-06T13:08:52.000Z",
+      "latestPublishedAt": "2026-12-06T22:19:56.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,8 +65,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 20,
-      "latestPublishedAt": "2026-12-06T08:03:34.000Z",
+      "entryCount": 9,
+      "latestPublishedAt": "2026-12-06T14:48:19.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-05T20:22:40.000Z",
+      "latestPublishedAt": "2026-12-06T21:42:49.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -118,7 +118,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-06T12:15:42.000Z",
+      "latestPublishedAt": "2026-12-06T17:29:12.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -141,11 +141,12 @@
       "country": "United States",
       "category": "technology",
       "type": "research",
-      "state": "ok",
+      "state": "unavailable",
       "channel": "feed",
-      "entryCount": 10,
-      "latestPublishedAt": "2026-12-06T05:05:00.000Z",
-      "selectedCount": 3,
+      "httpStatus": 429,
+      "entryCount": 0,
+      "latestPublishedAt": null,
+      "selectedCount": 0,
       "libraryCount": 6
     },
     {
@@ -171,7 +172,7 @@
       "channel": "feed",
       "entryCount": 20,
       "latestPublishedAt": "2026-12-04T21:30:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -248,7 +249,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 30,
-      "latestPublishedAt": "2026-12-05T12:00:00.000Z",
+      "latestPublishedAt": "2026-12-06T12:00:00.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -261,7 +262,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-06T12:45:25.000Z",
+      "latestPublishedAt": "2026-12-06T21:46:25.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,8 +275,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-06T09:20:25.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-06T22:49:07.000Z",
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -287,8 +288,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-06T13:31:59.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-06T21:52:04.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -301,7 +302,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-06T03:19:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -314,7 +315,7 @@
       "channel": "feed",
       "entryCount": 928,
       "latestPublishedAt": "2026-12-04T15:30:06.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -340,7 +341,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-04T16:05:12.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 4
     },
     {
@@ -365,7 +366,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-04T17:25:36.000Z",
+      "latestPublishedAt": "2026-12-06T19:43:58.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -418,7 +419,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-04T16:45:45.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -431,7 +432,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-04T17:49:23.000Z",
-      "selectedCount": 2,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -515,33 +516,49 @@
   ],
   "items": [
     {
-      "id": "2e4a2783d98c70f5",
+      "id": "216fbb7bdcaee846",
+      "category": "ai",
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "source": "vLLM Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-06T19:43:58.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 29.2,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "3838c0d0d6800f09",
       "category": "world",
-      "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
-      "summary": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
-      "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceCountry": "Qatar",
       "sourceType": "news",
-      "publishedAt": "2026-12-06T13:08:52.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 28.8,
+      "publishedAt": "2026-12-06T22:19:56.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 28.9,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "8330cbea6c014f8c",
+      "id": "3335ae38f49326b2",
       "category": "world",
-      "title": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
-      "summary": "Greek Prime Minister Mitsotakis said ‘Trump was right’ to push Europeans to take responsibility for their own security.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
+      "title": "Hezbollah supporters block Beirut airport route amid government clashes",
+      "summary": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Joseph Aoun called for demonstrations to remain peaceful.",
+      "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+      "source": "France 24",
+      "sourceCountry": "France",
       "sourceType": "news",
-      "publishedAt": "2026-12-06T13:05:09.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 28.8,
+      "publishedAt": "2026-12-06T21:46:25.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 28.7,
       "topics": [
         "security"
       ]
@@ -556,11 +573,25 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-06T09:55:01.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 28,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 25.8,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "0cefa3eb49c2386c",
+      "category": "world",
+      "title": "Thousands take to Mexico's streets to protest electoral rules",
+      "summary": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party, Morena.",
+      "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T20:35:09.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.4,
+      "topics": []
     },
     {
       "id": "d758a770db7d0238",
@@ -572,11 +603,123 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-05T12:00:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 25.5,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.3,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "14ab1d23742b1be4",
+      "category": "world",
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T19:37:35.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.2,
+      "topics": []
+    },
+    {
+      "id": "a7aa72dbafeca8c4",
+      "category": "world",
+      "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+      "summary": "Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
+      "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T19:30:00.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.2,
+      "topics": []
+    },
+    {
+      "id": "9565b289604bcf24",
+      "category": "world",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T19:28:45.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23.1,
+      "topics": []
+    },
+    {
+      "id": "54c054b7392b9760",
+      "category": "world",
+      "title": "Gambian president wins third term in tight election",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:53:33.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 23,
+      "topics": []
+    },
+    {
+      "id": "75677ff4a9fa86a1",
+      "category": "world",
+      "title": "Gambia: President Adama Barrow wins re-election",
+      "summary": "Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term.",
+      "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:11:00.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.8,
+      "topics": []
+    },
+    {
+      "id": "eab68759e8878233",
+      "category": "world",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T18:02:44.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.8,
+      "topics": []
+    },
+    {
+      "id": "095009cb52343b48",
+      "category": "ai",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.7,
+      "topics": []
+    },
+    {
+      "id": "74405e844b47ad79",
+      "category": "world",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T16:45:42.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.5,
+      "topics": []
     },
     {
       "id": "ddce24482df0640e",
@@ -588,24 +731,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-05T20:01:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24.5,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "13c8d07af9714340",
-      "category": "world",
-      "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
-      "summary": "Hezbollah leader Naim Qassem said Saturday that the Iran-backed group would continue its campaign of protests and other forms of civil action against Lebanon's government, which he accused of threatening the militant group's \"existence\". Prime Minister Nawaf Salam said more than 80 soldiers and security forces have been hurt in clashes this week.",
-      "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T19:27:20.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24.4,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.3,
       "topics": [
         "security"
       ]
@@ -620,8 +747,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T23:33:38.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24.4,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22.2,
       "topics": [
         "inference",
         "kernels",
@@ -640,26 +767,24 @@
       "source": "BBC Business",
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
-      "publishedAt": "2026-12-06T13:49:15.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24,
+      "publishedAt": "2026-12-06T14:43:37.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 22,
       "topics": []
     },
     {
-      "id": "0fba8412088af764",
-      "category": "technology",
-      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-04T17:49:23.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 24,
-      "topics": [
-        "inference"
-      ]
+      "id": "d7749aa856b6d3ba",
+      "category": "world",
+      "title": "Zamane festival celebrates Ahidous song, an Amazigh heritage",
+      "summary": "In the Drâa Valley, more than 150 Ahidous musicians gather on stage and on the dunes. This Amazigh chant, passed down orally, is at the heart of the festival",
+      "url": "https://www.africanews.com/2026/12/06/zamane-festival-celebrates-ahidous-song-an-amazigh-heritage/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T16:33:50.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 21.4,
+      "topics": []
     },
     {
       "id": "17b14a740190204a",
@@ -671,102 +796,25 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-05T20:22:40.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.6,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 21.4,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "67e8b9cee2891760",
-      "category": "ai",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "summary": "General Science",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "source": "Google Research",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-04T16:05:12.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.6,
-      "topics": [
-        "training"
-      ]
-    },
-    {
-      "id": "f904b2c12d4fb7fe",
-      "category": "technology",
-      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
-      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.5,
-      "topics": [
-        "hardware",
-        "training"
-      ]
-    },
-    {
-      "id": "86943fc5e94ea889",
+      "id": "25e4fc612b1e23ae",
       "category": "world",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
+      "title": "New fighting in Somalia's Baidoa as state forces, ex-leader's loyalists clash",
+      "summary": "The clashes are the latest escalation in a dispute over control of South West State. Somalia’s federal government rejected the disputed reelection of regional President Abdiaziz Hassan Mohamed Laftagareen in March",
+      "url": "https://www.africanews.com/2026/12/06/new-fighting-in-somalias-baidoa-as-state-forces-ex-leaders-loyalists-clash/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
       "sourceType": "news",
-      "publishedAt": "2026-12-06T10:51:18.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.2,
+      "publishedAt": "2026-12-06T14:06:13.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 20.8,
       "topics": []
-    },
-    {
-      "id": "d9310525f788b851",
-      "category": "world",
-      "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-      "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T10:30:54.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.2,
-      "topics": []
-    },
-    {
-      "id": "df6f4fe0f1538b39",
-      "category": "world",
-      "title": "France's Le Pen meets Meloni with eye on new European alliances",
-      "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.",
-      "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T10:16:44.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23.1,
-      "topics": []
-    },
-    {
-      "id": "5b8d60f6ca0dd785",
-      "category": "world",
-      "title": "'Act now' on AI weapons threat, warns UK spy chief",
-      "summary": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
-      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T13:45:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 23,
-      "topics": [
-        "security"
-      ]
     },
     {
       "id": "413ddb58a4197a4b",
@@ -778,22 +826,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-06T13:31:59.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 22.9,
-      "topics": []
-    },
-    {
-      "id": "a4b5ccf9d70ad8a5",
-      "category": "technology",
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-06T05:05:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 22.8,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 20.7,
       "topics": []
     },
     {
@@ -806,22 +840,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-06T08:03:34.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 22.5,
-      "topics": []
-    },
-    {
-      "id": "3fe3190ddd6ba191",
-      "category": "world",
-      "title": "Less sex, fewer children: How technology is changing our sexuality",
-      "summary": "People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.",
-      "url": "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T06:19:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 22.1,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 20.3,
       "topics": []
     },
     {
@@ -834,70 +854,66 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-05T12:00:40.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 21.5,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 19.3,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "75125446569c969c",
-      "category": "world",
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-      "source": "NPR World",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T10:43:08.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 21.2,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "05e9ed3c92d7b8e6",
-      "category": "world",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
-      "source": "BBC World",
+      "id": "860d232bb7f9e8da",
+      "category": "finance",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
+      "source": "BBC Business",
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
-      "publishedAt": "2026-12-05T03:48:08.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 20.5,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "ba65e1a158321f1d",
-      "category": "world",
-      "title": "Palaeontologists, Patagonia and the planet – Maristella Svampa looks to the dinosaurs to understand our present",
-      "summary": "In her new book, ‘Por el camino de los dinosaurios,’ sociologist Maristella Svampa reflects on mass extinctions, highlights the international prestige of Argentine palaeontology and warns about the impact of the extractivist model. Leer más",
-      "url": "https://www.batimes.com.ar/news/culture/palaeontologists-patagonia-and-the-planet-maristella-svampa-looks-to-the-dinosaurs-to-understand-our-present.phtml",
-      "source": "Buenos Aires Times",
-      "sourceCountry": "Argentina",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T03:19:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 20.4,
+      "publishedAt": "2026-12-06T18:46:09.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 19,
       "topics": []
     },
     {
-      "id": "cceeba7b78590be2",
-      "category": "world",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
+      "id": "c980cfe339ca431a",
+      "category": "ai",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
       "sourceType": "news",
-      "publishedAt": "2026-12-06T13:24:41.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 19.9,
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 18.5,
+      "topics": []
+    },
+    {
+      "id": "2284e21cf8ba3494",
+      "category": "finance",
+      "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/blanche-says-us-investigating-nvidia-because-who-they-are-6607936",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T14:48:19.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 18,
+      "topics": []
+    },
+    {
+      "id": "c8d9ccf8a1551cdc",
+      "category": "technology",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T17:29:12.000Z",
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 17.6,
       "topics": []
     },
     {
@@ -910,66 +926,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-06T12:58:27.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 19.8,
-      "topics": []
-    },
-    {
-      "id": "600c086745235344",
-      "category": "technology",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-05T00:20:06.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 19.6,
-      "topics": []
-    },
-    {
-      "id": "4ff79b1582caf369",
-      "category": "finance",
-      "title": "Two British men freed after 18 years in Dubai prison",
-      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-06T11:04:08.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 19.3,
-      "topics": []
-    },
-    {
-      "id": "8a40b25674d9ba6e",
-      "category": "ai",
-      "title": "v0.35.0rc1",
-      "summary": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
-      "source": "vLLM Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-04T17:25:36.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 18.9,
-      "topics": [
-        "kernels"
-      ]
-    },
-    {
-      "id": "59de7185ed8ca2a8",
-      "category": "technology",
-      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
-      "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a... The post Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects appeared first on PyTorch .",
-      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
-      "source": "PyTorch Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-04T16:45:45.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 18.7,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 17.5,
       "topics": []
     },
     {
@@ -982,53 +940,9 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-06T12:15:42.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 18.6,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 16.3,
       "topics": []
-    },
-    {
-      "id": "38b9cd993f3b3ebe",
-      "category": "ai",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-04T15:30:06.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 18.4,
-      "topics": []
-    },
-    {
-      "id": "6d0fcd718bb64a27",
-      "category": "ai",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T18:51:03.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 18.2,
-      "topics": []
-    },
-    {
-      "id": "be53d07512f34d54",
-      "category": "finance",
-      "title": "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/bank-england-urged-lenders-upgrade-quantum-security-soon-possible-sources-say-6605681",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T16:18:47.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 17.6,
-      "topics": [
-        "security"
-      ]
     },
     {
       "id": "8ea36adc7d4d5477",
@@ -1040,66 +954,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-05T09:32:50.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 16.9,
-      "topics": []
-    },
-    {
-      "id": "d561b0ffe0b8f915",
-      "category": "technology",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-05T05:05:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 16.8,
-      "topics": []
-    },
-    {
-      "id": "1e448809406d15d2",
-      "category": "technology",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-04T14:59:01.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 16.3,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "1233ed1bfa0ab415",
-      "category": "finance",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "source": "U.S. Federal Reserve",
-      "sourceCountry": "United States",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-04T21:30:00.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 13.9,
-      "topics": []
-    },
-    {
-      "id": "9a259ab9cf0c107f",
-      "category": "ai",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
-      "fetchedAt": "2026-12-06T13:51:54.516Z",
-      "score": 13.7,
+      "fetchedAt": "2026-12-06T22:53:21.985Z",
+      "score": 14.7,
       "topics": []
     }
   ]
