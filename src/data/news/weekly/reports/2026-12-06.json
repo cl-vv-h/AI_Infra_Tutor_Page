@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-07T01:37:00.111Z",
+  "periodStart": "2026-11-30",
+  "periodEnd": "2026-12-06",
+  "model": "gpt-5.6-luna",
+  "archiveDates": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "itemCount": 19,
+  "content": "# 本周信号\n\n本期完整周期为 2026-11-30 至 2026-12-06，但归档不完整：2026-12-03 缺失，本报告只使用计划列出的六个公开归档日。技术信号集中在 kernel/融合、speculative decoding、prefill/decode 分离、serving 版本和 GPU 利用率；金融与国际材料仅作外部背景。\n\n## AI\n\n- 报道事实：[Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/)讨论 agent 安全决策模型的低延迟推理；[Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding)记录 draft model、speculative decoding 与 vLLM KV cache 的组合。综合判断：agent serving 的优化目标同时覆盖决策延迟、草稿模型命中率和缓存状态。\n- 报道事实：[Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/)关注 agent 访问企业数据和工具的处理架构；[Compute Less, Hold More: Prefill/Decode Disaggregation for Coding Agents with ATOMesh on AMD Instinct MI355X GPUs](https://rocm.blogs.amd.com/software-tools-optimization/atomesh-pd-serving/README.html)关注 coding-agent session 的 prefill/decode 分离。综合判断：共享前缀、会话暂停与工具调用使 serving 的状态保持和数据通路更重要。\n- 报道事实：[How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)讨论开放模型的 NIM 调优；归档没有给出完整模型、硬件和测试条件，不能把标题数字外推为普遍收益。\n\n## 科技\n\n- 报道事实：[TorchTLX](https://pytorch.org/blog/torchtlx/)将架构特定 TLX kernels 与融合能力带入 TorchInductor，并覆盖 NVIDIA 与 AMD GPU；[TLX.ops: Bridging Kernel Research and Real-World Performance](https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/)强调 kernel 优化依赖架构、tensor shape 和真实 workload。综合判断：kernel 选择与融合正在成为编译器和 serving 的共同控制面。\n- 报道事实：[Release v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0)加入 Ergo 等模型条目并涉及长上下文；[Patch release v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1)列出 vLLM 兼容性、分布式与 kernel 修复；[Release v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0)包含 Qwen4 与 Qwen4 MoE。版本事实不等于生产兼容矩阵，仍需实测。\n- 报道事实：[v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5)条目明确列出 KV cache 容量、显存和部分模型 serving 的已知问题；[v1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)强调升级时的兼容规则、配置拒绝和管理路由；[vLLM v0.35.0rc2](https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2)记录 XPU 与 KV connector 修复。综合判断：框架成熟度正在通过失败关闭、显式兼容和 KV 状态管理体现。\n- 报道事实：[Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/)关注大规模 GPU compute efficiency 度量。归档未给出跨平台统一口径，不能直接比较不同供应商的利用率。\n\n## 金融\n\n- 报道事实：[Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)](https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm)是日本银行关于经济和货币政策的机构材料；[OCBC to raise 360 Account interest rate to up to 5.25% from Dec 1](https://www.channelnewsasia.com/singapore/ocbc-raise-interest-rates-savings-360-account-dec-1-6592086)报道新加坡银行存款利率调整。综合判断：本期金融信号只能说明利率和流动性背景，证据不足以推导 AI 基础设施融资或 GPU 采购变化。\n\n## 国际形势\n\n- 报道事实：[Qatar PM says Middle East security must come from within the region](https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss)记录地区安全表态；[‘Paralysed’ Security Council stalls UN chief election](https://news.un.org/feed/view/en/story/2026/12/1168937)报道联合国安理会在秘书长选举问题上的分歧；[Five killed, foreign nationals seized: Can Pakistan protect its mines?](https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss)报道巴基斯坦矿区安全事件。综合判断：地区安全与关键资源项目风险可能影响供应链，但本期证据不足以量化对 AI Infra 的直接冲击；且 2026-12-03 缺归档，存在证据空缺。\n\n## 跨板块观察\n\n- 综合判断：TorchTLX、TLX.ops、TensorRT-LLM、SGLang 与 vLLM 条目共同显示，编译融合、配置兼容、KV cache 和失败关闭已成为 serving 可靠性的同一条链路。\n- 综合判断：speculative decoding、prefill/decode 分离和 GPU 利用率度量分别优化响应、会话状态和资源效率，但归档缺少统一端到端指标，证据不足以排列技术路线优先级。\n- 综合判断：金融与国际形势材料提供了利率、资源与安全背景，不能直接转译为算力价格或数据中心交付预测。\n\n## 下周观察清单\n\n- 跟踪 vLLM、TensorRT-LLM 与 SGLang 的 KV cache、配置校验和 speculative decoding 是否出现稳定版及公开回归数据：[v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5)。\n- 观察 TorchTLX、TLX.ops 与 NIM tuning 是否给出跨架构的可复现实测，而不是单一平台标题数字：[TorchTLX](https://pytorch.org/blog/torchtlx/)。\n- 验证 coding-agent 的 prefill/decode 分离、共享前缀和 GPU 利用率是否改善尾延迟与成本：[Compute Less, Hold More: Prefill/Decode Disaggregation for Coding Agents with ATOMesh on AMD Instinct MI355X GPUs](https://rocm.blogs.amd.com/software-tools-optimization/atomesh-pd-serving/README.html)。\n- 补查 2026-12-03 缺失归档，并关注资源安全与金融条件是否出现直接的 AI Infra 数据；当前证据不足：[‘Paralysed’ Security Council stalls UN chief election](https://news.un.org/feed/view/en/story/2026/12/1168937)。\n",
+  "sources": [
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "TorchTLX",
+      "url": "https://pytorch.org/blog/torchtlx/",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Release v5.25.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "v1.4.0rc5",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5",
+      "source": "TensorRT-LLM Releases"
+    },
+    {
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "source": "SGLang Releases"
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "title": "Patch release v5.25.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "Release v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "Compute Less, Hold More: Prefill/Decode Disaggregation for Coding Agents with ATOMesh on AMD Instinct MI355X GPUs",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/atomesh-pd-serving/README.html",
+      "source": "AMD ROCm Blog"
+    },
+    {
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "source": "vLLM Releases"
+    },
+    {
+      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "OCBC to raise 360 Account interest rate to up to 5.25% from Dec 1",
+      "url": "https://www.channelnewsasia.com/singapore/ocbc-raise-interest-rates-savings-360-account-dec-1-6592086",
+      "source": "CNA Business"
+    },
+    {
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "source": "UN News"
+    },
+    {
+      "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "source": "Al Jazeera"
+    }
+  ]
+}
