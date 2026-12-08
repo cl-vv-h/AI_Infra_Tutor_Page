@@ -1,7 +1,42 @@
 {
-  "generatedAt": "2026-12-07T08:49:38.458Z",
+  "generatedAt": "2026-12-08T02:28:56.707Z",
   "lookbackDays": 90,
   "items": [
+    {
+      "id": "6d67436910f70db8",
+      "category": "technology",
+      "title": "Accelerating MoE Inference on AMD Instinct GPUs with Petit MegaMoE",
+      "summary": "Expert parallelism distributes a Mixture-of-Experts (MoE) model across GPUs, but distributing the weights is only the beginning. Each token must reach the GPUs that own its selected experts, and the results must return promptly enough to keep decoding moving. As expert computation becomes faster, the cost of moving data and coordinating work becomes harder to hide.",
+      "url": "https://rocm.blogs.amd.com/ecosystems-and-partners/petit-megamoe/README.html",
+      "source": "AMD ROCm Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
+      "score": 28.4,
+      "topics": [
+        "inference",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "758006c11249e469",
+      "category": "ai",
+      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+      "summary": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
+      "score": 24.4,
+      "topics": [
+        "inference",
+        "hardware"
+      ]
+    },
     {
       "id": "f9eaed366bdf3d3b",
       "category": "ai",
@@ -12,7 +47,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T18:51:28.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 21,
       "topics": [
         "kernels",
@@ -29,7 +64,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T18:09:30.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 17,
       "topics": [
         "inference",
@@ -46,7 +81,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T17:49:23.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference"
@@ -62,7 +97,7 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-04T16:05:12.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "training"
@@ -78,7 +113,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "hardware",
@@ -95,7 +130,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T14:57:40.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 21,
       "topics": [
         "inference",
@@ -112,7 +147,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T10:20:40.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 21,
       "topics": [
         "inference",
@@ -129,7 +164,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T07:21:14.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 17,
       "topics": [
         "kernels",
@@ -147,7 +182,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T01:57:06.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 21,
       "topics": [
         "inference"
@@ -163,7 +198,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T01:37:48.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 21,
       "topics": [
         "kernels",
@@ -181,7 +216,7 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-04T00:31:22.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 21,
       "topics": [
         "hardware",
@@ -198,7 +233,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -216,7 +251,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -233,7 +268,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "models"
@@ -249,7 +284,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference",
@@ -266,7 +301,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference",
@@ -285,7 +320,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T18:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -302,7 +337,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T17:56:44.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -318,7 +353,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T15:55:32.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "models"
@@ -334,7 +369,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "hardware",
@@ -351,7 +386,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "security"
@@ -367,7 +402,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T17:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "training"
@@ -399,7 +434,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T15:10:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference"
@@ -415,7 +450,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T14:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "security"
@@ -431,7 +466,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference"
@@ -447,7 +482,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -466,7 +501,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference",
@@ -483,7 +518,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T19:58:05.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "security"
@@ -499,7 +534,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T19:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -515,7 +550,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T16:45:17.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -532,7 +567,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T13:45:53.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -549,7 +584,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -566,7 +601,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference",
@@ -584,7 +619,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T16:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "security"
@@ -600,7 +635,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "models"
@@ -616,7 +651,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -633,7 +668,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -650,7 +685,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "models"
@@ -674,24 +709,6 @@
       ]
     },
     {
-      "id": "267d190ad4eec09d",
-      "category": "technology",
-      "title": "Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL",
-      "summary": "The AMD CDNA™ 3 architecture of the AMD Instinct™ MI300 Series reached the market in December 2023, two months after the Open Compute Project (OCP) released the Microscaling (MX) Formats specification v1.0 [1], which defines MXFP4. Hardware support for MX formats came with the next generation: AMD CDNA™ 4 in the AMD Instinct™ MI350 Series (gfx950, 2025) converts MXFP4 weights to bf16 with a single instruction, v_cvt_scalef32_pk_bf16_fp4, and CDNA 3 GPUs such as the MI300X (gfx942) have no such instruction. Serving ",
-      "url": "https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html",
-      "source": "AMD ROCm Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
-      "score": 23,
-      "topics": [
-        "inference",
-        "hardware",
-        "models"
-      ]
-    },
-    {
       "id": "4957e0a4b369ca8d",
       "category": "technology",
       "title": "vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin",
@@ -701,7 +718,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T18:03:15.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference",
@@ -718,7 +735,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "inference"
@@ -734,7 +751,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -751,7 +768,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -768,27 +785,10 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "models"
-      ]
-    },
-    {
-      "id": "beba6e3232687525",
-      "category": "ai",
-      "title": "Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe",
-      "summary": "On AMD Instinct™ MI355X GPUs, a MoRI UMBP KV pool on NVMe matched a DRAM pool of the same size within 1% for Kimi-K3 on vLLM, and drives that hold a day of agent KV cost less than DRAM that holds 31 minutes.",
-      "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
-      "score": 19,
-      "topics": [
-        "inference",
-        "hardware"
       ]
     },
     {
@@ -817,7 +817,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T19:54:56.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "training"
@@ -833,7 +833,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-18T14:52:10.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "inference"
@@ -849,7 +849,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -865,7 +865,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-13T19:26:07.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "security"
@@ -979,7 +979,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-11-09T19:51:47.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "security"
@@ -995,7 +995,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-06T14:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 18,
       "topics": [
         "security"
@@ -1124,7 +1124,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "models"
@@ -1156,7 +1156,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 22,
       "topics": [
         "inference"
@@ -1172,7 +1172,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "inference",
@@ -1190,7 +1190,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -1207,7 +1207,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1223,7 +1223,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:49:38.458Z",
+      "fetchedAt": "2026-12-08T02:28:56.707Z",
       "score": 19,
       "topics": [
         "kernels",

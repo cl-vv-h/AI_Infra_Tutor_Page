@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-07T08:49:38.458Z",
-    "releasesCollectedAt": "2026-12-07T08:49:52.484Z",
-    "libraryCollectedAt": "2026-12-07T08:49:38.458Z",
+    "dailyCollectedAt": "2026-12-08T02:28:56.707Z",
+    "releasesCollectedAt": "2026-12-08T02:29:04.296Z",
+    "libraryCollectedAt": "2026-12-08T02:28:56.707Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -99,13 +99,19 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
     "failedSources": [
-      "NASA"
+      "FlashInfer Releases",
+      "SGLang Releases",
+      "TensorRT-LLM Releases",
+      "Transformers Releases",
+      "Triton Releases",
+      "vLLM Releases"
     ],
     "invalidItems": 30
   },
@@ -677,5 +683,5 @@
       ]
     }
   ],
-  "fingerprint": "0ad43740453ac383c0d605b57653a3c3dc39e44b8b71803ef70795b26e3c2466"
+  "fingerprint": "5914e7eaf8d58ba48e3c06cf702ab1110f1a5fc404a41f787f66a17fc31da0b8"
 }
