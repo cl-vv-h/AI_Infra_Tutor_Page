@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:18:14.941Z",
+  "generatedAt": "2026-12-10T08:59:40.675Z",
   "lookbackDays": 90,
   "limitPerStage": 8,
   "sources": [
@@ -8,7 +8,7 @@
       "repository": "sgl-project/sglang",
       "url": "https://github.com/sgl-project/sglang/releases",
       "state": "ok",
-      "lastSuccessAt": "2026-12-09T18:18:14.941Z",
+      "lastSuccessAt": "2026-12-10T08:59:40.675Z",
       "count": 5
     },
     {
@@ -16,7 +16,7 @@
       "repository": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm/releases",
       "state": "ok",
-      "lastSuccessAt": "2026-12-09T18:18:14.941Z",
+      "lastSuccessAt": "2026-12-10T08:59:40.675Z",
       "count": 6
     },
     {
@@ -24,7 +24,7 @@
       "repository": "flashinfer-ai/flashinfer",
       "url": "https://github.com/flashinfer-ai/flashinfer/releases",
       "state": "ok",
-      "lastSuccessAt": "2026-12-09T18:18:14.941Z",
+      "lastSuccessAt": "2026-12-10T08:59:40.675Z",
       "count": 16
     },
     {
@@ -32,7 +32,7 @@
       "repository": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers/releases",
       "state": "ok",
-      "lastSuccessAt": "2026-12-09T18:18:14.941Z",
+      "lastSuccessAt": "2026-12-10T08:59:40.675Z",
       "count": 8
     },
     {
@@ -40,7 +40,7 @@
       "repository": "NVIDIA/TensorRT-LLM",
       "url": "https://github.com/NVIDIA/TensorRT-LLM/releases",
       "state": "ok",
-      "lastSuccessAt": "2026-12-09T18:18:14.941Z",
+      "lastSuccessAt": "2026-12-10T08:59:40.675Z",
       "count": 9
     },
     {
@@ -48,11 +48,33 @@
       "repository": "triton-lang/triton",
       "url": "https://github.com/triton-lang/triton/releases",
       "state": "ok",
-      "lastSuccessAt": "2026-12-09T18:18:14.941Z",
+      "lastSuccessAt": "2026-12-10T08:59:40.675Z",
       "count": 1
     }
   ],
   "items": [
+    {
+      "id": "13e615e197a0942a",
+      "category": "ai",
+      "title": "flashinfer · Release v0.7.7",
+      "summary": "_These highlights are also published at flashinfer.ai/releases._ v0.7.7 Highlights FlashInfer v0.7.7 extends the batch-invariant mode to FP8 and NVFP4 KV caches, CUDA graph serving, sparse MLA and block-scaled MoE on Blackwell and Rubin, and brings MiniMax-M3 NVFP4 MoE, a query sparse attention indexer and decode-size GEMM programs to Rubin. On datacenter Blackwell, DeepSeek MLA decode selects faster kernels by default and Nemotron 3.5 Super attention reads an NVFP4 KV cache. H100 gains decode-size kernels for Deep",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7",
+      "source": "FlashInfer Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-10T03:00:30.000Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
+      "score": 31.5,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training"
+      ],
+      "releaseStage": "stable",
+      "publishedAtKind": "github-release"
+    },
     {
       "id": "154db31a47f17c58",
       "category": "technology",
@@ -63,8 +85,8 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-12-09T15:19:16.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
-      "score": 29.3,
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
+      "score": 25.6,
       "topics": [
         "inference",
         "kernels",
@@ -85,8 +107,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-09T01:40:32.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
-      "score": 24.8,
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
+      "score": 21.2,
       "topics": [
         "inference",
         "kernels",
@@ -107,8 +129,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-08T11:07:57.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
-      "score": 26.2,
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
+      "score": 22.5,
       "topics": [
         "inference",
         "kernels",
@@ -130,7 +152,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-07T17:05:26.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -152,7 +174,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-07T07:55:37.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "kernels"
@@ -170,7 +192,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T22:25:32.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -193,7 +215,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T02:09:29.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -214,7 +236,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-04T01:34:05.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "kernels"
@@ -232,7 +254,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-03T06:00:41.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "inference",
@@ -254,7 +276,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-02T17:30:34.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "kernels",
@@ -273,7 +295,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-12-02T03:12:03.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -296,7 +318,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-01T18:05:19.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -318,7 +340,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-25T06:18:25.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "inference",
@@ -340,7 +362,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-24T16:13:08.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -360,7 +382,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-24T08:23:12.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "kernels"
@@ -378,7 +400,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-21T12:28:26.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -401,7 +423,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-20T20:33:55.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "inference",
@@ -423,7 +445,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-20T19:34:59.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "kernels"
@@ -441,7 +463,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-11-20T02:45:00.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -463,7 +485,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-18T23:03:58.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "inference",
@@ -485,7 +507,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-11-18T19:16:49.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -508,7 +530,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-17T09:35:07.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "kernels"
@@ -526,7 +548,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-16T23:22:00.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -549,7 +571,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-16T08:52:57.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "kernels"
@@ -567,7 +589,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-13T14:10:57.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -590,7 +612,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-12T22:21:33.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 17,
       "topics": [
         "inference",
@@ -612,7 +634,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-11T02:18:17.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "inference",
@@ -634,7 +656,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-11-06T21:38:32.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -656,7 +678,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-06T15:43:27.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "hardware",
@@ -676,7 +698,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-04T05:57:12.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "inference",
@@ -698,7 +720,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-02T22:14:10.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -721,7 +743,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-11-02T10:10:05.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -744,7 +766,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-10-28T15:51:34.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -766,7 +788,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-10-27T18:56:21.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "kernels",
@@ -787,7 +809,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-10-23T18:38:46.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 21,
       "topics": [
         "inference",
@@ -809,7 +831,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-10-22T01:38:13.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -832,7 +854,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-10-19T02:55:19.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -855,7 +877,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-10-18T06:50:48.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -864,28 +886,6 @@
         "models",
         "training",
         "security"
-      ],
-      "releaseStage": "stable",
-      "publishedAtKind": "github-release"
-    },
-    {
-      "id": "01d507bf96937ed1",
-      "category": "ai",
-      "title": "flashinfer · Release v0.7.2",
-      "summary": "_These highlights are also published at flashinfer.ai/releases._ v0.7.2 Highlights FlashInfer v0.7.2 brings MoELayer experts to Rubin through the cuDNN Frost backend, widens Rubin coverage across MLA, GEMM, linear attention and expert-parallel MoE, and adds fused-epilogue Prims-TS GEMMs on B200, B300 and Rubin. On Blackwell datacentre parts, DeepSeek-V4 NVFP4 sparse MLA reaches B200 and B300 and speculative-decode verification picks cuDNN automatically; expert-parallel MoE adds Hopper BF16 and SM120 W4A8 backends. ",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.2",
-      "source": "FlashInfer Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-10-15T20:36:26.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training"
       ],
       "releaseStage": "stable",
       "publishedAtKind": "github-release"
@@ -900,7 +900,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-10-14T16:35:44.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -922,7 +922,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-10-05T06:44:55.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -945,7 +945,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-10-02T01:09:04.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -968,7 +968,7 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-09-29T10:56:19.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 18,
       "topics": [
         "inference",
@@ -990,7 +990,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-09-22T05:20:54.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",
@@ -1013,7 +1013,7 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-09-18T22:41:33.000Z",
-      "fetchedAt": "2026-12-09T18:18:14.941Z",
+      "fetchedAt": "2026-12-10T08:59:40.675Z",
       "score": 22,
       "topics": [
         "inference",

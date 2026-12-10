@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-09T18:18:01.686Z",
-    "releasesCollectedAt": "2026-12-09T18:18:14.941Z",
-    "libraryCollectedAt": "2026-12-09T18:18:01.686Z",
+    "dailyCollectedAt": "2026-12-10T08:59:24.869Z",
+    "releasesCollectedAt": "2026-12-10T08:59:40.675Z",
+    "libraryCollectedAt": "2026-12-10T08:59:24.869Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -101,12 +101,15 @@
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [],
+    "failedSources": [
+      "Bank of Japan"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -159,7 +162,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-09-18T22:41:33.000Z",
           "firstCollectedAt": "2026-09-19T04:53:01.330Z",
-          "lastCollectedAt": "2026-12-09T18:18:14.941Z",
+          "lastCollectedAt": "2026-12-10T08:59:40.675Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -172,7 +175,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-02T01:09:04.000Z",
           "firstCollectedAt": "2026-10-01T06:25:58.028Z",
-          "lastCollectedAt": "2026-12-09T18:18:14.941Z",
+          "lastCollectedAt": "2026-12-10T08:59:40.675Z",
           "revisionCount": 3,
           "ruleIds": [
             "official-releases"
@@ -185,7 +188,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-19T02:55:19.000Z",
           "firstCollectedAt": "2026-10-16T04:52:38.724Z",
-          "lastCollectedAt": "2026-12-09T18:18:14.941Z",
+          "lastCollectedAt": "2026-12-10T08:59:40.675Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -198,7 +201,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-11-02T22:14:10.000Z",
           "firstCollectedAt": "2026-10-30T06:19:01.932Z",
-          "lastCollectedAt": "2026-12-09T18:18:14.941Z",
+          "lastCollectedAt": "2026-12-10T08:59:40.675Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -224,7 +227,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-12-04T22:25:32.000Z",
           "firstCollectedAt": "2026-12-01T02:59:23.718Z",
-          "lastCollectedAt": "2026-12-09T18:18:14.941Z",
+          "lastCollectedAt": "2026-12-10T08:59:40.675Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -677,5 +680,5 @@
       ]
     }
   ],
-  "fingerprint": "0f6e9dd88366625d5e61efb3de188310d88e11cb9c53afbae236af5ecc0ae9f9"
+  "fingerprint": "a244baee78376c689f209afc6fe1a47a4f9cd5c84df2846a7211ff0f7178fdeb"
 }
