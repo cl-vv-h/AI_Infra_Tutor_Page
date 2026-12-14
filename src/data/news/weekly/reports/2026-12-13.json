@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-14T01:36:44.760Z",
+  "periodStart": "2026-12-07",
+  "periodEnd": "2026-12-13",
+  "model": "gpt-5.6-luna",
+  "archiveDates": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "itemCount": 19,
+  "content": "# 本周信号\n\n本期覆盖 2026-12-07 至 2026-12-13 的七个公开归档日。技术信号集中在 serving 版本、KV 池化、MoE 分层、带宽调度、量化 kernel 与跨 GPU 并行；同时观察芯片治理、金融预期和安全迁移。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)是 vLLM 正式版本条目，摘要列出 Blackwell/MI355X serving、DCP、prefill/decode 分离和 speculative decoding；[Release v0.7.7](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7)列出 FP8/NVFP4 KV cache、CUDA graph serving、稀疏 MLA 与 Rubin 相关支持。综合判断：新版本正在把硬件、KV 状态和执行阶段协同封装进 serving 栈。\n- 报道事实：[UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v1)研究跨 prefill/decode 的 KV pooling；[Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161v1)研究在统一内存和 SSD 层级上运行超出 GPU 容量的 MoE。综合判断：显存容量已成为架构设计对象，KV 与 expert 都在走分层路径。\n- 报道事实：[MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467v1)讨论用不同 recurrence depth 换取准确率—延迟折中；[Dual-Column Tensor Parallelism for MoE Inference](https://arxiv.org/abs/2612.16928v1)关注 MoE 推理的张量并行布局。综合判断：模型结构与 serving 编排正在共同决定每个请求的计算预算。\n\n## 科技\n\n- 报道事实：[Release v0.7.7rc2](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7rc2)与[Release v0.7.8rc1](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc1)条目涉及 batch-invariant MoE、NVFP4、SM107/Rubin 与通信优化；[v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6)明确列出默认 KV cache manager、显存和 speculative decoding 的已知问题。综合判断：release notes 同时暴露能力增量和可运营边界，不能只读取亮点。\n- 报道事实：[Release v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0)加入新模型与长上下文相关能力；[Patch release v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1)修复 Inkling 2、tokenizer、attention mask 和 kernel 兼容问题；[Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/)报告特定 workload 的训练加速。综合判断：软件栈迭代与硬件代际协同越来越紧，但归档不足以外推普遍加速比。\n- 报道事实：[Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](https://arxiv.org/abs/2612.16457v1)把 TTFT、TPOT、模型权重传输和共享网络带宽放进统一调度问题；[Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)记录向后量子密码迁移的基础设施准备。综合判断：serving 性能与安全升级都在争用同一套网络、存储和运维资源。\n\n## 金融\n\n- 报道事实：[BOJ set to raise rates in December, cautious of back-to-back hike, sources say](https://www.channelnewsasia.com/business/boj-set-raise-rates-in-december-cautious-back-back-hike-sources-say-6611781)报道日本利率预期；[DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources](https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846)报道一项估值与上市计划消息。综合判断：本期金融材料提示利率与 AI 估值预期仍在变化，但没有足够证据推导 GPU 资本开支、交付周期或融资成本。\n\n## 国际形势\n\n- 报道事实：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)报道 Nvidia 芯片销售模式与对华走私担忧；[‘Paralysed’ Security Council stalls UN chief election](https://news.un.org/feed/view/en/story/2026/12/1168937)记录联合国秘书长选举分歧。综合判断：芯片治理与国际机构不确定性构成外部约束，但归档不支持量化 AI Infra 供应冲击。\n- 报道事实：[UK Atomic Energy Authority hit by ‘cybersecurity incident’](https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss)记录英国核聚变研究机构的网络安全事件报道；其设施安全与影响范围仍需官方后续信息。综合判断：关键科研和能源机构的安全事件提醒运营韧性，但不能外推为数据中心故障。\n\n## 跨板块观察\n\n- 综合判断：vLLM、FlashInfer、TensorRT-LLM 与 Transformers 的版本变化共同把 KV cache、speculative decoding、低精度和新硬件支持推向同一条兼容链；已知问题说明稳定性验证与功能增量同等重要。\n- 综合判断：UnifiedKV、Expert Tiering、Unison 和 DualCol TP 共同指向“显存—存储—互联—SLO”的联合调度；当前研究证据尚不足以比较真实生产成本。\n- 综合判断：芯片销售治理、利率和安全迁移是风险背景，不应被改写成确定的算力供给预测。\n\n## 下周观察清单\n\n- 跟踪 vLLM 0.35、FlashInfer 0.7.7/0.7.8 与 TensorRT-LLM rc6 的 KV cache、MoE 和 speculative decoding 回归：[v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6)。\n- 关注 KV/expert 分层与带宽调度是否出现端到端 TTFT、TPOT、尾延迟和恢复数据：[UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v1)。\n- 验证 Vera Rubin、Blackwell、MI355X 训练与推理结果的 workload 条件、互联拓扑和能耗，而不是直接外推标题加速比：[Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/)。\n- 观察芯片销售、利率与关键科研机构安全事件是否出现官方文件或可复现影响；当前证据不足：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)。\n",
+  "sources": [
+    {
+      "title": "Release v0.7.7rc2",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7rc2",
+      "source": "FlashInfer Releases"
+    },
+    {
+      "title": "v0.35.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "source": "vLLM Releases"
+    },
+    {
+      "title": "Release v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "v1.4.0rc6",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6",
+      "source": "TensorRT-LLM Releases"
+    },
+    {
+      "title": "Release v0.7.8rc1",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc1",
+      "source": "FlashInfer Releases"
+    },
+    {
+      "title": "Release v0.7.7",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7",
+      "source": "FlashInfer Releases"
+    },
+    {
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "url": "https://arxiv.org/abs/2612.15467v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
+      "url": "https://arxiv.org/abs/2612.15197v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
+      "url": "https://arxiv.org/abs/2612.15161v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "url": "https://arxiv.org/abs/2612.16928v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "url": "https://arxiv.org/abs/2612.16457v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Patch release v5.27.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "source": "Transformers Releases"
+    },
+    {
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "source": "Cloudflare Engineering"
+    },
+    {
+      "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+      "url": "https://www.channelnewsasia.com/business/boj-set-raise-rates-in-december-cautious-back-back-hike-sources-say-6611781",
+      "source": "CNA Business"
+    },
+    {
+      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+      "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+      "source": "CNA Business"
+    },
+    {
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "source": "BBC Business"
+    },
+    {
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "source": "UN News"
+    }
+  ]
+}
