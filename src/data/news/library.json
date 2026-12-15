@@ -1,7 +1,111 @@
 {
-  "generatedAt": "2026-12-14T21:27:14.273Z",
+  "generatedAt": "2026-12-15T19:47:09.956Z",
   "lookbackDays": 90,
   "items": [
+    {
+      "id": "1d01571a0b6317b7",
+      "category": "technology",
+      "title": "Pushing the Frontier Drafter Further with FLy — Training-Free Loose Verification Across Three Frontier MoE Deployments",
+      "summary": "Our earlier post introduced FLy (Training-Free Loosely Speculative Decoding, ICLR 2026), which loosens the exact-match verification criterion in speculative decoding without any training. The evaluation there stopped at Llama-3.1-70B and 405B dense models, and the most common question we got afterwards was the practical one: does this still hold on the state-of-the-art super large LLM models (usually mixture-of-experts models) people actually serve, at production concurrency?",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/FLy_on_LLM/README.html",
+      "source": "AMD ROCm Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 30.1,
+      "topics": [
+        "inference",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "d22ca3b114ca17b5",
+      "category": "technology",
+      "title": "Hyperloom on AMD Radeon GPUs and Ryzen AI Max",
+      "summary": "ROCm™ Hyperloom is an open-source system that takes an AI model, a serving framework and a GPU, and then spends hours, unattended, making that model serve faster. It tunes the server’s settings, edits the framework’s source code where that helps, and rewrites the GPU code underneath, measuring and validating every change before it keeps it. Our previous Hyperloom post showed it at work on AMD Instinct™ data center GPUs. In this post we take the same system to AMD Radeon™ graphics cards and to the Ryzen™ AI Max+ 395",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html",
+      "source": "AMD ROCm Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 30.1,
+      "topics": [
+        "inference",
+        "hardware"
+      ]
+    },
+    {
+      "id": "297a3ca95e68f1ed",
+      "category": "technology",
+      "title": "FlyDSL MegaMoE EP Kernel on AMD Instinct MI355X: Fusing Communication and Compute in One FlyDSL Kernel",
+      "summary": "Mixture-of-Experts (MoE) layers account for a large share of the cost of serving today’s large language models. With expert parallelism (EP), each GPU holds a slice of the experts, so every MoE layer has to move token rows to the GPUs that own their experts, run two GEMMs there, and move the results back. In a conventional implementation these are separate steps: the GPUs wait for the transfers, then compute, then wait again.",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/flydsl_mega_moe_ep/README.html",
+      "source": "AMD ROCm Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 30.1,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "7a9c3afd71b7a8e7",
+      "category": "technology",
+      "title": "Agentic Coding in Your Lap: Running AI Locally on Strix Halo",
+      "summary": "Large language models can do more than answer questions. In an agentic coding workflow, you describe a task, and an agent harness lets the model inspect files, make edits, run commands, and decide what to do next based on the results.",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html",
+      "source": "AMD ROCm Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 30.1,
+      "topics": [
+        "models"
+      ]
+    },
+    {
+      "id": "615083fed04a99ee",
+      "category": "ai",
+      "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+      "summary": "A trace blamed all-reduce in tensor-parallel vLLM. A transfer bound showed that the bytes could not explain the delay. The real causes were graph capture and the MoE GEMM.",
+      "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 26.1,
+      "topics": [
+        "inference",
+        "kernels",
+        "models"
+      ]
+    },
+    {
+      "id": "ab525f74eae192c0",
+      "category": "ai",
+      "title": "EmuSpMM: Emulating FP64 Sparse Matrix-Matrix Multiplication on AI-Centric Accelerators",
+      "summary": "Modern AI-centric accelerators shrink or omit native FP64 pipelines in favor of low-precision matrix engines, creating a hardware gap for double-precision sparse matrix-matrix multiplication (FP64 SpMM). FP64 emulation works well for dense matrix multiplication, but irregular SpMM amplifies memory traffic and can erase matrix-engine compute gains. We present EmuSpMM, a cross-architecture system that emulates FP64 SpMM on INT8 matrix engines for iterative scientific workloads on GPUs and NPUs. Our dual-level Rooflin",
+      "url": "https://arxiv.org/abs/2612.22735v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T17:23:45.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 26.4,
+      "topics": [
+        "hardware"
+      ]
+    },
     {
       "id": "078b87e828f30fbc",
       "category": "technology",
@@ -12,8 +116,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T17:16:25.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 33,
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 27.4,
       "topics": [
         "security"
       ]
@@ -28,10 +132,124 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T17:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 29.9,
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 24.3,
       "topics": [
         "training"
+      ]
+    },
+    {
+      "id": "478b3b705eb7ef48",
+      "category": "ai",
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems propose to reduce the KV cache loading traffic via lossy sparsity or quantization. However, this can significantly hurt token generation quality. In this paper, we present Coda, an inference engine that ",
+      "url": "https://arxiv.org/abs/2612.22688v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T16:59:20.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 26.3,
+      "topics": [
+        "inference",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "5a578ab34f77490e",
+      "category": "ai",
+      "title": "StreamPart: Fine-Grained and Dynamic Pipeline Partitioning for Multi-GPU Streaming Video Diffusion",
+      "summary": "Autoregressive video diffusion models can transform live video chunk by chunk. A live stream sets two requirements: the output rate must be at least the playback rate, and playback should start as early as possible and never stall. Existing systems such as StreamDiffusionV2 use pipeline parallelism for multi-GPU inference, but they partition the model only between diffusion-transformer blocks, so the VAE's large share of each step limits their scalability. They also do not address the large pipeline bubbles that a ",
+      "url": "https://arxiv.org/abs/2612.22465v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T15:19:30.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 25.9,
+      "topics": [
+        "inference",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "e2006ad1daf543c0",
+      "category": "ai",
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "summary": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers to continue decoding. Confidential computing (CC) protects data during execution and CPU--GPU communication, but can reduce transfer concurrency. On an H100 GPU with CC enabled, background KV movement reduces vLLM decoding throughput by roughly 30% relative to no movement, while t",
+      "url": "https://arxiv.org/abs/2612.22447v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T15:13:59.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 25.9,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "a2cd5eee18f9ad62",
+      "category": "ai",
+      "title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
+      "summary": "Large language model (LLM) serving deployments jointly involve scheduling, parallelism, KV cache management, and speculation, with optimal settings sensitive to workload, hardware, and HBM KV spilling. Empirical tuning demands long-term dedicated cluster reservations, while existing simulators suffer from fundamental computation-model mismatches: operator-level methods sum isolated operator latencies even though production engines fuse kernels into CUDA graph launches, and coarse-grained serving simulators neglect ",
+      "url": "https://arxiv.org/abs/2612.22271v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T13:44:21.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 25.5,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "4a771325cd4acf28",
+      "category": "ai",
+      "title": "Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits",
+      "summary": "Long-context LLM serving hits a VRAM wall: with GQA, 128k Llama-3.1-8B uses 16-25 GB KV state per sequence, exceeding 32 GB GPUs and saturating 96 GB H100s at B=4. Existing CPU-offloaded KV systems stream large token fractions over PCIe or use hard pruning that hurts accuracy. Building on Treecode Attention, MethodOff is a training-free, zero-sync KV virtualization engine using multipole approximations to decouple accuracy from VRAM residency. MethodOff keeps compact BIRCH multipole summaries (Etage B: centroids, r",
+      "url": "https://arxiv.org/abs/2612.21735v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T08:19:29.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 20.1,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "9c0e3f5817233622",
+      "category": "ai",
+      "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+      "summary": "OS agents, also known as computer-use agents, drive desktop applications through a sequential loop that waits for desktop execution at each step. Existing optimizations accelerate model inference or interleave concurrent tasks, improving throughput without reducing desktop execution time. Our key insight is that although thinking tokens dominate policy generation, the next GUI action can often be determined by the current screenshot and history before thinking completes. Based on this insight, we present Eidolon, a",
+      "url": "https://arxiv.org/abs/2612.21689v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-14T07:49:23.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 24,
+      "topics": [
+        "inference",
+        "kernels",
+        "training",
+        "security"
       ]
     },
     {
@@ -44,8 +262,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 29.6,
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 24.1,
       "topics": [
         "inference",
         "training"
@@ -61,11 +279,45 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 25.6,
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 20.1,
       "topics": [
         "inference",
         "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "60ffa5fb9bffdc98",
+      "category": "ai",
+      "title": "Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon",
+      "summary": "How vLLM attention backends split context, share KV loads and compress the cache on AMD Radeon GPUs, with benchmarks on RDNA 3, RDNA 3.5 and RDNA 4.",
+      "url": "https://vllm.ai/blog/2026-12-14-radeon-attention",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 20.1,
+      "topics": [
+        "inference",
+        "models"
+      ]
+    },
+    {
+      "id": "580e51507addec64",
+      "category": "ai",
+      "title": "Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM",
+      "summary": "Cov-EPLB uses expert co-activation to balance MoE workloads, improving prefill throughput by up to 5.04% and decode throughput by up to 2.29%.",
+      "url": "https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "score": 19,
+      "topics": [
+        "inference",
         "models"
       ]
     },
@@ -87,40 +339,6 @@
       ]
     },
     {
-      "id": "443cdccaa4e8b84d",
-      "category": "ai",
-      "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
-      "summary": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192.",
-      "url": "https://arxiv.org/abs/2612.18788v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T16:28:15.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "kernels",
-        "hardware"
-      ]
-    },
-    {
-      "id": "87869c87a28356a9",
-      "category": "ai",
-      "title": "Co-DATA: Co-scheduling Data and Tasks for Locality-Aware Particle Tracing on GPUs",
-      "summary": "This paper presents Co-DATA, a GPU particle-tracing algorithm that dynamically groups and reschedules particle tasks according to the vector-field regions required during integration, allowing multiple particles to reuse field data stored in fast on-chip memory. Particle tracing repeatedly interpolates a vector field to advance particles from prescribed seed positions. The naive GPU parallelize-over-particles (POP) implementation assigns one particle to one GPU thread, causing nearby particles to fetch overlapping ",
-      "url": "https://arxiv.org/abs/2612.18765v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T16:16:58.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "kernels",
-        "hardware"
-      ]
-    },
-    {
       "id": "0eec2a48df0319a7",
       "category": "technology",
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
@@ -130,30 +348,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T15:59:41.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "92b5aee91c8bc50f",
-      "category": "ai",
-      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
-      "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with contin",
-      "url": "https://arxiv.org/abs/2612.18616v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T14:51:14.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 17,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training"
       ]
     },
     {
@@ -166,85 +364,11 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T14:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 18,
       "topics": [
         "inference",
         "hardware"
-      ]
-    },
-    {
-      "id": "0d9037210801384a",
-      "category": "ai",
-      "title": "Auditing Acceptance-Curve Transfer for MTP Serving Under a Joint Latency Objective",
-      "summary": "We compare the choice and predicted benefit of enabling multi-token prediction (MTP) on a Qwen3.8-27B chat replay using acceptance curves measured on code and chat. Goodput counts requests meeting both latency limits per second of cohort intake. At 1.5 seconds to the first token and a mean of 30 ms per subsequent token, both curves and an always-ON rule matched the native winner in all nine paired runs across 8, 16, and 24 clients. Both curves underestimated every native gain with an ON timing adjustment calibrated",
-      "url": "https://arxiv.org/abs/2612.18125v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T08:09:11.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "inference"
-      ]
-    },
-    {
-      "id": "36065bf5f513ca9e",
-      "category": "ai",
-      "title": "Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool",
-      "summary": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update. We observe that the weight transfer in existing RL systems is highly inefficient: it moves bytes that the reader does not need, moves weights that do not change, and moves offloaded bytes unnecessarily. We argue that weight synchronization should be treated as a weight sharing problem, not a weight transfer problem. We pre",
-      "url": "https://arxiv.org/abs/2612.18092v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T07:28:48.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "hardware",
-        "models",
-        "training"
-      ]
-    },
-    {
-      "id": "5776f2824db726af",
-      "category": "ai",
-      "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
-      "summary": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and specialize their decode kernels and CUDA graphs to it, so they can absorb a burst only by preempting running requests, wh",
-      "url": "https://arxiv.org/abs/2612.18060v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T07:00:55.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training"
-      ]
-    },
-    {
-      "id": "4d74e1eeac0c1243",
-      "category": "ai",
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
-      "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model. We pre",
-      "url": "https://arxiv.org/abs/2612.18018v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T06:04:05.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "inference",
-        "kernels",
-        "models",
-        "training"
       ]
     },
     {
@@ -257,7 +381,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -275,7 +399,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "inference",
@@ -292,7 +416,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "kernels",
@@ -309,7 +433,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -325,7 +449,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T16:52:32.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "training"
@@ -341,7 +465,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T15:05:52.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "training"
@@ -357,7 +481,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T14:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -373,7 +497,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T13:50:28.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -389,7 +513,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T09:18:08.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -405,28 +529,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 18,
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "932b7e82cb11c771",
-      "category": "technology",
-      "title": "Analyzing Speculative Draft Models with UltraQuant on AMD Instinct MI355X: MTP, DSpark, and DFlash2",
-      "summary": "Speculative decoding and KV-cache quantization attack different costs. We ask whether a 4-bit UltraQuant KV cache can serve MTP, DSpark, and DFlash2 drafters on the same target as well as an FP8 cache does: at agentic concurrency, and without changing accuracy.",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/spec-decode-ultraquant/README.html",
-      "source": "AMD ROCm Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 23,
-      "topics": [
-        "inference",
-        "hardware",
-        "training"
       ]
     },
     {
@@ -439,7 +545,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "inference",
@@ -457,26 +563,10 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "inference"
-      ]
-    },
-    {
-      "id": "6d38f2de7ea8e82e",
-      "category": "technology",
-      "title": "Introducing DMA-Based Communication for PyTorch LLM Training Workloads",
-      "summary": "In the traditional RCCL implementation, on MI355X, 64 compute units (CU) are used for data transfer. This effectively prevents 25% of the total 256 CUs from performing useful computation. For our hyperscaler customers, 1% of waste may mean millions of dollars stranded. For the past few years, we’ve received significant customer requests to squeeze every percent of performance out of the hardware. One major customer concern is the overhead of overlapping computation and communication.",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/rccl-sdma-pytorch/README.html",
-      "source": "AMD ROCm Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 19,
-      "topics": [
-        "training"
       ]
     },
     {
@@ -489,7 +579,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T20:27:24.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -505,7 +595,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T19:14:53.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "models"
@@ -521,7 +611,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T18:09:51.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -537,7 +627,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -553,28 +643,10 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "inference"
-      ]
-    },
-    {
-      "id": "15caf805b679b8f5",
-      "category": "technology",
-      "title": "Improving Training Reliability: A Four-Step Workflow for Intermittent NaN",
-      "summary": "Large-scale training jobs run for a long time, so every step must produce correct numbers. This blog shows how we made training on AMD Instinct GPUs more reliable. At its center is a four-step workflow that narrows a non-deterministic NaN from an end-to-end training job down to a single instruction. Each step keeps everything constant, changes one thing, and checks whether the NaN still appears. With this workflow, we found two timing-sensitive cases and made two reliability improvements upstream.",
-      "url": "https://rocm.blogs.amd.com/artificial-intelligence/random-training-nan/README.html",
-      "source": "AMD ROCm Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 19,
-      "topics": [
-        "hardware",
-        "training",
-        "security"
       ]
     },
     {
@@ -587,7 +659,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T20:06:26.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -603,7 +675,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T18:23:01.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -619,27 +691,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T15:33:42.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "inference",
-        "hardware"
-      ]
-    },
-    {
-      "id": "ff8a5598200a3ea2",
-      "category": "technology",
-      "title": "Accelerating GEMM with Multicast on MI455X: A Gluon Walkthrough",
-      "summary": "In tiled matrix multiplication (GEMM), neighboring workgroups often load the same input tile. Even when these loads hit in L2, the cache sends the same data to each workgroup. AMD Instinct MI455X GPUs support workgroup clusters and multicast loads, which let workgroups share the transfer from L2 to a Shader Engine.",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/triton-gluon-multicast/README.html",
-      "source": "AMD ROCm Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 19,
-      "topics": [
-        "kernels",
         "hardware"
       ]
     },
@@ -653,28 +708,11 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "inference",
         "models"
-      ]
-    },
-    {
-      "id": "758006c11249e469",
-      "category": "ai",
-      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
-      "summary": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.",
-      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 19,
-      "topics": [
-        "inference",
-        "hardware"
       ]
     },
     {
@@ -687,7 +725,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T17:49:23.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "inference"
@@ -719,7 +757,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "hardware",
@@ -736,26 +774,9 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
-        "models"
-      ]
-    },
-    {
-      "id": "b7de4f0bc4d03392",
-      "category": "ai",
-      "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
-      "summary": "vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embeddings in host memory and MTP, at 514 tokens/s for a single request on one B300.",
-      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 19,
-      "topics": [
-        "inference",
         "models"
       ]
     },
@@ -769,7 +790,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T18:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -786,7 +807,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T17:56:44.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -818,7 +839,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -850,26 +871,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T14:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "4075e5accbc157fd",
-      "category": "ai",
-      "title": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
-      "summary": "vLLM Semantic Router v0.5 Ariadne: one decision model answers every routing judgment, the Router serves the API without Envoy, coding agents connect in one command, and every route leaves evidence you can read.",
-      "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 23,
-      "topics": [
-        "inference"
       ]
     },
     {
@@ -882,7 +887,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T16:45:17.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -899,7 +904,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T13:45:53.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -916,7 +921,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T16:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -932,7 +937,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "models"
@@ -948,7 +953,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "models"
@@ -981,7 +986,7 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "models"
@@ -1029,7 +1034,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1127,7 +1132,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-11-09T19:51:47.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "security"
@@ -1191,7 +1196,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "models"
@@ -1223,7 +1228,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 22,
       "topics": [
         "inference"
@@ -1239,7 +1244,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "inference",
@@ -1257,7 +1262,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -1274,7 +1279,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1290,7 +1295,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
+      "fetchedAt": "2026-12-15T19:47:09.956Z",
       "score": 19,
       "topics": [
         "kernels",

@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-14T21:27:14.273Z",
-    "releasesCollectedAt": "2026-12-14T21:27:27.624Z",
-    "libraryCollectedAt": "2026-12-14T21:27:14.273Z",
+    "dailyCollectedAt": "2026-12-15T19:47:09.956Z",
+    "releasesCollectedAt": "2026-12-15T19:47:21.427Z",
+    "libraryCollectedAt": "2026-12-15T19:47:09.956Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -106,12 +106,20 @@
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [],
+    "failedSources": [
+      "FlashInfer Releases",
+      "SGLang Releases",
+      "TensorRT-LLM Releases",
+      "Transformers Releases",
+      "Triton Releases",
+      "vLLM Releases"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -682,5 +690,5 @@
       ]
     }
   ],
-  "fingerprint": "79674f5126d73f41ad044a0cb379cb1c5033069eb6b37cd2bacd49a6a33cac3f"
+  "fingerprint": "103c4cf9a2272c74fd6a62a794657245cdab73761a1087a61aea1a9af64ecb51"
 }
