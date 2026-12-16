@@ -1,7 +1,146 @@
 {
-  "generatedAt": "2026-12-15T19:47:09.956Z",
+  "generatedAt": "2026-12-16T09:18:10.887Z",
   "lookbackDays": 90,
   "items": [
+    {
+      "id": "b57fa5fbe2b03650",
+      "category": "ai",
+      "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
+      "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.",
+      "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 28.7,
+      "topics": [
+        "inference",
+        "hardware"
+      ]
+    },
+    {
+      "id": "2f231bfbc3726ca9",
+      "category": "ai",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU famili",
+      "url": "https://arxiv.org/abs/2612.25078v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T18:38:29.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 29.3,
+      "topics": [
+        "inference",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "319f2bd72aedd48d",
+      "category": "ai",
+      "title": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
+      "summary": "Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation. Existing blockchain-based voting approaches typically sacrifice privacy for transparency or suffer from scalability limitations that prevent practical deployment. This paper presents a blockchain-based electronic voting system that combines homomorphic encryption with a negligible- knowledge verification technique to address these limitations. The system uses the Paillier cryptosyste",
+      "url": "https://arxiv.org/abs/2612.24681v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T15:32:46.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 28.6,
+      "topics": [
+        "inference",
+        "security"
+      ]
+    },
+    {
+      "id": "fb44ddbfdcfde3e6",
+      "category": "ai",
+      "title": "A Multi-Node Performance Evaluation of Shared Edge AI Inference",
+      "summary": "Edge-based Artificial Intelligence (AI) enables latency-sensitive applications by moving inference closer to data sources. While previous studies have demonstrated the feasibility of inference offloading for individual edge devices, the scalability of shared inference resources under concurrent workloads remains insufficiently understood. This paper experimentally evaluates a multi-node Edge AI architecture in which three roadside units (RSUs) concurrently offload object detection sharing a Zone Processor (ZP) conn",
+      "url": "https://arxiv.org/abs/2612.24451v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T13:20:02.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 28,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "c31c2859b1b48436",
+      "category": "ai",
+      "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs",
+      "summary": "Outsourced LLM inference meets the computational demands of modern models but raises critical privacy concerns, as exposed hidden states can be inverted to reconstruct prompts and responses. Recent defenses protect hidden states by obfuscating them into a private representation space via joint model-embedding obfuscation. However, residual connections across cloud-executed layers enforce a structural vulnerability: intermediate representations must share a global invertible linear transformation to preserve additiv",
+      "url": "https://arxiv.org/abs/2612.24450v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T13:19:54.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 28,
+      "topics": [
+        "inference",
+        "models",
+        "security"
+      ]
+    },
+    {
+      "id": "bd35288af3be416d",
+      "category": "ai",
+      "title": "Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online reconstruction",
+      "summary": "The ALICE GPU TPC reconstruction is implemented by many GPU functions (kernels). Each kernel requires a block and a grid size to control GPU thread spawning, and may also need additional parameters like memory buffer sizes or pre-processing flags. Moreover, ALICE undertakes an aggressive GPU optimization by mapping grid and block sizes to launch bounds, optional compiler hints affecting hardware resource usage. By exploiting RunTime Compilation, this compile-time optimization is made available at runtime, unlocking",
+      "url": "https://arxiv.org/abs/2612.24154v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T10:13:13.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 27.2,
+      "topics": [
+        "kernels",
+        "hardware"
+      ]
+    },
+    {
+      "id": "cbec93deed29e3d1",
+      "category": "ai",
+      "title": "PULSE: Memory Contention-Aware Resource Orchestration for Video Analytics on a Shared AI-RAN GPU",
+      "summary": "AI-RAN enables low-latency video analytics (VA) by co-locating physical-layer (L1) processing and AI inference on a shared GPU. However, even with isolated GPU compute resources, AI inference disrupts latency-critical L1 processing through memory bandwidth contention. More importantly, AI configurations determine both the uplink workload and GPU interference experienced by L1 processing, creating a fundamental coupling overlooked by existing MEC and AI-RAN GPU sharing platforms. We present PULSE, a cross-layer reso",
+      "url": "https://arxiv.org/abs/2612.23636v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T03:11:12.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 21.5,
+      "topics": [
+        "inference",
+        "hardware"
+      ]
+    },
+    {
+      "id": "bffc2447968613b4",
+      "category": "ai",
+      "title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
+      "summary": "Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages private KVCache, making KVCache access expensive and non-uniform: prefix loading from host memory or storage to GPU memory is limited to a single PCIe link, and cross-rank loading often leads to cache misses and goes through a slower memory",
+      "url": "https://arxiv.org/abs/2612.23532v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T01:21:19.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 25,
+      "topics": [
+        "inference",
+        "hardware",
+        "models"
+      ]
+    },
     {
       "id": "1d01571a0b6317b7",
       "category": "technology",
@@ -12,8 +151,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 30.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 26.7,
       "topics": [
         "inference",
         "models",
@@ -30,8 +169,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 30.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 26.7,
       "topics": [
         "inference",
         "hardware"
@@ -47,8 +186,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 30.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 26.7,
       "topics": [
         "inference",
         "kernels",
@@ -66,8 +205,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 30.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 26.7,
       "topics": [
         "models"
       ]
@@ -82,8 +221,45 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 26.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 22.7,
+      "topics": [
+        "inference",
+        "kernels",
+        "models"
+      ]
+    },
+    {
+      "id": "fb0d331394244cef",
+      "category": "ai",
+      "title": "Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash",
+      "summary": "Bitwise-identical FP32 log-probabilities (logp diff = 0, ratio = 1.0) between NVIDIA GPU vLLM rollout and standalone pure-PyTorch Atlas 950 40-layer GRPO LoRA training on DeepSeek-V4.1-Flash-1017.",
+      "url": "https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 22.7,
+      "topics": [
+        "inference",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "07404cccddcc62bd",
+      "category": "ai",
+      "title": "FlashInfer for RL: Batch‑Invariant and Phase‑Consistent Attention (part 2)",
+      "summary": "Heat maps: every decode and prefill shape, against FlashInfer's regular backends and against FlashAttention-2 with one split",
+      "url": "https://flashinfer.ai/2026/12/15/rl-ready-attention.html",
+      "source": "FlashInfer Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 22.7,
       "topics": [
         "inference",
         "kernels",
@@ -116,8 +292,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T17:16:25.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 27.4,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 24,
       "topics": [
         "security"
       ]
@@ -132,124 +308,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T17:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 24.3,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 20.9,
       "topics": [
         "training"
-      ]
-    },
-    {
-      "id": "478b3b705eb7ef48",
-      "category": "ai",
-      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
-      "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems propose to reduce the KV cache loading traffic via lossy sparsity or quantization. However, this can significantly hurt token generation quality. In this paper, we present Coda, an inference engine that ",
-      "url": "https://arxiv.org/abs/2612.22688v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-14T16:59:20.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 26.3,
-      "topics": [
-        "inference",
-        "hardware",
-        "models",
-        "training"
-      ]
-    },
-    {
-      "id": "5a578ab34f77490e",
-      "category": "ai",
-      "title": "StreamPart: Fine-Grained and Dynamic Pipeline Partitioning for Multi-GPU Streaming Video Diffusion",
-      "summary": "Autoregressive video diffusion models can transform live video chunk by chunk. A live stream sets two requirements: the output rate must be at least the playback rate, and playback should start as early as possible and never stall. Existing systems such as StreamDiffusionV2 use pipeline parallelism for multi-GPU inference, but they partition the model only between diffusion-transformer blocks, so the VAE's large share of each step limits their scalability. They also do not address the large pipeline bubbles that a ",
-      "url": "https://arxiv.org/abs/2612.22465v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-14T15:19:30.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 25.9,
-      "topics": [
-        "inference",
-        "hardware",
-        "models"
-      ]
-    },
-    {
-      "id": "e2006ad1daf543c0",
-      "category": "ai",
-      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
-      "summary": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers to continue decoding. Confidential computing (CC) protects data during execution and CPU--GPU communication, but can reduce transfer concurrency. On an H100 GPU with CC enabled, background KV movement reduces vLLM decoding throughput by roughly 30% relative to no movement, while t",
-      "url": "https://arxiv.org/abs/2612.22447v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-14T15:13:59.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 25.9,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models"
-      ]
-    },
-    {
-      "id": "a2cd5eee18f9ad62",
-      "category": "ai",
-      "title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
-      "summary": "Large language model (LLM) serving deployments jointly involve scheduling, parallelism, KV cache management, and speculation, with optimal settings sensitive to workload, hardware, and HBM KV spilling. Empirical tuning demands long-term dedicated cluster reservations, while existing simulators suffer from fundamental computation-model mismatches: operator-level methods sum isolated operator latencies even though production engines fuse kernels into CUDA graph launches, and coarse-grained serving simulators neglect ",
-      "url": "https://arxiv.org/abs/2612.22271v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-14T13:44:21.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 25.5,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models"
-      ]
-    },
-    {
-      "id": "4a771325cd4acf28",
-      "category": "ai",
-      "title": "Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits",
-      "summary": "Long-context LLM serving hits a VRAM wall: with GQA, 128k Llama-3.1-8B uses 16-25 GB KV state per sequence, exceeding 32 GB GPUs and saturating 96 GB H100s at B=4. Existing CPU-offloaded KV systems stream large token fractions over PCIe or use hard pruning that hurts accuracy. Building on Treecode Attention, MethodOff is a training-free, zero-sync KV virtualization engine using multipole approximations to decouple accuracy from VRAM residency. MethodOff keeps compact BIRCH multipole summaries (Etage B: centroids, r",
-      "url": "https://arxiv.org/abs/2612.21735v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-14T08:19:29.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 20.1,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training"
-      ]
-    },
-    {
-      "id": "9c0e3f5817233622",
-      "category": "ai",
-      "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
-      "summary": "OS agents, also known as computer-use agents, drive desktop applications through a sequential loop that waits for desktop execution at each step. Existing optimizations accelerate model inference or interleave concurrent tasks, improving throughput without reducing desktop execution time. Our key insight is that although thinking tokens dominate policy generation, the next GUI action can often be determined by the current screenshot and history before thinking completes. Based on this insight, we present Eidolon, a",
-      "url": "https://arxiv.org/abs/2612.21689v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-14T07:49:23.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 24,
-      "topics": [
-        "inference",
-        "kernels",
-        "training",
-        "security"
       ]
     },
     {
@@ -262,8 +324,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 24.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 23,
       "topics": [
         "inference",
         "training"
@@ -279,8 +341,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 20.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 19,
       "topics": [
         "inference",
         "hardware",
@@ -297,8 +359,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 20.1,
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 19,
       "topics": [
         "inference",
         "models"
@@ -314,28 +376,11 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "inference",
         "models"
-      ]
-    },
-    {
-      "id": "14620a5151a4f5a0",
-      "category": "ai",
-      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
-      "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq a",
-      "url": "https://arxiv.org/abs/2612.18795v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-11T16:32:14.000Z",
-      "fetchedAt": "2026-12-14T21:27:14.273Z",
-      "score": 21,
-      "topics": [
-        "kernels",
-        "hardware"
       ]
     },
     {
@@ -348,7 +393,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T15:59:41.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -364,7 +409,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T14:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 18,
       "topics": [
         "inference",
@@ -381,7 +426,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -399,11 +444,27 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "inference",
         "hardware"
+      ]
+    },
+    {
+      "id": "85515c9ec771f695",
+      "category": "ai",
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
+      "url": "https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "score": 19,
+      "topics": [
+        "inference"
       ]
     },
     {
@@ -416,7 +477,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "kernels",
@@ -433,7 +494,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -449,7 +510,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T16:52:32.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "training"
@@ -465,7 +526,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T15:05:52.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "training"
@@ -481,7 +542,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T14:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -497,7 +558,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T13:50:28.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -513,7 +574,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T09:18:08.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -529,7 +590,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 18,
       "topics": [
         "security"
@@ -545,28 +606,12 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "inference",
         "kernels",
         "hardware"
-      ]
-    },
-    {
-      "id": "564ffdadc1ac368a",
-      "category": "ai",
-      "title": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass",
-      "summary": "vLLM supports Zyphra's ZAYA1.5-8B-Diffusion on day 0 with single-forward self-speculative decoding: each forward pass verifies the current draft and drafts the next one, for up to 2.2x autoregressive throughput on one GB300.",
-      "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 19,
-      "topics": [
-        "inference"
       ]
     },
     {
@@ -579,7 +624,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T20:27:24.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -595,7 +640,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T19:14:53.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "models"
@@ -611,7 +656,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T18:09:51.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -627,26 +672,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "bd03bd8beb1e6057",
-      "category": "ai",
-      "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
-      "summary": "vLLM powers NVIDIA NIM deployments for a wide range of open models, with validated profiles for NVIDIA GPUs and Kubernetes deployment options through NVIDIA Dynamo.",
-      "url": "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 23,
-      "topics": [
-        "inference"
       ]
     },
     {
@@ -659,7 +688,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T20:06:26.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -675,7 +704,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T18:23:01.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -691,28 +720,11 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T15:33:42.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "inference",
         "hardware"
-      ]
-    },
-    {
-      "id": "a7b507203ed68e22",
-      "category": "ai",
-      "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
-      "summary": "MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current Qwen-Image integration.",
-      "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
-      "score": 23,
-      "topics": [
-        "inference",
-        "models"
       ]
     },
     {
@@ -725,7 +737,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T17:49:23.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "inference"
@@ -757,7 +769,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "hardware",
@@ -774,7 +786,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "models"
@@ -790,7 +802,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T18:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -807,7 +819,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T17:56:44.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -839,7 +851,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -871,7 +883,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T14:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -887,7 +899,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T16:45:17.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -904,7 +916,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T13:45:53.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -921,7 +933,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T16:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -937,7 +949,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "models"
@@ -953,7 +965,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "models"
@@ -986,7 +998,7 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "models"
@@ -1034,7 +1046,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1132,7 +1144,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-11-09T19:51:47.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "security"
@@ -1196,7 +1208,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "models"
@@ -1228,7 +1240,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 22,
       "topics": [
         "inference"
@@ -1244,7 +1256,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "inference",
@@ -1262,7 +1274,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -1279,7 +1291,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1295,7 +1307,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-15T19:47:09.956Z",
+      "fetchedAt": "2026-12-16T09:18:10.887Z",
       "score": 19,
       "topics": [
         "kernels",

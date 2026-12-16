@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-15T19:47:09.956Z",
-    "releasesCollectedAt": "2026-12-15T19:47:21.427Z",
-    "libraryCollectedAt": "2026-12-15T19:47:09.956Z",
+    "dailyCollectedAt": "2026-12-16T09:18:10.887Z",
+    "releasesCollectedAt": "2026-12-16T09:18:26.853Z",
+    "libraryCollectedAt": "2026-12-16T09:18:10.887Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -107,19 +107,13 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [
-      "FlashInfer Releases",
-      "SGLang Releases",
-      "TensorRT-LLM Releases",
-      "Transformers Releases",
-      "Triton Releases",
-      "vLLM Releases"
-    ],
+    "failedSources": [],
     "invalidItems": 30
   },
   "tracks": [
@@ -172,7 +166,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-09-18T22:41:33.000Z",
           "firstCollectedAt": "2026-09-19T04:53:01.330Z",
-          "lastCollectedAt": "2026-12-14T21:27:27.624Z",
+          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -185,7 +179,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-02T01:09:04.000Z",
           "firstCollectedAt": "2026-10-01T06:25:58.028Z",
-          "lastCollectedAt": "2026-12-14T21:27:27.624Z",
+          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
           "revisionCount": 3,
           "ruleIds": [
             "official-releases"
@@ -198,7 +192,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-19T02:55:19.000Z",
           "firstCollectedAt": "2026-10-16T04:52:38.724Z",
-          "lastCollectedAt": "2026-12-14T21:27:27.624Z",
+          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -211,7 +205,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-11-02T22:14:10.000Z",
           "firstCollectedAt": "2026-10-30T06:19:01.932Z",
-          "lastCollectedAt": "2026-12-14T21:27:27.624Z",
+          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -237,7 +231,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-12-04T22:25:32.000Z",
           "firstCollectedAt": "2026-12-01T02:59:23.718Z",
-          "lastCollectedAt": "2026-12-14T21:27:27.624Z",
+          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -690,5 +684,5 @@
       ]
     }
   ],
-  "fingerprint": "103c4cf9a2272c74fd6a62a794657245cdab73761a1087a61aea1a9af64ecb51"
+  "fingerprint": "55ac201124e8945474c1ee8d40584bd16d14295dd8df5626ce9faf567ce3c3e2"
 }
