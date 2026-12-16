@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-16T09:18:10.887Z",
-    "releasesCollectedAt": "2026-12-16T09:18:26.853Z",
-    "libraryCollectedAt": "2026-12-16T09:18:10.887Z",
+    "dailyCollectedAt": "2026-12-16T21:20:13.882Z",
+    "releasesCollectedAt": "2026-12-16T21:20:27.933Z",
+    "libraryCollectedAt": "2026-12-16T21:20:13.882Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -113,7 +113,9 @@
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [],
+    "failedSources": [
+      "Bank of Japan"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -166,7 +168,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-09-18T22:41:33.000Z",
           "firstCollectedAt": "2026-09-19T04:53:01.330Z",
-          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
+          "lastCollectedAt": "2026-12-16T21:20:27.933Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -179,7 +181,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-02T01:09:04.000Z",
           "firstCollectedAt": "2026-10-01T06:25:58.028Z",
-          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
+          "lastCollectedAt": "2026-12-16T21:20:27.933Z",
           "revisionCount": 3,
           "ruleIds": [
             "official-releases"
@@ -192,7 +194,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-19T02:55:19.000Z",
           "firstCollectedAt": "2026-10-16T04:52:38.724Z",
-          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
+          "lastCollectedAt": "2026-12-16T21:20:27.933Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -205,7 +207,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-11-02T22:14:10.000Z",
           "firstCollectedAt": "2026-10-30T06:19:01.932Z",
-          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
+          "lastCollectedAt": "2026-12-16T21:20:27.933Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -231,7 +233,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-12-04T22:25:32.000Z",
           "firstCollectedAt": "2026-12-01T02:59:23.718Z",
-          "lastCollectedAt": "2026-12-16T09:18:26.853Z",
+          "lastCollectedAt": "2026-12-16T21:20:27.933Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -354,6 +356,19 @@
           "publishedAt": "2026-11-18T22:00:00.000Z",
           "firstCollectedAt": "2026-11-19T01:57:56.440Z",
           "lastCollectedAt": "2026-11-19T23:10:14.513Z",
+          "revisionCount": 0,
+          "ruleIds": [
+            "workers-announcements"
+          ]
+        },
+        {
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+          "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+          "publisher": "Cloudflare Engineering",
+          "publisherCountry": "United States",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "firstCollectedAt": "2026-12-16T21:20:13.882Z",
+          "lastCollectedAt": "2026-12-16T21:20:13.882Z",
           "revisionCount": 0,
           "ruleIds": [
             "workers-announcements"
@@ -684,5 +699,5 @@
       ]
     }
   ],
-  "fingerprint": "55ac201124e8945474c1ee8d40584bd16d14295dd8df5626ce9faf567ce3c3e2"
+  "fingerprint": "1cc4dc07cc7c3e4377fad7bc38e0c2a561900aae86e9703255f889782e9a79a8"
 }

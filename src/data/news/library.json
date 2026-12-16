@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-16T09:18:10.887Z",
+  "generatedAt": "2026-12-16T21:20:13.882Z",
   "lookbackDays": 90,
   "items": [
+    {
+      "id": "ac8d4e7dc5c63db5",
+      "category": "technology",
+      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+      "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This... The post Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names appeared first on PyTorch .",
+      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "source": "PyTorch Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T18:50:09.000Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 30.4,
+      "topics": [
+        "inference",
+        "kernels"
+      ]
+    },
+    {
+      "id": "32fc58113d252571",
+      "category": "technology",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T16:00:54.000Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 32.7,
+      "topics": [
+        "security"
+      ]
+    },
     {
       "id": "b57fa5fbe2b03650",
       "category": "ai",
@@ -12,11 +45,27 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 28.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 25.7,
       "topics": [
         "inference",
         "hardware"
+      ]
+    },
+    {
+      "id": "8d683b2a30ec59fc",
+      "category": "ai",
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
+      "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 25.7,
+      "topics": [
+        "inference"
       ]
     },
     {
@@ -29,8 +78,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T18:38:29.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 29.3,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 26.3,
       "topics": [
         "inference",
         "hardware",
@@ -48,8 +97,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T15:32:46.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 28.6,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 25.6,
       "topics": [
         "inference",
         "security"
@@ -65,8 +114,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T13:20:02.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 28,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 25,
       "topics": [
         "inference"
       ]
@@ -81,8 +130,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T13:19:54.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 28,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 25,
       "topics": [
         "inference",
         "models",
@@ -99,8 +148,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T10:13:13.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 27.2,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 24.2,
       "topics": [
         "kernels",
         "hardware"
@@ -116,8 +165,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T03:11:12.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 21.5,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 18.5,
       "topics": [
         "inference",
         "hardware"
@@ -133,8 +182,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-15T01:21:19.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 25,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 22,
       "topics": [
         "inference",
         "hardware",
@@ -151,8 +200,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 26.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 23.7,
       "topics": [
         "inference",
         "models",
@@ -169,8 +218,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 26.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 23.7,
       "topics": [
         "inference",
         "hardware"
@@ -186,8 +235,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 26.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 23.7,
       "topics": [
         "inference",
         "kernels",
@@ -205,8 +254,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 26.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 23.7,
       "topics": [
         "models"
       ]
@@ -221,8 +270,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 19.7,
       "topics": [
         "inference",
         "kernels",
@@ -239,8 +288,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 19.7,
       "topics": [
         "inference",
         "hardware",
@@ -258,8 +307,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 19.7,
       "topics": [
         "inference",
         "kernels",
@@ -292,8 +341,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T17:16:25.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 24,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 22,
       "topics": [
         "security"
       ]
@@ -308,8 +357,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T17:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 20.9,
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
+      "score": 19,
       "topics": [
         "training"
       ]
@@ -324,7 +373,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "inference",
@@ -341,7 +390,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "inference",
@@ -359,7 +408,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "inference",
@@ -376,7 +425,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-12T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "inference",
@@ -393,7 +442,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T15:59:41.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -409,7 +458,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T14:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 18,
       "topics": [
         "inference",
@@ -426,7 +475,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -444,27 +493,11 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "inference",
         "hardware"
-      ]
-    },
-    {
-      "id": "85515c9ec771f695",
-      "category": "ai",
-      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
-      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
-      "url": "https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
-      "score": 19,
-      "topics": [
-        "inference"
       ]
     },
     {
@@ -477,7 +510,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "kernels",
@@ -494,7 +527,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T22:01:44.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -510,7 +543,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T16:52:32.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "training"
@@ -526,7 +559,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T15:05:52.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "training"
@@ -542,7 +575,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T14:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -558,7 +591,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T13:50:28.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -574,7 +607,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T09:18:08.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "hardware"
@@ -590,7 +623,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T01:36:41.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 18,
       "topics": [
         "security"
@@ -606,7 +639,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-10T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "inference",
@@ -624,7 +657,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T20:27:24.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -640,7 +673,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T19:14:53.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "models"
@@ -656,7 +689,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T18:09:51.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -672,7 +705,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-09T17:01:50.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -688,7 +721,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T20:06:26.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -704,7 +737,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T18:23:01.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -720,7 +753,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-08T15:33:42.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "inference",
@@ -737,7 +770,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T17:49:23.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "inference"
@@ -769,7 +802,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "hardware",
@@ -786,7 +819,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "models"
@@ -802,7 +835,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T18:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -819,7 +852,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-03T17:56:44.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "hardware"
@@ -851,7 +884,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T18:30:34.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -883,7 +916,7 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-02T14:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -899,7 +932,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T16:45:17.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -916,7 +949,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-01T13:45:53.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -949,7 +982,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "models"
@@ -965,7 +998,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "models"
@@ -998,7 +1031,7 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "models"
@@ -1046,7 +1079,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1117,24 +1150,6 @@
       ]
     },
     {
-      "id": "92cf4fc98b3addb8",
-      "category": "technology",
-      "title": "Training a 1T-Parameter MoE on EU public infrastructure with PyTorch and TorchTitan",
-      "summary": "TL;DR Scaling pretraining for a ~1-trillion-parameter Mixture-of-Experts (MoE) model on shared, public infrastructure was previously considered unfeasible due to unique architectural and interconnect bottlenecks. However, by leveraging the fine-grained flexibility... The post Training a 1T-Parameter MoE on EU public infrastructure with PyTorch and TorchTitan appeared first on PyTorch .",
-      "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
-      "source": "PyTorch Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-11-12T12:00:19.000Z",
-      "fetchedAt": "2026-12-01T23:00:01.670Z",
-      "score": 23,
-      "topics": [
-        "hardware",
-        "models",
-        "training"
-      ]
-    },
-    {
       "id": "aa8fbc7999815522",
       "category": "ai",
       "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
@@ -1144,7 +1159,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-11-09T19:51:47.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "security"
@@ -1208,7 +1223,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "models"
@@ -1240,7 +1255,7 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 22,
       "topics": [
         "inference"
@@ -1256,7 +1271,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "inference",
@@ -1274,7 +1289,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 23,
       "topics": [
         "kernels",
@@ -1291,7 +1306,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "kernels"
@@ -1307,7 +1322,7 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-09-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-16T09:18:10.887Z",
+      "fetchedAt": "2026-12-16T21:20:13.882Z",
       "score": 19,
       "topics": [
         "kernels",
