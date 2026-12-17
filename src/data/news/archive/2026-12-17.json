@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T06:26:30.736Z",
+  "generatedAt": "2026-12-17T15:18:43.935Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 39,
-  "failedSourceCount": 0,
+  "sourceCount": 38,
+  "failedSourceCount": 1,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -13,8 +13,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 28,
-      "latestPublishedAt": "2026-12-17T06:10:50.000Z",
+      "entryCount": 26,
+      "latestPublishedAt": "2026-12-17T14:55:05.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -26,8 +26,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 51,
-      "latestPublishedAt": "2026-12-17T06:15:52.000Z",
+      "entryCount": 50,
+      "latestPublishedAt": "2026-12-17T14:19:13.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -39,8 +39,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 139,
-      "latestPublishedAt": "2026-12-17T04:07:00.000Z",
+      "entryCount": 140,
+      "latestPublishedAt": "2026-12-17T14:54:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-17T05:59:54.000Z",
+      "latestPublishedAt": "2026-12-17T14:57:21.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -66,7 +66,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-17T06:07:06.000Z",
+      "latestPublishedAt": "2026-12-17T14:26:47.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-17T04:53:24.000Z",
+      "latestPublishedAt": "2026-12-17T14:30:22.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -118,8 +118,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-16T19:46:55.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-17T14:10:45.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -131,8 +131,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-16T14:15:02.969Z",
-      "selectedCount": 3,
+      "latestPublishedAt": "2026-12-17T14:59:13.771Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -157,8 +157,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 15,
-      "latestPublishedAt": "2026-12-14T16:40:00.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-17T14:00:00.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -183,8 +183,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-16T14:30:00.000Z",
-      "selectedCount": 2,
+      "latestPublishedAt": "2026-12-17T15:00:00.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -196,8 +196,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 43,
-      "latestPublishedAt": "2026-12-16T23:50:00.000Z",
-      "selectedCount": 2,
+      "latestPublishedAt": "2026-12-17T07:00:00.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -258,11 +258,12 @@
       "country": "France",
       "category": "world",
       "type": "news",
-      "state": "ok",
+      "state": "unavailable",
       "channel": "feed",
-      "entryCount": 24,
-      "latestPublishedAt": "2026-12-17T06:18:44.000Z",
-      "selectedCount": 3,
+      "httpStatus": 403,
+      "entryCount": 0,
+      "latestPublishedAt": null,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -274,8 +275,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-16T23:35:16.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-17T12:13:24.000Z",
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -287,8 +288,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-16T21:31:22.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-17T14:45:03.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -300,8 +301,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 100,
-      "latestPublishedAt": "2026-12-17T02:38:57.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-17T11:27:19.000Z",
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -417,8 +418,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-16T18:50:09.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-17T12:27:20.000Z",
+      "selectedCount": 2,
       "libraryCount": 8
     },
     {
@@ -457,7 +458,7 @@
       "channel": "feed",
       "entryCount": 20,
       "latestPublishedAt": "2026-12-16T14:01:07.000Z",
-      "selectedCount": 3,
+      "selectedCount": 2,
       "libraryCount": 8
     },
     {
@@ -496,7 +497,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-15T06:42:19.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -515,23 +516,19 @@
   ],
   "items": [
     {
-      "id": "2ec4cdf46b2d618b",
-      "category": "ai",
-      "title": "Release v0.7.8",
-      "summary": "These highlights are also published at flashinfer.ai/releases . v0.7.8 Highlights FlashInfer v0.7.8 brings a block-sparse attention indexer, an experimental NVFP4 MoE and DeCo-Attention to Rubin, and adds specialized sparse attention, MLA prefill, MoE and allreduce kernels on SM103. Blackwell datacenter GPUs also gain faster block-scaled MoE, faster Gated DeltaProduct and KDA prefill, and batch-invariant mode support for NVFP4 4over6 and pre-quantized experts. Hopper adds DeepSeek-style sparse MLA decode, FP8 MLA d",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8",
-      "source": "FlashInfer Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-16T19:54:12.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 30.4,
+      "id": "4a0b20baa18ae1aa",
+      "category": "world",
+      "title": "India's energy security faces major test amid Middle East conflict",
+      "summary": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
+      "url": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T14:27:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 28.8,
       "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training"
+        "security"
       ]
     },
     {
@@ -544,11 +541,75 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-16T16:00:54.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 30.4,
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 28.2,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "2ec4cdf46b2d618b",
+      "category": "ai",
+      "title": "Release v0.7.8",
+      "summary": "These highlights are also published at flashinfer.ai/releases . v0.7.8 Highlights FlashInfer v0.7.8 brings a block-sparse attention indexer, an experimental NVFP4 MoE and DeCo-Attention to Rubin, and adds specialized sparse attention, MLA prefill, MoE and allreduce kernels on SM103. Blackwell datacenter GPUs also gain faster block-scaled MoE, faster Gated DeltaProduct and KDA prefill, and batch-invariant mode support for NVFP4 4over6 and pre-quantized experts. Hopper adds DeepSeek-style sparse MLA decode, FP8 MLA d",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8",
+      "source": "FlashInfer Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-16T19:54:12.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 28.1,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "5d5e46b2f5ef37c4",
+      "category": "finance",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "source": "European Central Bank",
+      "sourceCountry": "European Union",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27.7,
+      "topics": []
+    },
+    {
+      "id": "20d26f7f21c897b8",
+      "category": "world",
+      "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+      "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T10:10:11.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "f3887620b4dac6e8",
+      "category": "finance",
+      "title": "Monetary policy decisions",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "source": "European Central Bank",
+      "sourceCountry": "European Union",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-17T13:15:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27.5,
+      "topics": []
     },
     {
       "id": "effcb2086edf34b0",
@@ -560,10 +621,58 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-17T05:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 29.6,
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27.4,
       "topics": [
         "inference"
+      ]
+    },
+    {
+      "id": "36291de02c7ac42f",
+      "category": "finance",
+      "title": "Denmark's financial watchdog warns cyber security efforts moving too slowly",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/denmarks-financial-watchdog-warns-cyber-security-efforts-moving-too-slowly-6722646",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T08:12:20.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "077cee2c650bbb1f",
+      "category": "world",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T07:58:48.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27.2,
+      "topics": [
+        "training"
+      ]
+    },
+    {
+      "id": "ce9d3d8a8ba51c7e",
+      "category": "world",
+      "title": "MINUSCA reaffirms commitment to peace and stability in Central African Republic",
+      "summary": "He also outlined MINUSCA's main priorities, which include supporting security and the protection of civilians, extending state authority across the country, and advancing the implementation of the Political Agreement for Peace and Reconciliation (APPR-RCA) and the Luanda Roadmap.",
+      "url": "https://www.africanews.com/2026/12/17/minusca-reaffirms-commitment-to-peace-and-stability-in-central-african-republic/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T11:18:55.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27,
+      "topics": [
+        "security"
       ]
     },
     {
@@ -576,12 +685,761 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-16T15:18:01.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 29.2,
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 27,
       "topics": [
         "kernels",
         "hardware"
       ]
+    },
+    {
+      "id": "5de9854542c05ada",
+      "category": "finance",
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "summary": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "source": "Bank of England",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 26.9,
+      "topics": []
+    },
+    {
+      "id": "6e94c50928fb469d",
+      "category": "ai",
+      "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+      "summary": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Host HiCache (L2), and Prefill-to-Decode (P->D) transfer. Prior sequence and remote-tier sharding omit global-view DSA prefill prefetching and in-engine L1/L2 folding, while SGLang Layer-split broadcasts each layer's full allocated KV pool reg",
+      "url": "https://arxiv.org/abs/2612.26616v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T14:04:34.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 26.7,
+      "topics": [
+        "inference",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "da1cfae5397e4bd4",
+      "category": "ai",
+      "title": "PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
+      "summary": "Under long-context multi-turn agentic workloads, static Mixture-of-Experts (MoE) weights compete with persistent Key-Value (KV) caches for high-bandwidth memory (HBM), making effective KV capacity, rather than FLOPs, the primary throughput bottleneck. Prefill-Decode (P/D) disaggregation duplicates expert weights and splits KV pools, while colocation stalls Decode during Prefill. Non-pooled Attention-FFN Disaggregation (AFD) hits HBM capacity inversion on high-HBM, low-precision accelerators, where stranded FFN memo",
+      "url": "https://arxiv.org/abs/2612.26609v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T13:59:33.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 26.7,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models"
+      ]
+    },
+    {
+      "id": "9f2f30804c010cd2",
+      "category": "finance",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "source": "Bank of England",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 26.2,
+      "topics": []
+    },
+    {
+      "id": "18904f09a7c41fbe",
+      "category": "finance",
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "summary": "Exchange of letters between the Governor and the Chancellor",
+      "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "source": "Bank of England",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 26.2,
+      "topics": []
+    },
+    {
+      "id": "a8a057151ff3d50b",
+      "category": "world",
+      "title": "Security Council continues to be in deadlock over next UN chief",
+      "summary": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
+      "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T03:41:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 26.1,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "2a51c0a4fe4b1167",
+      "category": "world",
+      "title": "Uganda arrests another opponent of the president on subversion charges",
+      "summary": "Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and 2026 elections. He served as army commander from 1989 to 1998",
+      "url": "https://www.africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T06:44:41.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 25.9,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "ac8d4e7dc5c63db5",
+      "category": "technology",
+      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+      "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This... The post Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names appeared first on PyTorch .",
+      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "source": "PyTorch Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T18:50:09.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 25.9,
+      "topics": [
+        "inference",
+        "kernels"
+      ]
+    },
+    {
+      "id": "e238a6a10cb5d941",
+      "category": "technology",
+      "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+      "summary": "PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community... The post PyTorch Foundation Ambassador Community Highlights December 2026 appeared first on PyTorch .",
+      "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+      "source": "PyTorch Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-17T12:27:20.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 25.3,
+      "topics": []
+    },
+    {
+      "id": "ae61537c254228d9",
+      "category": "world",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 25.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "0f694da2ce658ea6",
+      "category": "world",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 25.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "d9d9b936ec385d83",
+      "category": "technology",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T23:03:19.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 24.9,
+      "topics": []
+    },
+    {
+      "id": "e81374d9d241d90e",
+      "category": "technology",
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "summary": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 24.4,
+      "topics": []
+    },
+    {
+      "id": "df6b157f9baccb2e",
+      "category": "technology",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 24.2,
+      "topics": []
+    },
+    {
+      "id": "86457c8c2bcad108",
+      "category": "world",
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T14:54:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.9,
+      "topics": []
+    },
+    {
+      "id": "78a045a05101c48c",
+      "category": "finance",
+      "title": "Micron to invest $25 billion in New York advanced chip packaging facility",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/micron-invest-25-billion-in-new-york-advanced-chip-packaging-facility-6723481",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T14:26:47.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.8,
+      "topics": []
+    },
+    {
+      "id": "93e527606367445a",
+      "category": "finance",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T14:19:13.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.8,
+      "topics": []
+    },
+    {
+      "id": "e033031431cfdff7",
+      "category": "finance",
+      "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/crypto-thefts-double-10-billion-in-2026-after-record-binance-heist-researchers-say-6723426",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T14:02:50.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.7,
+      "topics": []
+    },
+    {
+      "id": "e578cb0cca5121ee",
+      "category": "finance",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T13:43:08.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.6,
+      "topics": []
+    },
+    {
+      "id": "11ecf66f48800d33",
+      "category": "world",
+      "title": "A Model Predator",
+      "summary": "Jeffrey Epstein's modelling industry ties and powerful figures accused of exploiting young women and girls.",
+      "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.4,
+      "topics": []
+    },
+    {
+      "id": "dde50ce7c9228af1",
+      "category": "world",
+      "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+      "summary": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T12:20:40.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "ac50a8c7744c3da7",
+      "category": "ai",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 23,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "a3a7e70a3a423b48",
+      "category": "technology",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "source": "Apple Newsroom",
+      "sourceCountry": "United States",
+      "sourceType": "release",
+      "publishedAt": "2026-12-17T14:59:13.771Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22.9,
+      "topics": []
+    },
+    {
+      "id": "1d92c845b41cddf4",
+      "category": "world",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T10:59:20.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22.9,
+      "topics": []
+    },
+    {
+      "id": "ed981a31b0789b6c",
+      "category": "world",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T06:05:08.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22.7,
+      "topics": [
+        "training"
+      ]
+    },
+    {
+      "id": "8f20059461880969",
+      "category": "ai",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "9f5c2be3c0bfdcdf",
+      "category": "technology",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T12:00:05.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22.2,
+      "topics": []
+    },
+    {
+      "id": "4583c2167e43c113",
+      "category": "ai",
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "source": "vLLM Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-16T07:44:31.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22.1,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "00be59c4fd17163d",
+      "category": "world",
+      "title": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
+      "summary": "Can Africa turn its biodiversity into economic wealth? Leaders call for investment in green industries, conservation and inclusive jobs. Meanwhile, Sudan’s war economy deepens as collapsing formal markets push millions towards informal trade and survival networks.",
+      "url": "https://www.africanews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T11:14:44.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22,
+      "topics": []
+    },
+    {
+      "id": "f72e00c690596550",
+      "category": "technology",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-16T15:14:56.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 22,
+      "topics": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "499877796c833a3e",
+      "category": "ai",
+      "title": "Building planetary resilience against disease outbreaks",
+      "summary": "Earth AI",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "Google Research",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 21.6,
+      "topics": []
+    },
+    {
+      "id": "a15579cae081cab3",
+      "category": "world",
+      "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+      "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+      "source": "NPR World",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T09:21:11.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 21.5,
+      "topics": []
+    },
+    {
+      "id": "b57fa5fbe2b03650",
+      "category": "ai",
+      "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
+      "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.",
+      "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 21.2,
+      "topics": [
+        "inference",
+        "hardware"
+      ]
+    },
+    {
+      "id": "8d683b2a30ec59fc",
+      "category": "ai",
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
+      "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 21.2,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "ffdec7d4196102d0",
+      "category": "finance",
+      "title": "Developments in Real Exports and Real Imports",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-17T07:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20.9,
+      "topics": []
+    },
+    {
+      "id": "0daf618725e71bde",
+      "category": "finance",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T02:23:09.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20.8,
+      "topics": []
+    },
+    {
+      "id": "b6af7d5086d9a3a3",
+      "category": "technology",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "Apple Newsroom",
+      "sourceCountry": "United States",
+      "sourceType": "release",
+      "publishedAt": "2026-12-16T14:15:02.969Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20.7,
+      "topics": []
+    },
+    {
+      "id": "e1ac00a19c53e852",
+      "category": "technology",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "source": "NVIDIA Technical Blog",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20.4,
+      "topics": []
+    },
+    {
+      "id": "4e177d23fe09a25e",
+      "category": "ai",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "DeepMind",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20.2,
+      "topics": []
+    },
+    {
+      "id": "a60df3aedc21ef28",
+      "category": "world",
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20.2,
+      "topics": []
+    },
+    {
+      "id": "63af90e4f45d1ff3",
+      "category": "ai",
+      "title": "Release v0.7.8rc5",
+      "summary": "Full Changelog : v0.7.8rc4...v0.7.8rc5",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc5",
+      "source": "FlashInfer Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-16T07:07:59.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 20,
+      "topics": []
+    },
+    {
+      "id": "e4c13586c00b8765",
+      "category": "technology",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 19.6,
+      "topics": []
+    },
+    {
+      "id": "017eaa16ed78d08e",
+      "category": "ai",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 19.5,
+      "topics": []
+    },
+    {
+      "id": "e64e4244423a6826",
+      "category": "ai",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "summary": "Algorithms & Theory",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "source": "Google Research",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-15T20:59:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 19.4,
+      "topics": []
+    },
+    {
+      "id": "bc5e8a686abdc7a2",
+      "category": "ai",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 19.3,
+      "topics": []
+    },
+    {
+      "id": "b77eccdb2ee0a53a",
+      "category": "ai",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "DeepMind",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "research",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 19.2,
+      "topics": []
+    },
+    {
+      "id": "d9c346e06f5cb885",
+      "category": "finance",
+      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-16T23:50:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 19.1,
+      "topics": []
+    },
+    {
+      "id": "6f03919966659cba",
+      "category": "technology",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T14:10:45.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 18.7,
+      "topics": []
+    },
+    {
+      "id": "f00e121aa6d8c07d",
+      "category": "technology",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "source": "Cloudflare Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T14:01:07.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 18.7,
+      "topics": []
+    },
+    {
+      "id": "3748124f7f91b501",
+      "category": "technology",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source": "Cloudflare Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 18.7,
+      "topics": []
+    },
+    {
+      "id": "144ff29297283744",
+      "category": "finance",
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:18:43.935Z",
+      "score": 15.2,
+      "topics": []
     },
     {
       "id": "b2c07dae149371be",
@@ -600,76 +1458,6 @@
       ]
     },
     {
-      "id": "6e94c50928fb469d",
-      "category": "ai",
-      "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
-      "summary": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Host HiCache (L2), and Prefill-to-Decode (P->D) transfer. Prior sequence and remote-tier sharding omit global-view DSA prefill prefetching and in-engine L1/L2 folding, while SGLang Layer-split broadcasts each layer's full allocated KV pool reg",
-      "url": "https://arxiv.org/abs/2612.26616v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-16T14:04:34.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 28.9,
-      "topics": [
-        "inference",
-        "hardware",
-        "models"
-      ]
-    },
-    {
-      "id": "da1cfae5397e4bd4",
-      "category": "ai",
-      "title": "PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
-      "summary": "Under long-context multi-turn agentic workloads, static Mixture-of-Experts (MoE) weights compete with persistent Key-Value (KV) caches for high-bandwidth memory (HBM), making effective KV capacity, rather than FLOPs, the primary throughput bottleneck. Prefill-Decode (P/D) disaggregation duplicates expert weights and splits KV pools, while colocation stalls Decode during Prefill. Non-pooled Attention-FFN Disaggregation (AFD) hits HBM capacity inversion on high-HBM, low-precision accelerators, where stranded FFN memo",
-      "url": "https://arxiv.org/abs/2612.26609v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-16T13:59:33.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 28.9,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models"
-      ]
-    },
-    {
-      "id": "a8a057151ff3d50b",
-      "category": "world",
-      "title": "Security Council continues to be in deadlock over next UN chief",
-      "summary": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
-      "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-17T03:41:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 28.3,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "ac8d4e7dc5c63db5",
-      "category": "technology",
-      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
-      "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This... The post Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names appeared first on PyTorch .",
-      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
-      "source": "PyTorch Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T18:50:09.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 28.1,
-      "topics": [
-        "inference",
-        "kernels"
-      ]
-    },
-    {
       "id": "969801af5da79f41",
       "category": "world",
       "title": "Security Council fails to break deadlock over next UN secretary-general",
@@ -681,38 +1469,6 @@
       "publishedAt": "2026-12-17T01:48:50.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 27.8,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "ae61537c254228d9",
-      "category": "world",
-      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 27.4,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "0f694da2ce658ea6",
-      "category": "world",
-      "title": "Security Council LIVE: How do we make peace last?",
-      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 27.4,
       "topics": [
         "security"
       ]
@@ -734,20 +1490,6 @@
       ]
     },
     {
-      "id": "d9d9b936ec385d83",
-      "category": "technology",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-16T23:03:19.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 27.2,
-      "topics": []
-    },
-    {
       "id": "ae6b437568eaa232",
       "category": "world",
       "title": "Latvian security guard jailed for spying for Russia",
@@ -759,66 +1501,6 @@
       "publishedAt": "2026-12-16T22:15:30.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 27,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "e81374d9d241d90e",
-      "category": "technology",
-      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
-      "summary": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
-      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 26.6,
-      "topics": []
-    },
-    {
-      "id": "df6b157f9baccb2e",
-      "category": "technology",
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 26.4,
-      "topics": []
-    },
-    {
-      "id": "ac50a8c7744c3da7",
-      "category": "ai",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-16T19:13:34.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 25.2,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "8f20059461880969",
-      "category": "ai",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-16T18:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 24.9,
       "topics": [
         "security"
       ]
@@ -837,38 +1519,6 @@
       "score": 24.6,
       "topics": [
         "training"
-      ]
-    },
-    {
-      "id": "4583c2167e43c113",
-      "category": "ai",
-      "title": "proto-v0.7.0: vllm-proto 0.7.0",
-      "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
-      "source": "vLLM Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-16T07:44:31.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 24.3,
-      "topics": [
-        "inference"
-      ]
-    },
-    {
-      "id": "f72e00c690596550",
-      "category": "technology",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-16T15:14:56.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 24.2,
-      "topics": [
-        "hardware"
       ]
     },
     {
@@ -909,20 +1559,6 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-17T06:07:06.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 23.9,
-      "topics": []
-    },
-    {
-      "id": "499877796c833a3e",
-      "category": "ai",
-      "title": "Building planetary resilience against disease outbreaks",
-      "summary": "Earth AI",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "source": "Google Research",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-16T21:50:44.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 23.9,
       "topics": []
@@ -970,39 +1606,6 @@
       "topics": []
     },
     {
-      "id": "b57fa5fbe2b03650",
-      "category": "ai",
-      "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
-      "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.",
-      "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 23.4,
-      "topics": [
-        "inference",
-        "hardware"
-      ]
-    },
-    {
-      "id": "8d683b2a30ec59fc",
-      "category": "ai",
-      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
-      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
-      "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
-      "source": "vLLM Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 23.4,
-      "topics": [
-        "inference"
-      ]
-    },
-    {
       "id": "175f06757baad26e",
       "category": "finance",
       "title": "Australia's Woolworths warns of more gaps on shelves after hack",
@@ -1014,20 +1617,6 @@
       "publishedAt": "2026-12-17T02:39:00.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 23.1,
-      "topics": []
-    },
-    {
-      "id": "0daf618725e71bde",
-      "category": "finance",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-17T02:23:09.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 23,
       "topics": []
     },
     {
@@ -1047,20 +1636,6 @@
       ]
     },
     {
-      "id": "b6af7d5086d9a3a3",
-      "category": "technology",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "source": "Apple Newsroom",
-      "sourceCountry": "United States",
-      "sourceType": "release",
-      "publishedAt": "2026-12-16T14:15:02.969Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 23,
-      "topics": []
-    },
-    {
       "id": "187117cf959a446b",
       "category": "world",
       "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
@@ -1070,20 +1645,6 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-17T00:59:09.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 22.6,
-      "topics": []
-    },
-    {
-      "id": "e1ac00a19c53e852",
-      "category": "technology",
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "source": "NVIDIA Technical Blog",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 22.6,
       "topics": []
@@ -1100,48 +1661,6 @@
       "publishedAt": "2026-12-17T00:38:00.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 22.5,
-      "topics": []
-    },
-    {
-      "id": "4e177d23fe09a25e",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "DeepMind",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "research",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 22.4,
-      "topics": []
-    },
-    {
-      "id": "a60df3aedc21ef28",
-      "category": "world",
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 22.4,
-      "topics": []
-    },
-    {
-      "id": "63af90e4f45d1ff3",
-      "category": "ai",
-      "title": "Release v0.7.8rc5",
-      "summary": "Full Changelog : v0.7.8rc4...v0.7.8rc5",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc5",
-      "source": "FlashInfer Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-16T07:07:59.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 22.2,
       "topics": []
     },
     {
@@ -1180,34 +1699,6 @@
       ]
     },
     {
-      "id": "e4c13586c00b8765",
-      "category": "technology",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub Engineering",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T17:31:44.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 21.8,
-      "topics": []
-    },
-    {
-      "id": "017eaa16ed78d08e",
-      "category": "ai",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 21.7,
-      "topics": []
-    },
-    {
       "id": "3c182dd14487beb3",
       "category": "finance",
       "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
@@ -1219,90 +1710,6 @@
       "publishedAt": "2026-12-16T21:05:41.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 21.7,
-      "topics": []
-    },
-    {
-      "id": "e64e4244423a6826",
-      "category": "ai",
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "summary": "Algorithms & Theory",
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-      "source": "Google Research",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-15T20:59:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 21.6,
-      "topics": []
-    },
-    {
-      "id": "bc5e8a686abdc7a2",
-      "category": "ai",
-      "title": "Hugging Face Memo Series",
-      "summary": "",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T12:20:44.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 21.5,
-      "topics": []
-    },
-    {
-      "id": "b77eccdb2ee0a53a",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "DeepMind",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "research",
-      "publishedAt": "2026-12-16T16:00:35.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 21.4,
-      "topics": []
-    },
-    {
-      "id": "d9c346e06f5cb885",
-      "category": "finance",
-      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-16T23:50:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 21.3,
-      "topics": []
-    },
-    {
-      "id": "f00e121aa6d8c07d",
-      "category": "technology",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "source": "Cloudflare Engineering",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T14:01:07.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 20.9,
-      "topics": []
-    },
-    {
-      "id": "3748124f7f91b501",
-      "category": "technology",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "source": "Cloudflare Engineering",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 20.9,
       "topics": []
     },
     {
@@ -1359,20 +1766,6 @@
       "publishedAt": "2026-12-16T10:00:00.000Z",
       "fetchedAt": "2026-12-17T06:26:30.736Z",
       "score": 17.9,
-      "topics": []
-    },
-    {
-      "id": "144ff29297283744",
-      "category": "finance",
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "fetchedAt": "2026-12-17T06:26:30.736Z",
-      "score": 17.4,
       "topics": []
     },
     {
