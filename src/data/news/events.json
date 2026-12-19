@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-18T20:44:43.882Z",
-    "releasesCollectedAt": "2026-12-18T20:44:59.565Z",
-    "libraryCollectedAt": "2026-12-18T20:44:43.882Z",
+    "dailyCollectedAt": "2026-12-19T05:39:11.924Z",
+    "releasesCollectedAt": "2026-12-19T05:39:20.150Z",
+    "libraryCollectedAt": "2026-12-19T05:39:11.924Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -110,12 +110,20 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [],
+    "failedSources": [
+      "FlashInfer Releases",
+      "SGLang Releases",
+      "TensorRT-LLM Releases",
+      "Transformers Releases",
+      "Triton Releases",
+      "vLLM Releases"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -235,6 +243,19 @@
           "firstCollectedAt": "2026-12-01T02:59:23.718Z",
           "lastCollectedAt": "2026-12-18T20:44:59.565Z",
           "revisionCount": 1,
+          "ruleIds": [
+            "official-releases"
+          ]
+        },
+        {
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+          "title": "v1.0.1",
+          "publisher": "SGLang Releases",
+          "publisherCountry": "International",
+          "publishedAt": "2026-12-19T00:26:50.000Z",
+          "firstCollectedAt": "2026-12-19T05:39:11.924Z",
+          "lastCollectedAt": "2026-12-19T05:39:11.924Z",
+          "revisionCount": 0,
           "ruleIds": [
             "official-releases"
           ]
@@ -594,7 +615,7 @@
           "publisherCountry": "Japan",
           "publishedAt": "2026-12-18T02:53:00.000Z",
           "firstCollectedAt": "2026-12-18T05:48:24.572Z",
-          "lastCollectedAt": "2026-12-18T20:44:43.882Z",
+          "lastCollectedAt": "2026-12-19T05:39:11.924Z",
           "revisionCount": 0,
           "ruleIds": [
             "policy-documents"
@@ -607,7 +628,7 @@
           "publisherCountry": "Japan",
           "publishedAt": "2026-12-18T03:08:00.000Z",
           "firstCollectedAt": "2026-12-18T05:48:24.572Z",
-          "lastCollectedAt": "2026-12-18T20:44:43.882Z",
+          "lastCollectedAt": "2026-12-19T05:39:11.924Z",
           "revisionCount": 0,
           "ruleIds": [
             "policy-documents"
@@ -620,7 +641,7 @@
           "publisherCountry": "Japan",
           "publishedAt": "2026-12-18T03:40:00.000Z",
           "firstCollectedAt": "2026-12-18T05:48:24.572Z",
-          "lastCollectedAt": "2026-12-18T20:44:43.882Z",
+          "lastCollectedAt": "2026-12-19T05:39:11.924Z",
           "revisionCount": 0,
           "ruleIds": [
             "policy-documents"
@@ -738,5 +759,5 @@
       ]
     }
   ],
-  "fingerprint": "be4d0e59dd9fcaf5b5e5e4868e494ffca64129cc26983d4ab7c58d2333cc5935"
+  "fingerprint": "96bb20b5847e9bb90af45f74793e427459cf91af373d40d8c32ce2f4621acc6a"
 }
