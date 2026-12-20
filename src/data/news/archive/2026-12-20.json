@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T20:15:15.683Z",
+  "generatedAt": "2026-12-20T23:46:56.531Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 39,
-  "failedSourceCount": 0,
+  "sourceCount": 38,
+  "failedSourceCount": 1,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -14,7 +14,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 22,
-      "latestPublishedAt": "2026-12-20T17:57:08.000Z",
+      "latestPublishedAt": "2026-12-20T22:19:15.000Z",
       "selectedCount": 2,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 135,
-      "latestPublishedAt": "2026-12-20T19:05:00.000Z",
+      "latestPublishedAt": "2026-12-20T21:28:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-20T19:32:57.000Z",
+      "latestPublishedAt": "2026-12-20T23:32:15.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,8 +65,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 15,
-      "latestPublishedAt": "2026-12-20T14:15:20.000Z",
+      "entryCount": 14,
+      "latestPublishedAt": "2026-12-20T21:06:45.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-20T17:26:34.000Z",
+      "latestPublishedAt": "2026-12-20T21:48:42.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -146,7 +146,7 @@
       "entryCount": 10,
       "latestPublishedAt": "2026-12-20T05:05:00.000Z",
       "selectedCount": 3,
-      "libraryCount": 7
+      "libraryCount": 6
     },
     {
       "name": "European Central Bank",
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-20T17:53:47.000Z",
+      "latestPublishedAt": "2026-12-20T20:05:02.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,7 +274,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-20T14:12:40.000Z",
+      "latestPublishedAt": "2026-12-20T22:28:46.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -310,10 +310,11 @@
       "country": "International",
       "category": "ai",
       "type": "engineering",
-      "state": "ok",
+      "state": "unavailable",
       "channel": "feed",
-      "entryCount": 100,
-      "latestPublishedAt": "2026-12-18T05:00:13.000Z",
+      "httpStatus": 429,
+      "entryCount": 0,
+      "latestPublishedAt": null,
       "selectedCount": 0,
       "libraryCount": 8
     },
@@ -340,7 +341,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-18T22:05:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 4
     },
     {
@@ -418,7 +419,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-18T21:55:35.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -515,6 +516,38 @@
   ],
   "items": [
     {
+      "id": "78fb251a2917a7a9",
+      "category": "world",
+      "title": "Serbia to seek international help over arms factory blast",
+      "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
+      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:28:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 28.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "14e3b337d15fcc61",
+      "category": "finance",
+      "title": "Eurostar reports data security incident involving supplier app",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/eurostar-reports-data-security-incident-involving-supplier-app-6728351",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:40:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 28.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "121ad25200358191",
       "category": "world",
       "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
@@ -524,8 +557,8 @@
       "sourceCountry": "Qatar",
       "sourceType": "news",
       "publishedAt": "2026-12-20T17:55:17.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 27.5,
       "topics": [
         "security"
       ]
@@ -540,11 +573,413 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T16:23:27.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 28,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 27.2,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "d6c83dbf58b8e5af",
+      "category": "world",
+      "title": "Bangladesh deploys thousands of security personnel after protest deaths",
+      "summary": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
+      "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T10:28:20.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 25.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "5c8c0e90deef7749",
+      "category": "world",
+      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "summary": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the peacekeepers to continue their mission through March.",
+      "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:05:02.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 24.1,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "7355dc71ef74392e",
+      "category": "world",
+      "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+      "summary": "Director-General of the World Health Organization Tedros Adhanom Ghebreyesus arrived in the eastern Congolese city of Bunia on Saturday to support efforts to contain the Ebola outbreak amid insecurity that has hampered the response.",
+      "url": "https://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T07:27:37.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 23.9,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "2820d70242daf54f",
+      "category": "finance",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/spacex-postpones-starship-test-flight-over-launchpad-glitch-6728371",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:06:45.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "466815065a382b6f",
+      "category": "world",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:01:23.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 23.1,
+      "topics": []
+    },
+    {
+      "id": "698651724a265c7d",
+      "category": "ai",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 22.3,
+      "topics": []
+    },
+    {
+      "id": "169ae55c9192e867",
+      "category": "world",
+      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T15:55:49.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 22,
+      "topics": []
+    },
+    {
+      "id": "90ccfb7fff0dc348",
+      "category": "world",
+      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "summary": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+      "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-19T18:57:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21.8,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "c6a5b120e0b459a3",
+      "category": "world",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "summary": "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely quiet about their strategy for handling Trump nominees in the majority but will likely make fewer judicial confirmations.",
+      "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T14:28:03.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21.7,
+      "topics": []
+    },
+    {
+      "id": "4641ac1397737a1d",
+      "category": "world",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T13:11:23.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21.4,
+      "topics": []
+    },
+    {
+      "id": "f4ab3b65ff9dfd94",
+      "category": "world",
+      "title": "Burundi celebrates cultural heritage at traditional drumming festival",
+      "summary": "For the tenth time, Burundi celebrated its iconic sacred drum dance this weekend. It was an opportunity for drummers, artists and spectators to celebrate and appreciate the nation’s traditional drumming heritage.",
+      "url": "https://www.africanews.com/2026/12/20/burundi-celebrates-cultural-heritage-at-traditional-drumming-festival/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T15:36:51.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21,
+      "topics": []
+    },
+    {
+      "id": "0ea0d1be68b63f0a",
+      "category": "world",
+      "title": "Australia's Home Affairs Department hit in latest cyberattack",
+      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T07:13:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.9,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "7f6fe4fb18856f0d",
+      "category": "world",
+      "title": "A son of Equatorial Guinea's president released from jail after repaying misused funds",
+      "summary": "The son of Equatorial Guinea’s president has been released from prison more than a year after being sentenced for illegally selling off a plane belonging to the the national airline.",
+      "url": "https://www.africanews.com/2026/12/20/a-son-of-equatorial-guineas-president-released-from-jail-after-repaying-misused-funds/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T14:32:34.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.7,
+      "topics": []
+    },
+    {
+      "id": "d69211e43f2248d6",
+      "category": "world",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "source": "NPR World",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T14:12:40.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.6,
+      "topics": []
+    },
+    {
+      "id": "934188939e8c3044",
+      "category": "finance",
+      "title": "China taps more copper concentrate from Russia even as total imports fall",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T09:34:36.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.4,
+      "topics": []
+    },
+    {
+      "id": "76c6ce5f3e3842df",
+      "category": "world",
+      "title": "City Mayor Jorge Macri eyes Milei deal and sets re-election bid in motion",
+      "summary": "Buenos Aires City Mayor outlined his 2027 electoral project to his Cabinet this week; Negotiations with La Libertad Avanza over a future alliance are already shaping politics in the capital. Leer más",
+      "url": "https://www.batimes.com.ar/news/argentina/city-mayor-jorge-macri-eyes-milei-deal-and-sets-re-election-bid-in-motion.phtml",
+      "source": "Buenos Aires Times",
+      "sourceCountry": "Argentina",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T12:49:56.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.3,
+      "topics": []
+    },
+    {
+      "id": "d801b6e2bcf1089e",
+      "category": "technology",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-20T05:05:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.3,
+      "topics": []
+    },
+    {
+      "id": "2d00f77708b64307",
+      "category": "ai",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 18.5,
+      "topics": []
+    },
+    {
+      "id": "f2178115bfaf44fc",
+      "category": "technology",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-19T03:21:02.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 17.9,
+      "topics": []
+    },
+    {
+      "id": "734445da22d04003",
+      "category": "ai",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T17:26:34.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 17.4,
+      "topics": []
+    },
+    {
+      "id": "52da3e200c36c8c6",
+      "category": "technology",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T12:05:36.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 16.1,
+      "topics": []
+    },
+    {
+      "id": "2f4980ca4ef9a930",
+      "category": "finance",
+      "title": "BBQ was used to heat home, fire service says",
+      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T07:40:58.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 16,
+      "topics": []
+    },
+    {
+      "id": "22d6af94a3d41045",
+      "category": "finance",
+      "title": "The food banks relieving Christmas anxiety",
+      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T06:47:12.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 15.8,
+      "topics": []
+    },
+    {
+      "id": "49d60619948235d5",
+      "category": "technology",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-19T05:05:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 14.3,
+      "topics": []
+    },
+    {
+      "id": "d54ef37482904a19",
+      "category": "finance",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 14.2,
+      "topics": []
+    },
+    {
+      "id": "74e507e3a91cc6e6",
+      "category": "ai",
+      "title": "v1.0.1",
+      "summary": "Bump to v1.0.1",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "source": "SGLang Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-19T00:26:50.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 13.2,
+      "topics": []
+    },
+    {
+      "id": "e52efe95ab04ee2f",
+      "category": "technology",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-19T21:46:30.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 12.5,
+      "topics": []
+    },
+    {
+      "id": "477ed9c9a4a59f9f",
+      "category": "technology",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-19T12:15:32.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 10.1,
+      "topics": []
     },
     {
       "id": "625b35f383394386",
@@ -563,82 +998,6 @@
       ]
     },
     {
-      "id": "d6c83dbf58b8e5af",
-      "category": "world",
-      "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-      "summary": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
-      "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T10:28:20.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 26.6,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "7355dc71ef74392e",
-      "category": "world",
-      "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
-      "summary": "Director-General of the World Health Organization Tedros Adhanom Ghebreyesus arrived in the eastern Congolese city of Bunia on Saturday to support efforts to contain the Ebola outbreak amid insecurity that has hampered the response.",
-      "url": "https://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T07:27:37.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 24.8,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "169ae55c9192e867",
-      "category": "world",
-      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T15:55:49.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.9,
-      "topics": []
-    },
-    {
-      "id": "90ccfb7fff0dc348",
-      "category": "world",
-      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-      "summary": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
-      "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-19T18:57:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.7,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "c6a5b120e0b459a3",
-      "category": "world",
-      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-      "summary": "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely quiet about their strategy for handling Trump nominees in the majority but will likely make fewer judicial confirmations.",
-      "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T14:28:03.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.6,
-      "topics": []
-    },
-    {
       "id": "2c913fd60fb5dc4f",
       "category": "world",
       "title": "Christmas cheer in Indonesia masks fears for religious freedom",
@@ -653,78 +1012,6 @@
       "topics": []
     },
     {
-      "id": "4641ac1397737a1d",
-      "category": "world",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T13:11:23.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.2,
-      "topics": []
-    },
-    {
-      "id": "f4ab3b65ff9dfd94",
-      "category": "world",
-      "title": "Burundi celebrates cultural heritage at traditional drumming festival",
-      "summary": "For the tenth time, Burundi celebrated its iconic sacred drum dance this weekend. It was an opportunity for drummers, artists and spectators to celebrate and appreciate the nation’s traditional drumming heritage.",
-      "url": "https://www.africanews.com/2026/12/20/burundi-celebrates-cultural-heritage-at-traditional-drumming-festival/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T15:36:51.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.8,
-      "topics": []
-    },
-    {
-      "id": "0ea0d1be68b63f0a",
-      "category": "world",
-      "title": "Australia's Home Affairs Department hit in latest cyberattack",
-      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
-      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T07:13:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.7,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "7f6fe4fb18856f0d",
-      "category": "world",
-      "title": "A son of Equatorial Guinea's president released from jail after repaying misused funds",
-      "summary": "The son of Equatorial Guinea’s president has been released from prison more than a year after being sentenced for illegally selling off a plane belonging to the the national airline.",
-      "url": "https://www.africanews.com/2026/12/20/a-son-of-equatorial-guineas-president-released-from-jail-after-repaying-misused-funds/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T14:32:34.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.6,
-      "topics": []
-    },
-    {
-      "id": "d69211e43f2248d6",
-      "category": "world",
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "source": "NPR World",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T14:12:40.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.5,
-      "topics": []
-    },
-    {
       "id": "f3e982013eea503c",
       "category": "world",
       "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
@@ -736,48 +1023,6 @@
       "publishedAt": "2026-12-20T10:16:00.000Z",
       "fetchedAt": "2026-12-20T20:15:15.683Z",
       "score": 21.5,
-      "topics": []
-    },
-    {
-      "id": "934188939e8c3044",
-      "category": "finance",
-      "title": "China taps more copper concentrate from Russia even as total imports fall",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T09:34:36.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.3,
-      "topics": []
-    },
-    {
-      "id": "d801b6e2bcf1089e",
-      "category": "technology",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-20T05:05:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.2,
-      "topics": []
-    },
-    {
-      "id": "76c6ce5f3e3842df",
-      "category": "world",
-      "title": "City Mayor Jorge Macri eyes Milei deal and sets re-election bid in motion",
-      "summary": "Buenos Aires City Mayor outlined his 2027 electoral project to his Cabinet this week; Negotiations with La Libertad Avanza over a future alliance are already shaping politics in the capital. Leer más",
-      "url": "https://www.batimes.com.ar/news/argentina/city-mayor-jorge-macri-eyes-milei-deal-and-sets-re-election-bid-in-motion.phtml",
-      "source": "Buenos Aires Times",
-      "sourceCountry": "Argentina",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T12:49:56.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.1,
       "topics": []
     },
     {
@@ -813,20 +1058,6 @@
       ]
     },
     {
-      "id": "f2178115bfaf44fc",
-      "category": "technology",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-19T03:21:02.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18.8,
-      "topics": []
-    },
-    {
       "id": "b22b50392ce6e30b",
       "category": "finance",
       "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
@@ -838,20 +1069,6 @@
       "publishedAt": "2026-12-20T14:15:20.000Z",
       "fetchedAt": "2026-12-20T20:15:15.683Z",
       "score": 18.5,
-      "topics": []
-    },
-    {
-      "id": "734445da22d04003",
-      "category": "ai",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T17:26:34.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18.3,
       "topics": []
     },
     {
@@ -911,48 +1128,6 @@
       "topics": []
     },
     {
-      "id": "52da3e200c36c8c6",
-      "category": "technology",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T12:05:36.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 17,
-      "topics": []
-    },
-    {
-      "id": "2f4980ca4ef9a930",
-      "category": "finance",
-      "title": "BBQ was used to heat home, fire service says",
-      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T07:40:58.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 16.9,
-      "topics": []
-    },
-    {
-      "id": "22d6af94a3d41045",
-      "category": "finance",
-      "title": "The food banks relieving Christmas anxiety",
-      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T06:47:12.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 16.6,
-      "topics": []
-    },
-    {
       "id": "251184c5fccaa5d7",
       "category": "technology",
       "title": "State Department takes systems offline amid cybersecurity investigation",
@@ -967,48 +1142,6 @@
       "topics": [
         "security"
       ]
-    },
-    {
-      "id": "d54ef37482904a19",
-      "category": "finance",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T00:40:33.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 15.1,
-      "topics": []
-    },
-    {
-      "id": "74e507e3a91cc6e6",
-      "category": "ai",
-      "title": "v1.0.1",
-      "summary": "Bump to v1.0.1",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "source": "SGLang Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-19T00:26:50.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 14,
-      "topics": []
-    },
-    {
-      "id": "e52efe95ab04ee2f",
-      "category": "technology",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-19T21:46:30.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 13.4,
-      "topics": []
     },
     {
       "id": "6d8cec25010b5021",
@@ -1533,20 +1666,6 @@
       "publishedAt": "2026-12-19T09:01:46.000Z",
       "fetchedAt": "2026-12-20T05:31:39.085Z",
       "score": 14.9,
-      "topics": []
-    },
-    {
-      "id": "477ed9c9a4a59f9f",
-      "category": "technology",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-19T12:15:32.000Z",
-      "fetchedAt": "2026-12-20T05:31:39.085Z",
-      "score": 14.7,
       "topics": []
     },
     {

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T20:15:15.683Z",
+  "generatedAt": "2026-12-20T23:46:56.531Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 39,
-  "failedSourceCount": 0,
+  "sourceCount": 38,
+  "failedSourceCount": 1,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -14,7 +14,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 22,
-      "latestPublishedAt": "2026-12-20T17:57:08.000Z",
+      "latestPublishedAt": "2026-12-20T22:19:15.000Z",
       "selectedCount": 2,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 135,
-      "latestPublishedAt": "2026-12-20T19:05:00.000Z",
+      "latestPublishedAt": "2026-12-20T21:28:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-20T19:32:57.000Z",
+      "latestPublishedAt": "2026-12-20T23:32:15.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,8 +65,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 15,
-      "latestPublishedAt": "2026-12-20T14:15:20.000Z",
+      "entryCount": 14,
+      "latestPublishedAt": "2026-12-20T21:06:45.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-20T17:26:34.000Z",
+      "latestPublishedAt": "2026-12-20T21:48:42.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -146,7 +146,7 @@
       "entryCount": 10,
       "latestPublishedAt": "2026-12-20T05:05:00.000Z",
       "selectedCount": 3,
-      "libraryCount": 7
+      "libraryCount": 6
     },
     {
       "name": "European Central Bank",
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-20T17:53:47.000Z",
+      "latestPublishedAt": "2026-12-20T20:05:02.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,7 +274,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-20T14:12:40.000Z",
+      "latestPublishedAt": "2026-12-20T22:28:46.000Z",
       "selectedCount": 1,
       "libraryCount": 0
     },
@@ -310,10 +310,11 @@
       "country": "International",
       "category": "ai",
       "type": "engineering",
-      "state": "ok",
+      "state": "unavailable",
       "channel": "feed",
-      "entryCount": 100,
-      "latestPublishedAt": "2026-12-18T05:00:13.000Z",
+      "httpStatus": 429,
+      "entryCount": 0,
+      "latestPublishedAt": null,
       "selectedCount": 0,
       "libraryCount": 8
     },
@@ -340,7 +341,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-18T22:05:00.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 4
     },
     {
@@ -418,7 +419,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-18T21:55:35.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -515,6 +516,38 @@
   ],
   "items": [
     {
+      "id": "78fb251a2917a7a9",
+      "category": "world",
+      "title": "Serbia to seek international help over arms factory blast",
+      "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
+      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:28:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 28.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "14e3b337d15fcc61",
+      "category": "finance",
+      "title": "Eurostar reports data security incident involving supplier app",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/eurostar-reports-data-security-incident-involving-supplier-app-6728351",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:40:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 28.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "121ad25200358191",
       "category": "world",
       "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
@@ -524,8 +557,8 @@
       "sourceCountry": "Qatar",
       "sourceType": "news",
       "publishedAt": "2026-12-20T17:55:17.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 27.5,
       "topics": [
         "security"
       ]
@@ -540,24 +573,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T16:23:27.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 28,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "625b35f383394386",
-      "category": "world",
-      "title": "US border security chief vows to ramp up ICE arrests next year",
-      "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T13:35:36.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 27.3,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 27.2,
       "topics": [
         "security"
       ]
@@ -572,10 +589,26 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-20T10:28:20.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 26.6,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 25.7,
       "topics": [
         "security"
+      ]
+    },
+    {
+      "id": "5c8c0e90deef7749",
+      "category": "world",
+      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "summary": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the peacekeepers to continue their mission through March.",
+      "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:05:02.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 24.1,
+      "topics": [
+        "inference"
       ]
     },
     {
@@ -588,11 +621,53 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-20T07:27:37.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 24.8,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 23.9,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "2820d70242daf54f",
+      "category": "finance",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/spacex-postpones-starship-test-flight-over-launchpad-glitch-6728371",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:06:45.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "466815065a382b6f",
+      "category": "world",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:01:23.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 23.1,
+      "topics": []
+    },
+    {
+      "id": "698651724a265c7d",
+      "category": "ai",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 22.3,
+      "topics": []
     },
     {
       "id": "169ae55c9192e867",
@@ -604,8 +679,8 @@
       "sourceCountry": "Qatar",
       "sourceType": "news",
       "publishedAt": "2026-12-20T15:55:49.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.9,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 22,
       "topics": []
     },
     {
@@ -618,8 +693,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-19T18:57:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21.8,
       "topics": [
         "security"
       ]
@@ -634,22 +709,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-20T14:28:03.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.6,
-      "topics": []
-    },
-    {
-      "id": "2c913fd60fb5dc4f",
-      "category": "world",
-      "title": "Christmas cheer in Indonesia masks fears for religious freedom",
-      "summary": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hides a painful reality.",
-      "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T13:33:48.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.3,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21.7,
       "topics": []
     },
     {
@@ -662,8 +723,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T13:11:23.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 22.2,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21.4,
       "topics": []
     },
     {
@@ -676,8 +737,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-20T15:36:51.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.8,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 21,
       "topics": []
     },
     {
@@ -690,8 +751,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-20T07:13:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.7,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.9,
       "topics": [
         "security"
       ]
@@ -706,8 +767,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-20T14:32:34.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.6,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.7,
       "topics": []
     },
     {
@@ -720,22 +781,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T14:12:40.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.5,
-      "topics": []
-    },
-    {
-      "id": "f3e982013eea503c",
-      "category": "world",
-      "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.",
-      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T10:16:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.5,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.6,
       "topics": []
     },
     {
@@ -748,22 +795,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-20T09:34:36.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.3,
-      "topics": []
-    },
-    {
-      "id": "d801b6e2bcf1089e",
-      "category": "technology",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-20T05:05:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.2,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.4,
       "topics": []
     },
     {
@@ -776,41 +809,37 @@
       "sourceCountry": "Argentina",
       "sourceType": "news",
       "publishedAt": "2026-12-20T12:49:56.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 21.1,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.3,
       "topics": []
     },
     {
-      "id": "b6a216317143d6f0",
-      "category": "ai",
-      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "summary": "Machine Intelligence",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "source": "Google Research",
+      "id": "d801b6e2bcf1089e",
+      "category": "technology",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source": "NASA",
       "sourceCountry": "United States",
       "sourceType": "research",
-      "publishedAt": "2026-12-18T22:05:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 19.5,
-      "topics": [
-        "security"
-      ]
+      "publishedAt": "2026-12-20T05:05:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 20.3,
+      "topics": []
     },
     {
-      "id": "f46ad8ea331c3a5c",
-      "category": "technology",
-      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-      "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch .",
-      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
-      "source": "PyTorch Blog",
-      "sourceCountry": "International",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-18T21:55:35.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 19.4,
-      "topics": [
-        "kernels"
-      ]
+      "id": "2d00f77708b64307",
+      "category": "ai",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 18.5,
+      "topics": []
     },
     {
       "id": "f2178115bfaf44fc",
@@ -822,22 +851,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-19T03:21:02.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18.8,
-      "topics": []
-    },
-    {
-      "id": "b22b50392ce6e30b",
-      "category": "finance",
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T14:15:20.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18.5,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 17.9,
       "topics": []
     },
     {
@@ -850,64 +865,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T17:26:34.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18.3,
-      "topics": []
-    },
-    {
-      "id": "ef0ac35fc189f14d",
-      "category": "ai",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T16:10:00.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18,
-      "topics": []
-    },
-    {
-      "id": "a3cffe8a306f757d",
-      "category": "finance",
-      "title": "Cyberattack disrupts Libyan state websites",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T12:18:34.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 18,
-      "topics": []
-    },
-    {
-      "id": "69e8e791f62b6517",
-      "category": "technology",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-18T23:22:21.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 17.8,
-      "topics": []
-    },
-    {
-      "id": "c18a93ff875beb56",
-      "category": "ai",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-19T20:43:28.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 17.1,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 17.4,
       "topics": []
     },
     {
@@ -920,8 +879,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T12:05:36.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 17,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 16.1,
       "topics": []
     },
     {
@@ -934,8 +893,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T07:40:58.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 16.9,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 16,
       "topics": []
     },
     {
@@ -948,25 +907,23 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T06:47:12.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 16.6,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 15.8,
       "topics": []
     },
     {
-      "id": "251184c5fccaa5d7",
+      "id": "49d60619948235d5",
       "category": "technology",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "source": "Ars Technica",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source": "NASA",
       "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-18T20:48:59.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 16.1,
-      "topics": [
-        "security"
-      ]
+      "sourceType": "research",
+      "publishedAt": "2026-12-19T05:05:00.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 14.3,
+      "topics": []
     },
     {
       "id": "d54ef37482904a19",
@@ -978,8 +935,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T00:40:33.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 15.1,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 14.2,
       "topics": []
     },
     {
@@ -992,8 +949,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-19T00:26:50.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 14,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 13.2,
       "topics": []
     },
     {
@@ -1006,8 +963,22 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-19T21:46:30.000Z",
-      "fetchedAt": "2026-12-20T20:15:15.683Z",
-      "score": 13.4,
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 12.5,
+      "topics": []
+    },
+    {
+      "id": "477ed9c9a4a59f9f",
+      "category": "technology",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-19T12:15:32.000Z",
+      "fetchedAt": "2026-12-20T23:46:56.531Z",
+      "score": 10.1,
       "topics": []
     }
   ]

@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-20T20:15:15.683Z",
-    "releasesCollectedAt": "2026-12-20T20:15:27.883Z",
-    "libraryCollectedAt": "2026-12-20T20:15:15.683Z",
+    "dailyCollectedAt": "2026-12-20T23:46:56.531Z",
+    "releasesCollectedAt": "2026-12-20T23:47:08.294Z",
+    "libraryCollectedAt": "2026-12-20T23:46:56.531Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -117,7 +117,9 @@
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [],
+    "failedSources": [
+      "Hugging Face Blog"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -183,7 +185,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-02T01:09:04.000Z",
           "firstCollectedAt": "2026-10-01T06:25:58.028Z",
-          "lastCollectedAt": "2026-12-20T20:15:27.883Z",
+          "lastCollectedAt": "2026-12-20T23:47:08.294Z",
           "revisionCount": 3,
           "ruleIds": [
             "official-releases"
@@ -196,7 +198,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-10-19T02:55:19.000Z",
           "firstCollectedAt": "2026-10-16T04:52:38.724Z",
-          "lastCollectedAt": "2026-12-20T20:15:27.883Z",
+          "lastCollectedAt": "2026-12-20T23:47:08.294Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -209,7 +211,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-11-02T22:14:10.000Z",
           "firstCollectedAt": "2026-10-30T06:19:01.932Z",
-          "lastCollectedAt": "2026-12-20T20:15:27.883Z",
+          "lastCollectedAt": "2026-12-20T23:47:08.294Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -235,7 +237,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-12-04T22:25:32.000Z",
           "firstCollectedAt": "2026-12-01T02:59:23.718Z",
-          "lastCollectedAt": "2026-12-20T20:15:27.883Z",
+          "lastCollectedAt": "2026-12-20T23:47:08.294Z",
           "revisionCount": 1,
           "ruleIds": [
             "official-releases"
@@ -248,7 +250,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-12-19T00:26:50.000Z",
           "firstCollectedAt": "2026-12-19T05:39:11.924Z",
-          "lastCollectedAt": "2026-12-20T20:15:15.683Z",
+          "lastCollectedAt": "2026-12-20T23:46:56.531Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -753,5 +755,5 @@
       ]
     }
   ],
-  "fingerprint": "94f12a7b82408d71095fc73d87d29541b73e133da69cac8d6465e86d042d545d"
+  "fingerprint": "7a8fe4e78a96e47fb0563fc136b71bef8ea7895e2ab08f0e268b0edc91039a79"
 }
