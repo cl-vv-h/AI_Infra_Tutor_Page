@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2026-12-19T23:21:27.522Z",
-    "releasesCollectedAt": "2026-12-19T23:21:39.674Z",
-    "libraryCollectedAt": "2026-12-19T23:21:27.522Z",
+    "dailyCollectedAt": "2026-12-20T05:31:39.085Z",
+    "releasesCollectedAt": "2026-12-20T05:31:49.237Z",
+    "libraryCollectedAt": "2026-12-20T05:31:39.085Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -111,12 +111,20 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
-    "failedSources": [],
+    "failedSources": [
+      "FlashInfer Releases",
+      "SGLang Releases",
+      "TensorRT-LLM Releases",
+      "Transformers Releases",
+      "Triton Releases",
+      "vLLM Releases"
+    ],
     "invalidItems": 30
   },
   "tracks": [
@@ -247,7 +255,7 @@
           "publisherCountry": "International",
           "publishedAt": "2026-12-19T00:26:50.000Z",
           "firstCollectedAt": "2026-12-19T05:39:11.924Z",
-          "lastCollectedAt": "2026-12-19T23:21:27.522Z",
+          "lastCollectedAt": "2026-12-20T05:31:39.085Z",
           "revisionCount": 0,
           "ruleIds": [
             "official-releases"
@@ -752,5 +760,5 @@
       ]
     }
   ],
-  "fingerprint": "1ec580d53648021a8e7349d591b0c4be02c3440c52a6662fad3e9a9a93f04214"
+  "fingerprint": "d27547df6e3ba0626550c0fd1a7f92c1edc99edb94870179403d4a52f2d3ca00"
 }
