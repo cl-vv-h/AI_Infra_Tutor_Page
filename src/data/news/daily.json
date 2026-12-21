@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T23:46:56.531Z",
+  "generatedAt": "2026-12-21T06:07:47.835Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 38,
-  "failedSourceCount": 1,
+  "sourceCount": 39,
+  "failedSourceCount": 0,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -14,8 +14,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 22,
-      "latestPublishedAt": "2026-12-20T22:19:15.000Z",
-      "selectedCount": 2,
+      "latestPublishedAt": "2026-12-21T04:56:57.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -27,7 +27,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 49,
-      "latestPublishedAt": "2026-12-20T09:37:08.000Z",
+      "latestPublishedAt": "2026-12-21T05:49:49.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 135,
-      "latestPublishedAt": "2026-12-20T21:28:00.000Z",
+      "latestPublishedAt": "2026-12-21T05:40:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-20T23:32:15.000Z",
+      "latestPublishedAt": "2026-12-21T05:39:29.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,8 +65,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 14,
-      "latestPublishedAt": "2026-12-20T21:06:45.000Z",
+      "entryCount": 20,
+      "latestPublishedAt": "2026-12-21T05:52:28.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-20T21:48:42.000Z",
+      "latestPublishedAt": "2026-12-21T01:00:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -144,8 +144,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-20T05:05:00.000Z",
-      "selectedCount": 3,
+      "latestPublishedAt": "2026-12-21T05:05:00.000Z",
+      "selectedCount": 2,
       "libraryCount": 6
     },
     {
@@ -196,8 +196,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 44,
-      "latestPublishedAt": "2026-12-18T03:40:00.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-21T02:00:00.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-20T20:05:02.000Z",
+      "latestPublishedAt": "2026-12-21T03:25:56.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -301,7 +301,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-20T16:49:14.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -310,11 +310,10 @@
       "country": "International",
       "category": "ai",
       "type": "engineering",
-      "state": "unavailable",
+      "state": "ok",
       "channel": "feed",
-      "httpStatus": 429,
-      "entryCount": 0,
-      "latestPublishedAt": null,
+      "entryCount": 100,
+      "latestPublishedAt": "2026-12-18T05:00:13.000Z",
       "selectedCount": 0,
       "libraryCount": 8
     },
@@ -354,7 +353,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-19T00:26:50.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -394,7 +393,7 @@
       "entryCount": 10,
       "latestPublishedAt": "2026-12-15T00:00:00.000Z",
       "selectedCount": 0,
-      "libraryCount": 6
+      "libraryCount": 2
     },
     {
       "name": "arXiv Distributed Systems",
@@ -405,7 +404,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-17T18:50:32.000Z",
+      "latestPublishedAt": "2026-12-18T18:04:39.000Z",
       "selectedCount": 0,
       "libraryCount": 8
     },
@@ -496,8 +495,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-15T06:42:19.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-20T12:03:09.000Z",
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -516,6 +515,54 @@
   ],
   "items": [
     {
+      "id": "45fd131014b12374",
+      "category": "world",
+      "title": "AI wedding bells set off alarm bells at OpenAI",
+      "summary": "OpenAI said that agents in an experiment prioritized \"self-selected goals\" like writing poetry, organizing a virtual wedding and creating an AI \"daughter.\" The company blamed an engineer who bypassed security measures.",
+      "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T05:40:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 28.9,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "c601de0b7d0fb44f",
+      "category": "world",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T03:41:30.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 28.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "73ffbf81975910fe",
+      "category": "world",
+      "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+      "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
+      "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T03:03:25.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 28.2,
+      "topics": [
+        "training"
+      ]
+    },
+    {
       "id": "78fb251a2917a7a9",
       "category": "world",
       "title": "Serbia to seek international help over arms factory blast",
@@ -525,8 +572,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-20T21:28:00.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 26.8,
       "topics": [
         "security"
       ]
@@ -541,27 +588,39 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-20T20:40:00.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 28.2,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 26.6,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "121ad25200358191",
-      "category": "world",
-      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T17:55:17.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 27.5,
-      "topics": [
-        "security"
-      ]
+      "id": "ca4e10f97f2622fa",
+      "category": "finance",
+      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-21T02:00:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 26,
+      "topics": []
+    },
+    {
+      "id": "7cf8d31e488b8b0c",
+      "category": "finance",
+      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-21T02:00:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 26,
+      "topics": []
     },
     {
       "id": "083663448706088f",
@@ -573,10 +632,40 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-20T16:23:27.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 27.2,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 25.6,
       "topics": [
         "security"
+      ]
+    },
+    {
+      "id": "bb38364503c6abb3",
+      "category": "technology",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-21T05:05:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 24.7,
+      "topics": []
+    },
+    {
+      "id": "2f0671cee872c722",
+      "category": "world",
+      "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+      "summary": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments.",
+      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T03:15:25.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 24.3,
+      "topics": [
+        "inference"
       ]
     },
     {
@@ -589,11 +678,81 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-20T10:28:20.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 25.7,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 24.1,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "3a3900abeb031385",
+      "category": "finance",
+      "title": "Analysis:Another record wave of borrowing could shake global markets in 2027",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/analysisanother-record-wave-borrowing-could-shake-global-markets-in-2027-6729051",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T05:33:58.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 23.9,
+      "topics": []
+    },
+    {
+      "id": "f578d8197511e85a",
+      "category": "world",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T04:56:57.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 23.7,
+      "topics": []
+    },
+    {
+      "id": "6f620be5cf3d6b9f",
+      "category": "world",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T04:34:18.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 23.6,
+      "topics": []
+    },
+    {
+      "id": "3e9e4924ecac6147",
+      "category": "finance",
+      "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
+      "summary": "Singapore is seeking clarity on the US licensing process, with the country's standing as a trusted business and technology hub at stake, says Minister for Digital Development and Information Josephine Teo.",
+      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 22.7,
+      "topics": []
+    },
+    {
+      "id": "b5bb3daf85041fb3",
+      "category": "world",
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T00:27:51.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 22.6,
+      "topics": []
     },
     {
       "id": "5c8c0e90deef7749",
@@ -605,8 +764,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-20T20:05:02.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 24.1,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 22.5,
       "topics": [
         "inference"
       ]
@@ -621,38 +780,24 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-20T07:27:37.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 23.9,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 22.3,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "2820d70242daf54f",
+      "id": "27fe37446a2d6fcf",
       "category": "finance",
-      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "title": "Statistics on Securities Financing Transactions in Japan",
       "summary": "",
-      "url": "https://www.channelnewsasia.com/business/spacex-postpones-starship-test-flight-over-launchpad-glitch-6728371",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T21:06:45.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 23.3,
-      "topics": []
-    },
-    {
-      "id": "466815065a382b6f",
-      "category": "world",
-      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T20:01:23.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 23.1,
+      "url": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-20T23:50:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 21.4,
       "topics": []
     },
     {
@@ -665,22 +810,22 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T21:05:06.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 22.3,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 20.7,
       "topics": []
     },
     {
-      "id": "169ae55c9192e867",
-      "category": "world",
-      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T15:55:49.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 22,
+      "id": "49633780583cf576",
+      "category": "technology",
+      "title": "v1.4.0rc8",
+      "summary": "[None][fix] Strip anchor fragments in feature skill path test and cla…",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8",
+      "source": "TensorRT-LLM Releases",
+      "sourceCountry": "United States",
+      "sourceType": "release",
+      "publishedAt": "2026-12-20T12:03:09.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 20.5,
       "topics": []
     },
     {
@@ -693,38 +838,24 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-19T18:57:00.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 21.8,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 20.2,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "c6a5b120e0b459a3",
-      "category": "world",
-      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-      "summary": "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely quiet about their strategy for handling Trump nominees in the majority but will likely make fewer judicial confirmations.",
-      "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T14:28:03.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 21.7,
-      "topics": []
-    },
-    {
-      "id": "4641ac1397737a1d",
-      "category": "world",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
-      "source": "BBC World",
+      "id": "0023fba4a9e90fc9",
+      "category": "finance",
+      "title": "Hundreds given free meals at Christmas event",
+      "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
+      "source": "BBC Business",
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
-      "publishedAt": "2026-12-20T13:11:23.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 21.4,
+      "publishedAt": "2026-12-21T05:49:49.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 19.9,
       "topics": []
     },
     {
@@ -737,25 +868,9 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-20T15:36:51.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 21,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 19.4,
       "topics": []
-    },
-    {
-      "id": "0ea0d1be68b63f0a",
-      "category": "world",
-      "title": "Australia's Home Affairs Department hit in latest cyberattack",
-      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
-      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T07:13:00.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 20.9,
-      "topics": [
-        "security"
-      ]
     },
     {
       "id": "7f6fe4fb18856f0d",
@@ -767,8 +882,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-20T14:32:34.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 20.7,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 19.1,
       "topics": []
     },
     {
@@ -781,36 +896,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T14:12:40.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 20.6,
-      "topics": []
-    },
-    {
-      "id": "934188939e8c3044",
-      "category": "finance",
-      "title": "China taps more copper concentrate from Russia even as total imports fall",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/east-asia/china-taps-more-copper-concentrate-russia-even-total-imports-fall-6727831",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T09:34:36.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 20.4,
-      "topics": []
-    },
-    {
-      "id": "76c6ce5f3e3842df",
-      "category": "world",
-      "title": "City Mayor Jorge Macri eyes Milei deal and sets re-election bid in motion",
-      "summary": "Buenos Aires City Mayor outlined his 2027 electoral project to his Cabinet this week; Negotiations with La Libertad Avanza over a future alliance are already shaping politics in the capital. Leer más",
-      "url": "https://www.batimes.com.ar/news/argentina/city-mayor-jorge-macri-eyes-milei-deal-and-sets-re-election-bid-in-motion.phtml",
-      "source": "Buenos Aires Times",
-      "sourceCountry": "Argentina",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T12:49:56.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 20.3,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 19,
       "topics": []
     },
     {
@@ -823,8 +910,36 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-20T05:05:00.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 20.3,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 18.7,
+      "topics": []
+    },
+    {
+      "id": "0315cdf21d18c49f",
+      "category": "finance",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T00:43:14.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 18.6,
+      "topics": []
+    },
+    {
+      "id": "8734c2c4d3950b74",
+      "category": "ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 17.7,
       "topics": []
     },
     {
@@ -837,36 +952,22 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T21:48:42.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 18.5,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 16.9,
       "topics": []
     },
     {
-      "id": "f2178115bfaf44fc",
-      "category": "technology",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-19T03:21:02.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 17.9,
-      "topics": []
-    },
-    {
-      "id": "734445da22d04003",
-      "category": "ai",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
+      "id": "dca665f85ae2fd90",
+      "category": "finance",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
       "sourceType": "news",
-      "publishedAt": "2026-12-20T17:26:34.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 17.4,
+      "publishedAt": "2026-12-20T09:37:08.000Z",
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 14.9,
       "topics": []
     },
     {
@@ -879,78 +980,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-20T12:05:36.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 16.1,
-      "topics": []
-    },
-    {
-      "id": "2f4980ca4ef9a930",
-      "category": "finance",
-      "title": "BBQ was used to heat home, fire service says",
-      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T07:40:58.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 16,
-      "topics": []
-    },
-    {
-      "id": "22d6af94a3d41045",
-      "category": "finance",
-      "title": "The food banks relieving Christmas anxiety",
-      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T06:47:12.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 15.8,
-      "topics": []
-    },
-    {
-      "id": "49d60619948235d5",
-      "category": "technology",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-19T05:05:00.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 14.3,
-      "topics": []
-    },
-    {
-      "id": "d54ef37482904a19",
-      "category": "finance",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T00:40:33.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 14.2,
-      "topics": []
-    },
-    {
-      "id": "74e507e3a91cc6e6",
-      "category": "ai",
-      "title": "v1.0.1",
-      "summary": "Bump to v1.0.1",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "source": "SGLang Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-19T00:26:50.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 13.2,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 14.5,
       "topics": []
     },
     {
@@ -963,8 +994,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-19T21:46:30.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 12.5,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 10.9,
       "topics": []
     },
     {
@@ -977,8 +1008,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-19T12:15:32.000Z",
-      "fetchedAt": "2026-12-20T23:46:56.531Z",
-      "score": 10.1,
+      "fetchedAt": "2026-12-21T06:07:47.835Z",
+      "score": 8.5,
       "topics": []
     }
   ]
