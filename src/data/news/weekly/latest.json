@@ -1,113 +1,113 @@
 {
-  "generatedAt": "2026-12-14T01:36:44.760Z",
-  "periodStart": "2026-12-07",
-  "periodEnd": "2026-12-13",
-  "model": "gpt-5.6-luna",
+  "generatedAt": "2026-12-22T01:36:04.506Z",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-20",
   "archiveDates": [
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ],
+  "model": "gpt-5.6-luna",
   "itemCount": 19,
-  "content": "# 本周信号\n\n本期覆盖 2026-12-07 至 2026-12-13 的七个公开归档日。技术信号集中在 serving 版本、KV 池化、MoE 分层、带宽调度、量化 kernel 与跨 GPU 并行；同时观察芯片治理、金融预期和安全迁移。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)是 vLLM 正式版本条目，摘要列出 Blackwell/MI355X serving、DCP、prefill/decode 分离和 speculative decoding；[Release v0.7.7](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7)列出 FP8/NVFP4 KV cache、CUDA graph serving、稀疏 MLA 与 Rubin 相关支持。综合判断：新版本正在把硬件、KV 状态和执行阶段协同封装进 serving 栈。\n- 报道事实：[UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v1)研究跨 prefill/decode 的 KV pooling；[Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161v1)研究在统一内存和 SSD 层级上运行超出 GPU 容量的 MoE。综合判断：显存容量已成为架构设计对象，KV 与 expert 都在走分层路径。\n- 报道事实：[MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467v1)讨论用不同 recurrence depth 换取准确率—延迟折中；[Dual-Column Tensor Parallelism for MoE Inference](https://arxiv.org/abs/2612.16928v1)关注 MoE 推理的张量并行布局。综合判断：模型结构与 serving 编排正在共同决定每个请求的计算预算。\n\n## 科技\n\n- 报道事实：[Release v0.7.7rc2](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7rc2)与[Release v0.7.8rc1](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc1)条目涉及 batch-invariant MoE、NVFP4、SM107/Rubin 与通信优化；[v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6)明确列出默认 KV cache manager、显存和 speculative decoding 的已知问题。综合判断：release notes 同时暴露能力增量和可运营边界，不能只读取亮点。\n- 报道事实：[Release v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0)加入新模型与长上下文相关能力；[Patch release v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1)修复 Inkling 2、tokenizer、attention mask 和 kernel 兼容问题；[Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/)报告特定 workload 的训练加速。综合判断：软件栈迭代与硬件代际协同越来越紧，但归档不足以外推普遍加速比。\n- 报道事实：[Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](https://arxiv.org/abs/2612.16457v1)把 TTFT、TPOT、模型权重传输和共享网络带宽放进统一调度问题；[Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)记录向后量子密码迁移的基础设施准备。综合判断：serving 性能与安全升级都在争用同一套网络、存储和运维资源。\n\n## 金融\n\n- 报道事实：[BOJ set to raise rates in December, cautious of back-to-back hike, sources say](https://www.channelnewsasia.com/business/boj-set-raise-rates-in-december-cautious-back-back-hike-sources-say-6611781)报道日本利率预期；[DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources](https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846)报道一项估值与上市计划消息。综合判断：本期金融材料提示利率与 AI 估值预期仍在变化，但没有足够证据推导 GPU 资本开支、交付周期或融资成本。\n\n## 国际形势\n\n- 报道事实：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)报道 Nvidia 芯片销售模式与对华走私担忧；[‘Paralysed’ Security Council stalls UN chief election](https://news.un.org/feed/view/en/story/2026/12/1168937)记录联合国秘书长选举分歧。综合判断：芯片治理与国际机构不确定性构成外部约束，但归档不支持量化 AI Infra 供应冲击。\n- 报道事实：[UK Atomic Energy Authority hit by ‘cybersecurity incident’](https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss)记录英国核聚变研究机构的网络安全事件报道；其设施安全与影响范围仍需官方后续信息。综合判断：关键科研和能源机构的安全事件提醒运营韧性，但不能外推为数据中心故障。\n\n## 跨板块观察\n\n- 综合判断：vLLM、FlashInfer、TensorRT-LLM 与 Transformers 的版本变化共同把 KV cache、speculative decoding、低精度和新硬件支持推向同一条兼容链；已知问题说明稳定性验证与功能增量同等重要。\n- 综合判断：UnifiedKV、Expert Tiering、Unison 和 DualCol TP 共同指向“显存—存储—互联—SLO”的联合调度；当前研究证据尚不足以比较真实生产成本。\n- 综合判断：芯片销售治理、利率和安全迁移是风险背景，不应被改写成确定的算力供给预测。\n\n## 下周观察清单\n\n- 跟踪 vLLM 0.35、FlashInfer 0.7.7/0.7.8 与 TensorRT-LLM rc6 的 KV cache、MoE 和 speculative decoding 回归：[v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6)。\n- 关注 KV/expert 分层与带宽调度是否出现端到端 TTFT、TPOT、尾延迟和恢复数据：[UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v1)。\n- 验证 Vera Rubin、Blackwell、MI355X 训练与推理结果的 workload 条件、互联拓扑和能耗，而不是直接外推标题加速比：[Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan](https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/)。\n- 观察芯片销售、利率与关键科研机构安全事件是否出现官方文件或可复现影响；当前证据不足：[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)。\n",
+  "content": "# 本周信号\n\n本期覆盖 2026-12-14 至 2026-12-20 的七个公开归档日。技术信号集中在 serving 版本、KV cache offloading、all-reduce 诊断、CUDA Graph、容器化推理和 GPU kernel；同时观察 AI 融资风险、主要央行利率、芯片出口控制与安全环境。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin](https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/)介绍 TensorRT-LLM 在 Vera Rubin 上的 MLPerf v6.1 RL training 结果；[Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend](https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash)记录 vLLM Ascend 的 serving 实践。综合判断：平台优化继续沿着“硬件系统 + 推理运行时”共同调优展开，但归档没有提供可横比的统一成本数据。\n- 报道事实：[v1.4.0rc7](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7)、[Release v0.7.8rc3](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc3)和 [v0.36.0rc1](https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1)分别是 TensorRT-LLM、FlashInfer 与 vLLM 的发布条目。综合判断：serving 栈的迭代周期仍在压缩，版本升级需要同步关注算子、硬件后端和回归测试。\n- 报道事实：[Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688v1)研究无损 KV cache offloading；[When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM](https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce)讨论用物理边界检查 profiler 归因。综合判断：长上下文和分布式推理的瓶颈判断，正在从单一指标转向内存、通信与测量方法的联合校验。\n\n## 科技\n\n- 报道事实：[Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/)展示在运行中的语音服务内捕获 diffusion trajectory 的 CUDA Graph；[PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/)记录三方围绕容器镜像的合作。综合判断：部署工程正同时优化运行时捕获和可复现交付，容器与图执行成为 serving 基础设施的一部分。\n- 报道事实：[Run Any Inference Engine in Its Own Container with a More Modular Dynamo](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)介绍更模块化的 Dynamo 容器化方式；[Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX](https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/)介绍 Torch-TensorRT-RTX 的扩散模型延迟优化。综合判断：推理引擎解耦和硬件特化并行推进，后续应以端到端 workload 条件核验标题性能。\n- 报道事实：[v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)是 SGLang 发布条目。综合判断：开源 serving 框架的版本密度和互操作边界，仍是评估 AI Infra 迁移成本的重要信号。\n\n## 金融\n\n- 报道事实：[Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada](https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571)转述加拿大央行对 AI 融资脆弱性的警告；[Japan lifts interest rate again, ending the year with most hikes since 1989](https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo)报道日本再次加息；[Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)记录 ECB 货币政策声明；[Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026)记录英国央行维持 Bank Rate。综合判断：AI 资本周期与利率路径同时变化，基础设施投资的估值和融资敏感性值得继续跟踪；归档不足以量化具体公司或项目的财务暴露。\n\n## 国际形势\n\n- 报道事实：[US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)报道美国参议院通过新的芯片出口控制；[Japan embarks on largest postwar military buildup](https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf)报道日本战后规模最大的军事建设；[Deepfakes: When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)讨论深度伪造与事实核验。综合判断：芯片管制、区域安全和信息可信度共同提高 AI Infra 的合规、供应链与运营风险，但归档不支持量化影响规模。\n\n## 跨板块观察\n\n1. 报道事实显示，模型 serving 的优化同时落在 KV offloading、通信诊断、CUDA Graph、容器镜像和硬件专用 kernel 上；综合判断是，性能竞争正在转向端到端系统边界，而非单个模型或单个算子。\n2. 报道事实显示，AI 融资风险提示与芯片出口控制在同一窗口出现；综合判断是，资本约束和合规约束可能共同影响算力部署节奏，但本期归档没有足够证据建立因果关系。\n\n## 下周观察清单\n\n- 核验 vLLM、TensorRT-LLM、FlashInfer 与 SGLang 新版本的兼容矩阵、回归结果和实际 workload 条件。\n- 追踪 Coda 的 KV offloading 在不同上下文长度、并发度和互联拓扑下的内存—延迟曲线；当前归档没有横向基准。\n- 观察 AI 融资风险是否进入官方金融稳定文件，以及日本、英国、欧元区利率路径是否改变数据中心资本开支假设。\n- 观察芯片出口控制是否形成正式实施细则；在此之前，不把报道标题外推成具体供货中断。\n",
   "sources": [
     {
-      "title": "Release v0.7.7rc2",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7rc2",
-      "source": "FlashInfer Releases"
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "source": "NVIDIA Technical Blog"
     },
     {
-      "title": "v0.35.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-      "source": "vLLM Releases"
+      "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+      "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+      "source": "vLLM Blog"
     },
     {
-      "title": "Release v5.27.0",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
-      "source": "Transformers Releases"
-    },
-    {
-      "title": "v1.4.0rc6",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6",
+      "title": "v1.4.0rc7",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7",
       "source": "TensorRT-LLM Releases"
     },
     {
-      "title": "Release v0.7.8rc1",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc1",
+      "title": "Release v0.7.8rc3",
+      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8rc3",
       "source": "FlashInfer Releases"
     },
     {
-      "title": "Release v0.7.7",
-      "url": "https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7",
-      "source": "FlashInfer Releases"
-    },
-    {
-      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-      "url": "https://arxiv.org/abs/2612.15467v1",
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.22688v1",
       "source": "arXiv Distributed Systems"
     },
     {
-      "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
-      "url": "https://arxiv.org/abs/2612.15197v1",
-      "source": "arXiv Distributed Systems"
+      "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+      "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+      "source": "vLLM Blog"
     },
     {
-      "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
-      "url": "https://arxiv.org/abs/2612.15161v1",
-      "source": "arXiv Distributed Systems"
+      "title": "v0.36.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+      "source": "vLLM Releases"
     },
     {
-      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
-      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
       "source": "PyTorch Blog"
     },
     {
-      "title": "Dual-Column Tensor Parallelism for MoE Inference",
-      "url": "https://arxiv.org/abs/2612.16928v1",
-      "source": "arXiv Distributed Systems"
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "source": "PyTorch Blog"
     },
     {
-      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
-      "url": "https://arxiv.org/abs/2612.16457v1",
-      "source": "arXiv Distributed Systems"
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "source": "NVIDIA Technical Blog"
     },
     {
-      "title": "Patch release v5.27.1",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-      "source": "Transformers Releases"
+      "title": "v1.0.1",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "source": "SGLang Releases"
     },
     {
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "source": "Cloudflare Engineering"
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "source": "NVIDIA Technical Blog"
     },
     {
-      "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-      "url": "https://www.channelnewsasia.com/business/boj-set-raise-rates-in-december-cautious-back-back-hike-sources-say-6611781",
+      "title": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+      "url": "https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571",
       "source": "CNA Business"
     },
     {
-      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
-      "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
-      "source": "CNA Business"
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
       "source": "BBC Business"
     },
     {
-      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-      "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-      "source": "Al Jazeera"
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "source": "European Central Bank"
     },
     {
-      "title": "‘Paralysed’ Security Council stalls UN chief election",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "source": "Bank of England"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Japan embarks on largest postwar military buildup",
+      "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
       "source": "UN News"
     }
   ]
