@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:20:23.082Z",
+  "generatedAt": "2026-12-22T11:59:11.254Z",
   "status": "ready",
   "lookbackHours": 48,
   "sourceCount": 39,
@@ -13,9 +13,9 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 37,
-      "latestPublishedAt": "2026-12-22T01:35:15.000Z",
-      "selectedCount": 2,
+      "entryCount": 28,
+      "latestPublishedAt": "2026-12-22T11:42:30.000Z",
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -26,8 +26,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 49,
-      "latestPublishedAt": "2026-12-22T01:59:48.000Z",
+      "entryCount": 50,
+      "latestPublishedAt": "2026-12-22T11:42:30.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -39,8 +39,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 134,
-      "latestPublishedAt": "2026-12-21T23:49:00.000Z",
+      "entryCount": 135,
+      "latestPublishedAt": "2026-12-22T10:55:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-22T02:00:14.000Z",
+      "latestPublishedAt": "2026-12-22T11:17:23.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -66,7 +66,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-22T01:37:53.000Z",
+      "latestPublishedAt": "2026-12-22T11:13:58.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -118,7 +118,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-21T22:11:56.000Z",
+      "latestPublishedAt": "2026-12-22T03:49:39.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -144,7 +144,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-21T23:43:48.000Z",
+      "latestPublishedAt": "2026-12-22T05:05:00.000Z",
       "selectedCount": 3,
       "libraryCount": 6
     },
@@ -195,8 +195,8 @@
       "type": "institution",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 44,
-      "latestPublishedAt": "2026-12-22T01:00:00.000Z",
+      "entryCount": 45,
+      "latestPublishedAt": "2026-12-22T08:00:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-22T02:16:08.000Z",
+      "latestPublishedAt": "2026-12-22T11:29:10.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,8 +274,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-21T12:00:25.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-22T04:12:42.000Z",
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -287,8 +287,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-21T20:17:09.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-22T10:06:39.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -301,7 +301,7 @@
       "channel": "feed",
       "entryCount": 100,
       "latestPublishedAt": "2026-12-21T21:40:14.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -352,8 +352,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-19T00:26:50.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-22T07:54:02.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -404,8 +404,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-18T18:04:39.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-21T17:24:11.000Z",
+      "selectedCount": 3,
       "libraryCount": 8
     },
     {
@@ -515,6 +515,96 @@
   ],
   "items": [
     {
+      "id": "5dde9adaf4cf6fe0",
+      "category": "ai",
+      "title": "v1.0.0",
+      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. A cleaner interface. The options deprecated in 0.5 are removed, and admin routes need their own key. Invalid requests get a 4xx. In the cases fixed in this r",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "source": "SGLang Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-22T07:54:02.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 33,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training",
+        "security"
+      ]
+    },
+    {
+      "id": "74e507e3a91cc6e6",
+      "category": "ai",
+      "title": "v1.0.1",
+      "summary": "Highlights 2256 PRs from 485 contributors. New models Model Type Cookbook Qwen4-35B-A3B LLM / VLM link Mistral-Large-4 LLM / VLM link Inkling-2-Small LLM / VLM link Inkling-2-Mini LLM / VLM link Hy4 LLM / VLM link Hy4-flash LLM / VLM link Amazon Ergo LLM / VLM link Step-5-Preview LLM / VLM link GigaChat4 LLM / VLM link Ling-3.2 (flash, air) LLM / VLM link MiniCPM5-15B-A2.5B LLM / VLM ZAYA1.5 LLM / VLM link Nemotron 3.5 Parse LLM / VLM link Nemotron 3.5 Decision LLM / VLM link Nemotron 3.5 Rerank Rerank link Vidu S3",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "source": "SGLang Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-22T05:08:06.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 32.3,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training",
+        "security"
+      ]
+    },
+    {
+      "id": "a171b56acfea4407",
+      "category": "world",
+      "title": "US House approves chip export controls",
+      "summary": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has more",
+      "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T11:27:20.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.9,
+      "topics": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "a6739aa909c48f85",
+      "category": "world",
+      "title": "Iran vows revenge over 'assassinations' in Iraq",
+      "summary": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
+      "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T10:48:00.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "765dd5bb37937a79",
+      "category": "world",
+      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+      "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T10:18:30.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.6,
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "3ea5237f47863be3",
       "category": "technology",
       "title": "Introducing global rate limiting",
@@ -524,10 +614,142 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T14:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 30.9,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.5,
       "topics": [
         "hardware"
+      ]
+    },
+    {
+      "id": "9baaa5c0a95c235d",
+      "category": "world",
+      "title": "UN Security Council picks interim chief",
+      "summary": "Catherine Pollard is being described as a safe pair of hands, capable of keeping a close eye on spending. The senior UN official has been named interim leader of the UN Security Council, pending formal approval by the full General Assembly. She is expected to take up the role on January 1 and serve until February 28, as the selection of a permanent leader remains deadlocked. Charlotte Lam reports.",
+      "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T09:29:05.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "61b8c0b9c03a2c50",
+      "category": "world",
+      "title": "Prominent arrests over 2020 Beirut blast",
+      "summary": "Lebanese authorities have arrested nine former military and security officials in connection with the devastating 2020 Beirut port explosion. One of the world's largest non-nuclear blasts, the disaster killed and injured many and left victims' families fighting for answers for years. Despite warnings to senior officials about the dangerous quantities of fertiliser stored at the port, no one has yet been held accountable. Eliza Herbert reports.",
+      "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T09:26:53.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "6305124b6bac7d08",
+      "category": "world",
+      "title": "How AI is raising cybersecurity risks for digital banking",
+      "summary": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
+      "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T09:04:00.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.3,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "0d4ee6343072eb51",
+      "category": "ai",
+      "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
+      "summary": "Large scale-up domains (e.g. NVIDIA's NVL72, AMD's Helios) are increasingly deployed for inference workloads, typically hosting multiple model replicas. Unfortunately, existing inference engines are designed so that each replica independently handles requests with no awareness of other replicas, storing duplicated model weights and KV cache. They also lack communication management in the scale-up domain, such as ensuring traffic priority or eliminating head-of-line blocking. We argue that, given the bandwidth betwe",
+      "url": "https://arxiv.org/abs/2612.35240v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-21T17:11:53.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 28.3,
+      "topics": [
+        "inference",
+        "models"
+      ]
+    },
+    {
+      "id": "03112deb2aac7662",
+      "category": "ai",
+      "title": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
+      "summary": "Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with different computational requirements. Serving these tasks using a single generalist model is inefficient as expensive models waste compute on simpler milestones, while lightweight models compromise reliability on harder ones. While milestone-specific models can improve the tradeoff between inference latency and task success, serving them independently incurs redundant model weight st",
+      "url": "https://arxiv.org/abs/2612.35034v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-21T15:36:04.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 27.9,
+      "topics": [
+        "inference",
+        "hardware",
+        "security"
+      ]
+    },
+    {
+      "id": "041cfe8484455d1f",
+      "category": "finance",
+      "title": "Italy cybersecurity agency warns of heightened risk of attacks over holidays",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/italy-cybersecurity-agency-warns-heightened-risk-attacks-over-holidays-6731541",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T07:01:06.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 27.8,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "65a20b34b188340b",
+      "category": "ai",
+      "title": "FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving",
+      "summary": "A sparse-attention server can hold a session's main KV history yet fail to reuse it, because the model's index (the per-position keys that select which historical tokens each query attends to) may be evicted while main KV survives. Reusing a prefix therefore requires both state groups to remain valid, addressable, and correctly accounted: a reusable prefix ends at the earliest missing position in any required group. We present FolioKV, a disaggregated prefill-decode system built on this state-complete prefix contra",
+      "url": "https://arxiv.org/abs/2612.34721v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-21T13:01:34.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 27.3,
+      "topics": [
+        "inference",
+        "models"
+      ]
+    },
+    {
+      "id": "ac3a3185a7381dcf",
+      "category": "world",
+      "title": "UN Security Council concerned about spreading conflict in Sudan",
+      "summary": "The Security Council on Monday heard that fighting was spreading in Sudan, aided in part by the increasing use of drones",
+      "url": "https://www.africanews.com/2026/12/22/un-security-council-concerned-about-spreading-conflict-in-sudan/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T08:08:31.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 27,
+      "topics": [
+        "security"
       ]
     },
     {
@@ -540,8 +762,8 @@
       "sourceCountry": "United States",
       "sourceType": "release",
       "publishedAt": "2026-12-21T08:04:29.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 29.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 27,
       "topics": [
         "inference",
         "kernels",
@@ -552,19 +774,19 @@
       ]
     },
     {
-      "id": "4eb62abe1266cceb",
+      "id": "e278e0b57aa85794",
       "category": "world",
-      "title": "US lawmakers pass bill tightening AI chip exports to China",
-      "summary": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
-      "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-      "source": "France 24",
-      "sourceCountry": "France",
+      "title": "UN Security Council backs interim secretary-general",
+      "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "source": "NPR World",
+      "sourceCountry": "United States",
       "sourceType": "news",
-      "publishedAt": "2026-12-22T00:22:19.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.5,
+      "publishedAt": "2026-12-22T04:12:42.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26.1,
       "topics": [
-        "hardware"
+        "security"
       ]
     },
     {
@@ -577,8 +799,8 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "security"
       ]
@@ -593,8 +815,8 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "security"
       ]
@@ -609,8 +831,8 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "security"
       ]
@@ -625,8 +847,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "inference"
       ]
@@ -641,8 +863,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "inference",
         "kernels",
@@ -659,8 +881,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "inference",
         "hardware",
@@ -677,8 +899,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 26,
       "topics": [
         "inference",
         "hardware"
@@ -694,25 +916,9 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-21T23:43:48.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.3,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 25.9,
       "topics": []
-    },
-    {
-      "id": "41c3145b63a5954b",
-      "category": "world",
-      "title": "Security Council picks top official Pollard as interim UN chief",
-      "summary": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
-      "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T22:46:40.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 28.1,
-      "topics": [
-        "security"
-      ]
     },
     {
       "id": "3066e4b880f56a09",
@@ -724,26 +930,10 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T14:03:10.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 27.9,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 25.5,
       "topics": [
         "hardware"
-      ]
-    },
-    {
-      "id": "f3f7bfa04ee17847",
-      "category": "world",
-      "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-      "summary": "",
-      "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T21:18:17.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 27.7,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -756,8 +946,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-21T20:46:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 27.6,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 25.2,
       "topics": [
         "security"
       ]
@@ -772,8 +962,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-21T19:56:24.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 27.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 25,
       "topics": []
     },
     {
@@ -786,8 +976,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T21:55:48.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 26.9,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 24.5,
       "topics": [
         "security"
       ]
@@ -802,24 +992,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T21:35:40.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 26.8,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "60b19eee070deb68",
-      "category": "finance",
-      "title": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T16:53:07.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 26.6,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 24.4,
       "topics": [
         "security"
       ]
@@ -834,8 +1008,22 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-21T16:36:57.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 26.6,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 24.2,
+      "topics": []
+    },
+    {
+      "id": "14f73584e14a9145",
+      "category": "world",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T11:42:30.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 23.9,
       "topics": []
     },
     {
@@ -848,8 +1036,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-21T19:23:21.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 26.3,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 23.9,
       "topics": [
         "security"
       ]
@@ -864,11 +1052,67 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T17:42:29.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 25.8,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 23.4,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "49114953bddedc62",
+      "category": "world",
+      "title": "The German government risks losing the public on foreign policy",
+      "summary": "The political centre has lost the language of peace to the fringes on the right and left.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T08:18:29.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 23.1,
+      "topics": []
+    },
+    {
+      "id": "2f78a0761334aa03",
+      "category": "finance",
+      "title": "Made in China: The homegrown luxury brands taking on Europe’s biggest fashion houses",
+      "summary": "From jeweller Laopu Gold to handbag maker Songmont, Chinese brands are gaining traction in a market long dominated by European luxury giants.",
+      "url": "https://www.channelnewsasia.com/luxury/obsessions/rise-chinese-luxury-brands-china-market-6731396",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T06:23:50.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 22.6,
+      "topics": []
+    },
+    {
+      "id": "78c29af5a6a1336f",
+      "category": "finance",
+      "title": "Europe's November car registrations rise as Chinese automakers gain market share",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/europes-november-car-registrations-rise-chinese-automakers-gain-market-share-6731321",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T05:04:57.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 22.3,
+      "topics": []
+    },
+    {
+      "id": "c6d2bf9c1cf1aaa7",
+      "category": "finance",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 22,
+      "topics": []
     },
     {
       "id": "fb2fba5d3856fb02",
@@ -880,27 +1124,25 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 24.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 22,
       "topics": [
         "inference"
       ]
     },
     {
-      "id": "fce7e56cabd2a740",
-      "category": "finance",
-      "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
+      "id": "6723133af57b366a",
+      "category": "world",
+      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+      "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
       "sourceType": "news",
-      "publishedAt": "2026-12-21T23:42:38.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 24.3,
-      "topics": [
-        "security"
-      ]
+      "publishedAt": "2026-12-22T03:40:06.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 21.9,
+      "topics": []
     },
     {
       "id": "e504b2701f1a940e",
@@ -912,8 +1154,8 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 24.2,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 21.8,
       "topics": []
     },
     {
@@ -926,81 +1168,23 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T18:12:39.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 24,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 21.6,
       "topics": []
     },
     {
-      "id": "82b461b3a6b4da64",
-      "category": "world",
-      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-      "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T02:00:14.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.9,
-      "topics": []
-    },
-    {
-      "id": "d7e5eddb4a80e065",
+      "id": "8376087202c77f66",
       "category": "finance",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T01:59:48.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.9,
-      "topics": []
-    },
-    {
-      "id": "14f73584e14a9145",
-      "category": "world",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T01:35:15.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.8,
-      "topics": []
-    },
-    {
-      "id": "4918ca778bb9a7dd",
-      "category": "finance",
-      "title": "Asian shares drift as US chip curb sours AI mood",
+      "title": "Indicators for Core CPI",
       "summary": "",
-      "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T01:30:46.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.8,
+      "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 21.3,
       "topics": []
-    },
-    {
-      "id": "45fd131014b12374",
-      "category": "world",
-      "title": "AI wedding bells set off alarm bells at OpenAI",
-      "summary": "OpenAI said that agents in an experiment prioritized \"self-selected goals\" like writing poetry, organizing a virtual wedding and creating an AI \"daughter.\" The company blamed an engineer who bypassed security measures.",
-      "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T05:40:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.8,
-      "topics": [
-        "security"
-      ]
     },
     {
       "id": "2bbf5e47d06a8c89",
@@ -1012,8 +1196,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T17:08:49.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.7,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 21.3,
       "topics": []
     },
     {
@@ -1026,36 +1210,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T12:38:39.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.6,
-      "topics": []
-    },
-    {
-      "id": "0533e2130ac3518d",
-      "category": "world",
-      "title": "US: House approves restrictions on chip exports",
-      "summary": "The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.",
-      "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T23:49:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.4,
-      "topics": []
-    },
-    {
-      "id": "da29ca3c4f77d9db",
-      "category": "world",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23.1,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 21.2,
       "topics": []
     },
     {
@@ -1068,40 +1224,10 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T22:11:56.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 23,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 20.6,
       "topics": [
         "inference"
-      ]
-    },
-    {
-      "id": "d43d57b68173a479",
-      "category": "world",
-      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T21:55:59.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.9,
-      "topics": []
-    },
-    {
-      "id": "a279dd8c65974c54",
-      "category": "world",
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T17:32:06.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.8,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -1114,8 +1240,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T17:30:16.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.8,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 20.4,
       "topics": []
     },
     {
@@ -1128,8 +1254,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-22T01:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 20.3,
       "topics": []
     },
     {
@@ -1142,8 +1268,8 @@
       "sourceCountry": "United States",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T21:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 20.3,
       "topics": []
     },
     {
@@ -1156,8 +1282,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-21T20:46:23.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.6,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 20.2,
       "topics": []
     },
     {
@@ -1170,22 +1296,36 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T16:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 22.4,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 20,
       "topics": []
     },
     {
-      "id": "2b90cab6e4ea88c6",
-      "category": "world",
-      "title": "'2026 has been a very tough year,' admits Milei",
-      "summary": "Milei speaks of re-election and new measures in lengthy interview; Acknowledging that Argentina’s current economic and social \"snapshot\" is \"bad,\" President still insists that \"the ‘whole picture\" is \"the best in history.\" Leer más",
-      "url": "https://www.batimes.com.ar/news/argentina/2026-has-been-a-very-tough-year-admits-milei.phtml",
-      "source": "Buenos Aires Times",
-      "sourceCountry": "Argentina",
+      "id": "fecb27ecbb469e1d",
+      "category": "finance",
+      "title": "UK government borrows less than expected in November",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
       "sourceType": "news",
-      "publishedAt": "2026-12-21T21:18:22.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 21.7,
+      "publishedAt": "2026-12-22T10:32:49.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 19.6,
+      "topics": []
+    },
+    {
+      "id": "518e59326d0d3d8c",
+      "category": "finance",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T10:12:07.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 19.6,
       "topics": []
     },
     {
@@ -1198,36 +1338,8 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 21.4,
-      "topics": []
-    },
-    {
-      "id": "ca4e10f97f2622fa",
-      "category": "finance",
-      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-21T02:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 20.9,
-      "topics": []
-    },
-    {
-      "id": "7cf8d31e488b8b0c",
-      "category": "finance",
-      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-21T02:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 20.9,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 19,
       "topics": []
     },
     {
@@ -1240,22 +1352,22 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T11:00:00.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 20.2,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 17.8,
       "topics": []
     },
     {
-      "id": "93a4b69698a4e5bb",
-      "category": "finance",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
+      "id": "ea111241a8295646",
+      "category": "technology",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
       "sourceType": "news",
-      "publishedAt": "2026-12-22T00:01:13.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 19.4,
+      "publishedAt": "2026-12-22T03:49:39.000Z",
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 17,
       "topics": []
     },
     {
@@ -1268,22 +1380,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T21:44:38.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 17.9,
-      "topics": []
-    },
-    {
-      "id": "0a9b2b9e723a543c",
-      "category": "technology",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T21:31:05.000Z",
-      "fetchedAt": "2026-12-22T02:20:23.082Z",
-      "score": 17.8,
+      "fetchedAt": "2026-12-22T11:59:11.254Z",
+      "score": 15.4,
       "topics": []
     }
   ]
