@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:40:11.360Z",
+  "generatedAt": "2026-12-23T11:45:22.559Z",
   "status": "ready",
   "lookbackHours": 48,
   "sourceCount": 39,
@@ -13,9 +13,9 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 30,
-      "latestPublishedAt": "2026-12-22T23:41:27.000Z",
-      "selectedCount": 1,
+      "entryCount": 26,
+      "latestPublishedAt": "2026-12-23T11:09:01.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -27,7 +27,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-23T00:01:37.000Z",
+      "latestPublishedAt": "2026-12-23T10:39:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 132,
-      "latestPublishedAt": "2026-12-22T22:22:00.000Z",
+      "latestPublishedAt": "2026-12-23T10:02:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-23T00:18:25.000Z",
+      "latestPublishedAt": "2026-12-23T10:39:05.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -66,7 +66,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-22T23:08:56.000Z",
+      "latestPublishedAt": "2026-12-23T11:32:28.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -144,7 +144,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-22T22:28:49.000Z",
+      "latestPublishedAt": "2026-12-23T05:05:00.000Z",
       "selectedCount": 3,
       "libraryCount": 6
     },
@@ -158,7 +158,7 @@
       "channel": "feed",
       "entryCount": 15,
       "latestPublishedAt": "2026-12-21T11:00:00.000Z",
-      "selectedCount": 2,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -248,8 +248,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 30,
-      "latestPublishedAt": "2026-12-22T12:00:00.000Z",
-      "selectedCount": 3,
+      "latestPublishedAt": "2026-12-23T12:00:00.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-22T21:45:24.000Z",
+      "latestPublishedAt": "2026-12-23T09:42:02.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,7 +274,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-22T14:43:21.000Z",
+      "latestPublishedAt": "2026-12-23T06:11:14.000Z",
       "selectedCount": 0,
       "libraryCount": 0
     },
@@ -287,7 +287,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-22T21:36:35.000Z",
+      "latestPublishedAt": "2026-12-23T11:10:36.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -300,7 +300,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 100,
-      "latestPublishedAt": "2026-12-22T18:03:16.000Z",
+      "latestPublishedAt": "2026-12-23T04:16:57.000Z",
       "selectedCount": 0,
       "libraryCount": 0
     },
@@ -404,7 +404,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-21T17:24:11.000Z",
+      "latestPublishedAt": "2026-12-22T18:26:51.000Z",
       "selectedCount": 3,
       "libraryCount": 8
     },
@@ -496,7 +496,7 @@
       "channel": "feed",
       "entryCount": 10,
       "latestPublishedAt": "2026-12-21T08:04:29.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -515,6 +515,22 @@
   ],
   "items": [
     {
+      "id": "d589c2d4a097652b",
+      "category": "ai",
+      "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+      "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions. Two approaches address this coding mismatch. Learned parity ",
+      "url": "https://arxiv.org/abs/2612.37644v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-22T18:19:18.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 28.6,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
       "id": "1d4343014a5a2116",
       "category": "ai",
       "title": "Bringing real-time security oversight to AI agents",
@@ -524,10 +540,48 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "research",
       "publishedAt": "2026-12-22T14:02:46.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 31.3,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 28.6,
       "topics": [
         "security"
+      ]
+    },
+    {
+      "id": "bf7af48a0266ed91",
+      "category": "ai",
+      "title": "Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha",
+      "summary": "The rise of large language models (LLMs) has made GPUs scarce. Two classes of workloads compete for them. Resident workloads include LLM inference and training, and burst tests include kernel tuning and smoke tests. Burst tests require accurate timing, correct results and fault isolation, so each test runs alone on a dedicated GPU. Tests must also start promptly, so teams reserve many GPUs, which remain mostly idle. To avoid this waste, tests could share GPUs with each other and with resident workloads, and even ha",
+      "url": "https://arxiv.org/abs/2612.37091v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-22T13:55:54.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 27.5,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "6927f939040d797f",
+      "category": "ai",
+      "title": "Duet-SpMM: Co-Designing Sparse Formats and Hierarchical Workload Partitioning for NPUs",
+      "summary": "Sparse-dense matrix multiplication (SpMM) is a fundamental kernel in graph neural networks and scientific computing. Modern NPUs feature physically decoupled matrix and vector engines, offering opportunities for concurrent SpMM execution. However, the irregularity of sparse workloads, coupled with the distinct computational granularities and data movement patterns of the two engines, makes it challenging to accurately estimate execution costs and balance workloads across and within engines. We present Duet-SpMM, a ",
+      "url": "https://arxiv.org/abs/2612.37080v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-22T13:51:59.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 27.5,
+      "topics": [
+        "kernels",
+        "hardware",
+        "training"
       ]
     },
     {
@@ -540,8 +594,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-22T07:54:02.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 29.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 27,
       "topics": [
         "inference",
         "kernels",
@@ -549,6 +603,22 @@
         "models",
         "training",
         "security"
+      ]
+    },
+    {
+      "id": "da47cdf131f60d48",
+      "category": "finance",
+      "title": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
+      "summary": "The Bill could slow the expansion of Chinese semiconductor companies, whose memory chips power China's AI boom, but ease competitive pressure on US-based Micron, which has lobbied for tighter curbs, and South Korean rivals Samsung and SK Hynix.",
+      "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T01:35:00.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 26.5,
+      "topics": [
+        "hardware"
       ]
     },
     {
@@ -561,14 +631,30 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-22T05:08:06.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 29.1,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 26.3,
       "topics": [
         "inference",
         "kernels",
         "hardware",
         "models",
         "training",
+        "security"
+      ]
+    },
+    {
+      "id": "c7afb8e4ef11d4d4",
+      "category": "world",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T00:23:56.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 26.2,
+      "topics": [
         "security"
       ]
     },
@@ -582,8 +668,8 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 26.1,
       "topics": [
         "security"
       ]
@@ -598,8 +684,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 26.1,
       "topics": [
         "models",
         "training"
@@ -615,26 +701,10 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 26.1,
       "topics": [
         "training"
-      ]
-    },
-    {
-      "id": "2d1a3f384b1f8534",
-      "category": "world",
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T22:36:31.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.5,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -647,8 +717,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-22T22:28:49.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.5,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.7,
       "topics": []
     },
     {
@@ -661,8 +731,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-22T18:28:16.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.5,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.7,
       "topics": [
         "security"
       ]
@@ -677,8 +747,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-22T17:10:18.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28.1,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.4,
       "topics": [
         "security"
       ]
@@ -693,8 +763,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-22T20:41:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.2,
       "topics": [
         "security"
       ]
@@ -709,8 +779,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-22T20:37:20.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.2,
       "topics": [
         "security"
       ]
@@ -725,8 +795,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-22T20:29:55.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 28,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.2,
       "topics": []
     },
     {
@@ -739,8 +809,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-22T20:07:37.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 27.9,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25.1,
       "topics": [
         "inference",
         "security"
@@ -756,8 +826,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-22T19:35:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 27.7,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 25,
       "topics": [
         "hardware"
       ]
@@ -772,26 +842,26 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-22T19:25:05.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 27.7,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 24.9,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "193cef41bf739d70",
+      "id": "7d26bf6bbc93841e",
       "category": "world",
-      "title": "UN Security Council taps first interim secretary-general in 65 years",
-      "summary": "The United Nations Security Council has recommended Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She would become the first woman to lead the world body, even if briefly.",
-      "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
+      "title": "Clint Eastwood: From Hollywood to politics",
+      "summary": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Romney with a rambling speech addressed to an empty chair representing then-President Barack Obama, a performance that was widely mocked. US President Donald Trump has yet to comment directly on Eastwood’s passing, but shared a video of the so-called “empty chair” speech and repost",
+      "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+      "source": "France 24",
+      "sourceCountry": "France",
       "sourceType": "news",
-      "publishedAt": "2026-12-22T16:16:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 26.9,
+      "publishedAt": "2026-12-23T09:36:50.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 24.5,
       "topics": [
-        "security"
+        "inference"
       ]
     },
     {
@@ -804,8 +874,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-22T23:50:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 26.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 24,
       "topics": []
     },
     {
@@ -818,8 +888,92 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-22T15:57:10.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 26.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 24,
+      "topics": []
+    },
+    {
+      "id": "dbbfba577ce7c110",
+      "category": "world",
+      "title": "Israeli attacks kill at least five people in Gaza",
+      "summary": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T10:39:05.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 23.7,
+      "topics": []
+    },
+    {
+      "id": "c481746010da0f95",
+      "category": "world",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T10:07:28.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 23.6,
+      "topics": []
+    },
+    {
+      "id": "d5da4d72836c339f",
+      "category": "finance",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T09:57:01.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 23.5,
+      "topics": []
+    },
+    {
+      "id": "7c5997a8636d1fb5",
+      "category": "world",
+      "title": "Trump and Eisenkot meet at Mar-a-Lago",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. High on the agenda was the war in Iran, launched jointly by the US and Israel in February. While the conflict has failed to topple the Iranian regime, it has triggered a global energy crisis and contributed to heavy Republican losses in the re",
+      "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T09:42:02.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 23.5,
+      "topics": []
+    },
+    {
+      "id": "39255c1dec2d1c1b",
+      "category": "world",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T08:04:26.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 23.1,
+      "topics": []
+    },
+    {
+      "id": "6cbf14da624d130d",
+      "category": "world",
+      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 23,
       "topics": []
     },
     {
@@ -832,27 +986,25 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-22T15:29:37.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 25.7,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.9,
       "topics": [
         "security"
       ]
     },
     {
-      "id": "a171b56acfea4407",
+      "id": "2da4e99326e4bb09",
       "category": "world",
-      "title": "US House approves chip export controls",
-      "summary": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has more",
-      "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
-      "source": "France 24",
-      "sourceCountry": "France",
+      "title": "Pakistan launches deadly air raids on Afghanistan",
+      "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
       "sourceType": "news",
-      "publishedAt": "2026-12-22T11:27:20.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 25.7,
-      "topics": [
-        "hardware"
-      ]
+      "publishedAt": "2026-12-23T07:05:53.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.8,
+      "topics": []
     },
     {
       "id": "3ea5237f47863be3",
@@ -864,27 +1016,40 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T14:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 25.3,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.6,
       "topics": [
         "hardware"
       ]
     },
     {
-      "id": "0d4ee6343072eb51",
-      "category": "ai",
-      "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
-      "summary": "Large scale-up domains (e.g. NVIDIA's NVL72, AMD's Helios) are increasingly deployed for inference workloads, typically hosting multiple model replicas. Unfortunately, existing inference engines are designed so that each replica independently handles requests with no awareness of other replicas, storing duplicated model weights and KV cache. They also lack communication management in the scale-up domain, such as ensuring traffic priority or eliminating head-of-line blocking. We argue that, given the bandwidth betwe",
-      "url": "https://arxiv.org/abs/2612.35240v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-21T17:11:53.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 25.1,
+      "id": "6ef3b79bea15aa52",
+      "category": "world",
+      "title": "AI still struggling to solve scientific problems due to limited resources",
+      "summary": "AI’s ability to perform complex calculations is helping researchers solve some of the greatest mathematical mysteries. But despite rapid advances, the technology is still struggling with cutting edge scientific problems, says French cyber expert Guillaume-David Deniel.",
+      "url": "https://www.africanews.com/2026/12/23/ai-still-struggling-to-solve-scientific-problems-due-to-limited-resources/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T09:17:36.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.4,
+      "topics": []
+    },
+    {
+      "id": "6305124b6bac7d08",
+      "category": "world",
+      "title": "How AI is raising cybersecurity risks for digital banking",
+      "summary": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
+      "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T09:04:00.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.3,
       "topics": [
-        "inference",
-        "models"
+        "security"
       ]
     },
     {
@@ -897,8 +1062,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-22T12:16:08.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 24.9,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.1,
       "topics": [
         "security"
       ]
@@ -913,100 +1078,12 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 24.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 22.1,
       "topics": [
         "inference",
         "kernels",
         "hardware"
-      ]
-    },
-    {
-      "id": "03112deb2aac7662",
-      "category": "ai",
-      "title": "Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference",
-      "summary": "Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with different computational requirements. Serving these tasks using a single generalist model is inefficient as expensive models waste compute on simpler milestones, while lightweight models compromise reliability on harder ones. While milestone-specific models can improve the tradeoff between inference latency and task success, serving them independently incurs redundant model weight st",
-      "url": "https://arxiv.org/abs/2612.35034v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-21T15:36:04.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 24.7,
-      "topics": [
-        "inference",
-        "hardware",
-        "security"
-      ]
-    },
-    {
-      "id": "041cfe8484455d1f",
-      "category": "finance",
-      "title": "Italy cybersecurity agency warns of heightened risk of attacks over holidays",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/italy-cybersecurity-agency-warns-heightened-risk-attacks-over-holidays-6731541",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T07:01:06.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 24.6,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "65a20b34b188340b",
-      "category": "ai",
-      "title": "FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving",
-      "summary": "A sparse-attention server can hold a session's main KV history yet fail to reuse it, because the model's index (the per-position keys that select which historical tokens each query attends to) may be evicted while main KV survives. Reusing a prefix therefore requires both state groups to remain valid, addressable, and correctly accounted: a reusable prefix ends at the earliest missing position in any required group. We present FolioKV, a disaggregated prefill-decode system built on this state-complete prefix contra",
-      "url": "https://arxiv.org/abs/2612.34721v1",
-      "source": "arXiv Distributed Systems",
-      "sourceCountry": "International",
-      "sourceType": "research",
-      "publishedAt": "2026-12-21T13:01:34.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 24.1,
-      "topics": [
-        "inference",
-        "models"
-      ]
-    },
-    {
-      "id": "ac3a3185a7381dcf",
-      "category": "world",
-      "title": "UN Security Council concerned about spreading conflict in Sudan",
-      "summary": "The Security Council on Monday heard that fighting was spreading in Sudan, aided in part by the increasing use of drones",
-      "url": "https://www.africanews.com/2026/12/22/un-security-council-concerned-about-spreading-conflict-in-sudan/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T08:08:31.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.9,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "49633780583cf576",
-      "category": "technology",
-      "title": "v1.4.0rc8",
-      "summary": "Highlights Known Issues MiniMax-H3 video generation with CPU offloading may produce outputs that differ slightly from runs without offloading. Serving with the default KV cache manager V2 may crash and stop serving all requests when a request outgrows the KV cache capacity with chunked prefill enabled. Server startup with the default KV cache manager V2 may fail with a CUDA invalid-argument error when GPU memory runs out while the KV cache grows after warmup. MTP speculative decoding on 80 GB GPUs may fail the firs",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8",
-      "source": "TensorRT-LLM Releases",
-      "sourceCountry": "United States",
-      "sourceType": "release",
-      "publishedAt": "2026-12-21T08:04:29.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.9,
-      "topics": [
-        "inference",
-        "kernels",
-        "hardware",
-        "models",
-        "training",
-        "security"
       ]
     },
     {
@@ -1019,8 +1096,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-23T00:01:37.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 21.1,
       "topics": []
     },
     {
@@ -1033,64 +1110,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-22T15:57:40.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.8,
-      "topics": []
-    },
-    {
-      "id": "3d4ed9f9caab5023",
-      "category": "world",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.8,
-      "topics": []
-    },
-    {
-      "id": "7238105aec0d2707",
-      "category": "world",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T21:32:03.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.2,
-      "topics": []
-    },
-    {
-      "id": "b55398baf6752a55",
-      "category": "world",
-      "title": "Blackouts and high prices dim Christmas in Cuba",
-      "summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T21:21:46.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.2,
-      "topics": []
-    },
-    {
-      "id": "4422d0abc3955b0e",
-      "category": "world",
-      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-      "summary": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T20:57:10.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23.1,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 21.1,
       "topics": []
     },
     {
@@ -1103,41 +1124,11 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-22T20:30:45.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 20.2,
       "topics": [
         "kernels"
       ]
-    },
-    {
-      "id": "a7a64715bfa770c7",
-      "category": "world",
-      "title": "Macron pledges support for Lebanese reconstruction",
-      "summary": "🇱🇧 🇫🇷 #French President Emmanuel #Macron affirmed his support for Lebanese sovereignty and reconstruction on Tuesday. It came as he wrapped up a two-day trip to #Lebanon that included a visit to French peacekeepers serving with #UNIFIL, whose mandate is set to expire in 2027.",
-      "url": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T16:46:12.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 23,
-      "topics": [
-        "inference"
-      ]
-    },
-    {
-      "id": "eda02edde6ebdcb4",
-      "category": "finance",
-      "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-22T23:50:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 22.8,
-      "topics": []
     },
     {
       "id": "cb2780e5cc8fe791",
@@ -1149,25 +1140,37 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-22T16:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 22.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 20.1,
       "topics": []
     },
     {
-      "id": "ea473488e77c9c21",
-      "category": "world",
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-      "source": "UN News",
-      "sourceCountry": "International",
+      "id": "eda02edde6ebdcb4",
+      "category": "finance",
+      "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
       "sourceType": "institution",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 22.8,
-      "topics": [
-        "security"
-      ]
+      "publishedAt": "2026-12-22T23:50:00.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 20,
+      "topics": []
+    },
+    {
+      "id": "03baa82f0740e0fb",
+      "category": "finance",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T10:39:00.000Z",
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 19.7,
+      "topics": []
     },
     {
       "id": "3066e4b880f56a09",
@@ -1179,8 +1182,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T14:03:10.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 22.3,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 19.6,
       "topics": [
         "hardware"
       ]
@@ -1195,22 +1198,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-22T21:13:30.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 22.1,
-      "topics": []
-    },
-    {
-      "id": "c226e0c7ddbe545d",
-      "category": "finance",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T15:02:11.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 21.6,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 19.4,
       "topics": []
     },
     {
@@ -1223,8 +1212,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T21:55:48.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 21.3,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 18.5,
       "topics": [
         "security"
       ]
@@ -1239,25 +1228,11 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-21T21:35:40.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 21.2,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 18.5,
       "topics": [
         "security"
       ]
-    },
-    {
-      "id": "8b07d649713e26a2",
-      "category": "finance",
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T21:37:36.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 19.2,
-      "topics": []
     },
     {
       "id": "49596f14099299d8",
@@ -1269,8 +1244,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "institution",
       "publishedAt": "2026-12-22T09:10:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 19.1,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 16.4,
       "topics": []
     },
     {
@@ -1283,8 +1258,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-22T08:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18.8,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 16.1,
       "topics": []
     },
     {
@@ -1297,22 +1272,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-22T23:14:44.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18.6,
-      "topics": []
-    },
-    {
-      "id": "e504b2701f1a940e",
-      "category": "finance",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "source": "European Central Bank",
-      "sourceCountry": "European Union",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18.6,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 15.9,
       "topics": []
     },
     {
@@ -1325,8 +1286,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-22T22:30:19.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18.5,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 15.7,
       "topics": []
     },
     {
@@ -1339,8 +1300,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T18:12:39.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18.4,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 15.6,
       "topics": []
     },
     {
@@ -1353,8 +1314,8 @@
       "sourceCountry": "International",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T17:08:49.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18.1,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 15.3,
       "topics": []
     },
     {
@@ -1367,8 +1328,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T12:38:39.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 18,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 15.2,
       "topics": []
     },
     {
@@ -1381,8 +1342,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T17:30:16.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 17.2,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 14.4,
       "topics": []
     },
     {
@@ -1395,8 +1356,8 @@
       "sourceCountry": "United States",
       "sourceType": "institution",
       "publishedAt": "2026-12-21T21:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 17.1,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 14.3,
       "topics": []
     },
     {
@@ -1409,22 +1370,8 @@
       "sourceCountry": "United States",
       "sourceType": "engineering",
       "publishedAt": "2026-12-21T16:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 16.8,
-      "topics": []
-    },
-    {
-      "id": "1f7ded6cce161830",
-      "category": "finance",
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-      "source": "European Central Bank",
-      "sourceCountry": "European Union",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "fetchedAt": "2026-12-23T00:40:11.360Z",
-      "score": 14.6,
+      "fetchedAt": "2026-12-23T11:45:22.559Z",
+      "score": 14.1,
       "topics": []
     }
   ]
