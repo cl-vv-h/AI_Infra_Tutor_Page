@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:35:29.869Z",
+  "generatedAt": "2026-12-25T11:44:20.632Z",
   "status": "ready",
   "lookbackHours": 48,
   "sourceCount": 39,
@@ -13,9 +13,9 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 25,
-      "latestPublishedAt": "2026-12-24T23:45:25.000Z",
-      "selectedCount": 3,
+      "entryCount": 26,
+      "latestPublishedAt": "2026-12-25T09:57:25.000Z",
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -27,7 +27,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-24T22:54:03.000Z",
+      "latestPublishedAt": "2026-12-25T08:19:46.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 128,
-      "latestPublishedAt": "2026-12-24T21:31:00.000Z",
+      "latestPublishedAt": "2026-12-25T11:05:00.000Z",
       "selectedCount": 2,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-25T00:00:00.000Z",
+      "latestPublishedAt": "2026-12-25T11:32:57.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -66,7 +66,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-24T23:41:17.000Z",
+      "latestPublishedAt": "2026-12-25T11:08:10.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -118,7 +118,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-24T18:44:38.000Z",
+      "latestPublishedAt": "2026-12-25T11:00:28.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -144,7 +144,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-24T10:00:00.000Z",
+      "latestPublishedAt": "2026-12-25T05:05:00.000Z",
       "selectedCount": 3,
       "libraryCount": 6
     },
@@ -195,8 +195,8 @@
       "type": "institution",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 50,
-      "latestPublishedAt": "2026-12-24T07:00:00.000Z",
+      "entryCount": 52,
+      "latestPublishedAt": "2026-12-25T08:00:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-24T21:29:40.000Z",
+      "latestPublishedAt": "2026-12-25T11:37:59.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -274,8 +274,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-24T21:27:24.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-25T10:56:42.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -287,8 +287,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-24T19:10:52.000Z",
-      "selectedCount": 2,
+      "latestPublishedAt": "2026-12-25T09:50:43.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -300,8 +300,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 100,
-      "latestPublishedAt": "2026-12-24T01:09:48.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-25T03:21:00.000Z",
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -365,7 +365,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-24T22:26:14.000Z",
+      "latestPublishedAt": "2026-12-25T10:21:27.000Z",
       "selectedCount": 2,
       "libraryCount": 0
     },
@@ -404,7 +404,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-23T18:48:25.000Z",
+      "latestPublishedAt": "2026-12-24T18:26:32.000Z",
       "selectedCount": 3,
       "libraryCount": 8
     },
@@ -518,14 +518,644 @@
       "id": "73da6ef5bc8b2010",
       "category": "ai",
       "title": "v0.36.0",
-      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+      "summary": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650 , #74366 ); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode ( #71117 , #71232 , #72370 , #72928 , #72980 , #73069 ); Molmo3 multimodal ( #73788 ); Cohere Transcribe 2.0 and Sirocco-ASR-v1 ( #73",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
       "source": "vLLM Releases",
       "sourceCountry": "International",
       "sourceType": "release",
-      "publishedAt": "2026-12-24T22:26:14.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 28.5,
+      "publishedAt": "2026-12-25T10:21:27.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 33.7,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training",
+        "security"
+      ]
+    },
+    {
+      "id": "d995e52a22fc78bc",
+      "category": "world",
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T10:48:41.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 28.8,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "0f5d5b4de8658a4c",
+      "category": "world",
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T06:47:54.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 27.8,
+      "topics": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "8ea15f17d07b5a06",
+      "category": "world",
+      "title": "DRC: Fear of renewed fighting overshadows Christmas in Uvira",
+      "summary": "In Uvira, Christmas is unfolding under the shadow of insecurity and economic hardship. For families and small traders alike, celebration has taken a back seat to more urgent concerns: finding food, making ends meet and, above all, hoping for peace to return.",
+      "url": "https://www.africanews.com/2026/12/25/drc-fear-of-renewed-fighting-overshadows-christmas-in-uvira/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T09:50:43.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 27.5,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "8288b2faa06709e8",
+      "category": "world",
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T04:29:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 27.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "a9881f75de36f452",
+      "category": "ai",
+      "title": "PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training",
+      "summary": "Sequence pipeline parallelism (SPP) improves the efficiency of long-context LLM training by scheduling sequence chunks as pipeline micro-batches. Most existing SPP methods target dense attention models, modeling chunk cost with a single function and balancing it across chunks. However, as modern LLMs adopt sparse, linear, and hybrid attention mechanisms, cost heterogeneity across attention operators, passes, and pipeline stages breaks the single-function assumption and can shift forward and backward cost peaks to d",
+      "url": "https://arxiv.org/abs/2612.40826v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-24T11:36:50.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 27,
+      "topics": [
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "1552dae6ffed3f83",
+      "category": "ai",
+      "title": "TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving",
+      "summary": "Vision-language models (VLMs) are increasingly deployed for video understanding, and the rise of video agents has made efficient VLM serving an important systems problem. With many concurrent users and agents, requests frequently re-read the same video frames, which makes reuse of earlier computation central to efficient serving. Existing serving systems do so with a KV cache, an embedding cache, or both. However, these caches scale poorly to many concurrent users, as they are too large to retain, difficult to reus",
+      "url": "https://arxiv.org/abs/2612.40534v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-24T07:57:30.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 26.1,
+      "topics": [
+        "inference",
+        "models"
+      ]
+    },
+    {
+      "id": "40c2691ecce0b882",
+      "category": "ai",
+      "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+      "summary": "Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs. Uniform tree expansion crosses matrix-multiply tile cliffs and triggers MoE expert fanout, branched verification conflicts with static paged-KV and recurrent-state updates, and naive tree-state snapshots consume tens of gigabytes of HBM. We present PlateauTree, a training-free, lossless draft-tree runtime in vllm-ascend requiring zero vLLM scheduler ",
+      "url": "https://arxiv.org/abs/2612.40521v1",
+      "source": "arXiv Distributed Systems",
+      "sourceCountry": "International",
+      "sourceType": "research",
+      "publishedAt": "2026-12-24T07:51:21.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 26,
+      "topics": [
+        "inference",
+        "kernels",
+        "hardware",
+        "models",
+        "training"
+      ]
+    },
+    {
+      "id": "916eb96ede2350b3",
+      "category": "finance",
+      "title": "Liquidity Indicators in the JGB Markets (November)",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 25.8,
+      "topics": []
+    },
+    {
+      "id": "7104bd56409c023d",
+      "category": "world",
+      "title": "Santa visits war-torn Goma, DRC",
+      "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
+      "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T11:37:59.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 24,
+      "topics": []
+    },
+    {
+      "id": "9cf99e4db1c9a315",
+      "category": "world",
+      "title": "Syrians celebrate Christmas amid instability",
+      "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T09:00:52.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "bb9db0766ee3001b",
+      "category": "technology",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-25T05:05:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "cc7c418d578f13ba",
+      "category": "world",
+      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
+      "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T08:22:34.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 23.2,
+      "topics": []
+    },
+    {
+      "id": "caacd884b78f0a1e",
+      "category": "world",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "source": "NPR World",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T10:56:42.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 22.8,
+      "topics": []
+    },
+    {
+      "id": "c531093bec3e2de1",
+      "category": "finance",
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T06:27:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 22.7,
+      "topics": []
+    },
+    {
+      "id": "6fa9d27782e8aca1",
+      "category": "finance",
+      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 22.1,
+      "topics": []
+    },
+    {
+      "id": "1211be47c8dca3ba",
+      "category": "world",
+      "title": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+      "summary": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas.",
+      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T03:25:43.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.9,
+      "topics": []
+    },
+    {
+      "id": "ca36f46d6cd26729",
+      "category": "world",
+      "title": "Catherine Pollard sworn in caretaker UN secretary-general",
+      "summary": "The 193-member General Assembly approved the Security Council’s recommendation that Pollard take the reins of the U.N. when António Guterres steps down on Dec. 31 after 10 years in the job",
+      "url": "https://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T09:52:37.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.5,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "a4d75591367991d6",
+      "category": "world",
+      "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+      "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+      "source": "NPR World",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T09:46:32.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.5,
+      "topics": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "38da3f8b1eef97f5",
+      "category": "world",
+      "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "summary": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
+      "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T00:37:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.2,
+      "topics": []
+    },
+    {
+      "id": "99b93f6782cdf0d9",
+      "category": "world",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.1,
+      "topics": []
+    },
+    {
+      "id": "604331110530d242",
+      "category": "world",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.1,
+      "topics": []
+    },
+    {
+      "id": "32619f4351c8d41b",
+      "category": "world",
+      "title": "Alliance of Sahel States condemn EU's diplomatic and security moves",
+      "summary": "Leaders of Mali, Burkina Faso, and Niger accused the Europeans of seeking to contain the Alliance as Brussels prepares initiatives in Chad and Mauritania.",
+      "url": "https://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T08:06:20.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21.1,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "647a0e8b0d731e80",
+      "category": "finance",
+      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T23:41:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 21,
+      "topics": []
+    },
+    {
+      "id": "7b0ca6878a5c7788",
+      "category": "world",
+      "title": "Solidaire: Actor’s NGO turns private wealth into humanitarian action",
+      "summary": "Enrique Piñeyro is known for his many different pursuits as a pilot, filmmaker, food entrepreneur and actor. But five years ago, with his wife Carla Calabrese, he found another way to channel his energies. Together, the duo founded Solidaire, the NGO dedicated to humanitarian causes, ready to operate anywhere where human suffering is an open wound. Funded entirely from its founders’ own resources, it has carried out more than 100 missions since 2021. Leer más",
+      "url": "https://www.batimes.com.ar/news/world/solidaire-actors-ngo-turns-private-wealth-into-humanitarian-action.phtml",
+      "source": "Buenos Aires Times",
+      "sourceCountry": "Argentina",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T03:21:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 20.9,
+      "topics": []
+    },
+    {
+      "id": "45017bc7f1e567a1",
+      "category": "technology",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 20.1,
+      "topics": [
+        "inference",
+        "models"
+      ]
+    },
+    {
+      "id": "7d8aff9929f4d7d2",
+      "category": "finance",
+      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-6736971",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T11:08:10.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 19.8,
+      "topics": []
+    },
+    {
+      "id": "b1873f618d34f3f0",
+      "category": "finance",
+      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 19.8,
+      "topics": []
+    },
+    {
+      "id": "74d999396d435177",
+      "category": "technology",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-23T22:42:08.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 19.7,
+      "topics": []
+    },
+    {
+      "id": "a1ad2443e0f1dcd2",
+      "category": "finance",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T08:19:46.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 19.1,
+      "topics": []
+    },
+    {
+      "id": "2184c56c70221dd2",
+      "category": "finance",
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T07:52:16.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 19,
+      "topics": []
+    },
+    {
+      "id": "3698f8cd09913859",
+      "category": "finance",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T15:28:06.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 18.9,
+      "topics": []
+    },
+    {
+      "id": "419b1e4e32c7b487",
+      "category": "technology",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T11:00:28.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 18.8,
+      "topics": []
+    },
+    {
+      "id": "da5ed2dafdd16d42",
+      "category": "technology",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T18:44:38.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 18.8,
+      "topics": []
+    },
+    {
+      "id": "d0e0e2bf242aa47a",
+      "category": "technology",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 18.6,
+      "topics": []
+    },
+    {
+      "id": "d5c85ec8b55b1e76",
+      "category": "ai",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 18.6,
+      "topics": [
+        "models"
+      ]
+    },
+    {
+      "id": "ee8fd618b5d69f6f",
+      "category": "ai",
+      "title": "v0.36.0rc2",
+      "summary": "[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+      "source": "vLLM Releases",
+      "sourceCountry": "International",
+      "sourceType": "release",
+      "publishedAt": "2026-12-24T09:14:36.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 18.4,
+      "topics": []
+    },
+    {
+      "id": "9b43dde49512c1a0",
+      "category": "ai",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 17.6,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "08a3fc01d9bed750",
+      "category": "ai",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 17.2,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "905fe23f59e8f17b",
+      "category": "finance",
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "source": "European Central Bank",
+      "sourceCountry": "European Union",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 16.8,
+      "topics": []
+    },
+    {
+      "id": "9d3c6ae46013f35d",
+      "category": "finance",
+      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+      "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+      "source": "Bank of England",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 15.6,
+      "topics": []
+    },
+    {
+      "id": "559d8716a312aec7",
+      "category": "ai",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "summary": "General Science",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "source": "Google Research",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-23T15:21:10.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 14.9,
+      "topics": []
+    },
+    {
+      "id": "caacb71ed27628b6",
+      "category": "technology",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T15:00:23.000Z",
+      "fetchedAt": "2026-12-25T11:44:20.632Z",
+      "score": 13.8,
       "topics": []
     },
     {
@@ -644,38 +1274,6 @@
       ]
     },
     {
-      "id": "ca36f46d6cd26729",
-      "category": "world",
-      "title": "Catherine Pollard sworn in caretaker UN secretary-general",
-      "summary": "The 193-member General Assembly approved the Security Council’s recommendation that Pollard take the reins of the U.N. when António Guterres steps down on Dec. 31 after 10 years in the job",
-      "url": "https://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T09:52:37.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 24.3,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "a4d75591367991d6",
-      "category": "world",
-      "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-      "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-      "source": "NPR World",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T09:46:32.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 24.3,
-      "topics": [
-        "hardware"
-      ]
-    },
-    {
       "id": "8b39d7f750b9d8d9",
       "category": "ai",
       "title": "GPU-friendly aggressive coarsening for classical algebraic multigrid",
@@ -689,50 +1287,6 @@
       "score": 24,
       "topics": [
         "hardware"
-      ]
-    },
-    {
-      "id": "99b93f6782cdf0d9",
-      "category": "world",
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 23.9,
-      "topics": []
-    },
-    {
-      "id": "604331110530d242",
-      "category": "world",
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 23.9,
-      "topics": []
-    },
-    {
-      "id": "32619f4351c8d41b",
-      "category": "world",
-      "title": "Alliance of Sahel States condemn EU's diplomatic and security moves",
-      "summary": "Leaders of Mali, Burkina Faso, and Niger accused the Europeans of seeking to contain the Alliance as Brussels prepares initiatives in Chad and Mauritania.",
-      "url": "https://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T08:06:20.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 23.9,
-      "topics": [
-        "security"
       ]
     },
     {
@@ -812,23 +1366,6 @@
       ]
     },
     {
-      "id": "45017bc7f1e567a1",
-      "category": "technology",
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "source": "Cloudflare Engineering",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-23T20:11:04.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 22.9,
-      "topics": [
-        "inference",
-        "models"
-      ]
-    },
-    {
       "id": "15ee022eb7117558",
       "category": "world",
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
@@ -845,34 +1382,6 @@
       ]
     },
     {
-      "id": "b1873f618d34f3f0",
-      "category": "finance",
-      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-24T07:00:00.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 22.6,
-      "topics": []
-    },
-    {
-      "id": "74d999396d435177",
-      "category": "technology",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-23T22:42:08.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 22.5,
-      "topics": []
-    },
-    {
       "id": "32b4331025f70229",
       "category": "finance",
       "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
@@ -884,34 +1393,6 @@
       "publishedAt": "2026-12-24T03:47:00.000Z",
       "fetchedAt": "2026-12-25T00:35:29.869Z",
       "score": 21.8,
-      "topics": []
-    },
-    {
-      "id": "3698f8cd09913859",
-      "category": "finance",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T15:28:06.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 21.7,
-      "topics": []
-    },
-    {
-      "id": "da5ed2dafdd16d42",
-      "category": "technology",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T18:44:38.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 21.5,
       "topics": []
     },
     {
@@ -929,50 +1410,6 @@
       "topics": []
     },
     {
-      "id": "d0e0e2bf242aa47a",
-      "category": "technology",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 21.4,
-      "topics": []
-    },
-    {
-      "id": "d5c85ec8b55b1e76",
-      "category": "ai",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 21.4,
-      "topics": [
-        "models"
-      ]
-    },
-    {
-      "id": "ee8fd618b5d69f6f",
-      "category": "ai",
-      "title": "v0.36.0rc2",
-      "summary": "[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
-      "source": "vLLM Releases",
-      "sourceCountry": "International",
-      "sourceType": "release",
-      "publishedAt": "2026-12-24T09:14:36.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 21.2,
-      "topics": []
-    },
-    {
       "id": "270db8314ef465db",
       "category": "technology",
       "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -987,38 +1424,6 @@
       "topics": []
     },
     {
-      "id": "9b43dde49512c1a0",
-      "category": "ai",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-23T18:12:10.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 20.4,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "08a3fc01d9bed750",
-      "category": "ai",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 20,
-      "topics": [
-        "security"
-      ]
-    },
-    {
       "id": "84c2b857fe11db04",
       "category": "finance",
       "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
@@ -1030,34 +1435,6 @@
       "publishedAt": "2026-12-24T07:28:38.000Z",
       "fetchedAt": "2026-12-25T00:35:29.869Z",
       "score": 19.7,
-      "topics": []
-    },
-    {
-      "id": "a1ad2443e0f1dcd2",
-      "category": "finance",
-      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T22:54:03.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 19.6,
-      "topics": []
-    },
-    {
-      "id": "905fe23f59e8f17b",
-      "category": "finance",
-      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "source": "European Central Bank",
-      "sourceCountry": "European Union",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-24T07:00:00.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 19.6,
       "topics": []
     },
     {
@@ -1075,20 +1452,6 @@
       "topics": []
     },
     {
-      "id": "9d3c6ae46013f35d",
-      "category": "finance",
-      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-      "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
-      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-      "source": "Bank of England",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-23T14:00:00.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 18.4,
-      "topics": []
-    },
-    {
       "id": "eecfd28de303245f",
       "category": "finance",
       "title": "Council seeks to reassure people over bank details request",
@@ -1103,20 +1466,6 @@
       "topics": []
     },
     {
-      "id": "559d8716a312aec7",
-      "category": "ai",
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "summary": "General Science",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-      "source": "Google Research",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-23T15:21:10.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 17.7,
-      "topics": []
-    },
-    {
       "id": "983d496a4c655d9f",
       "category": "finance",
       "title": "Services Producer Price Index (Nov.)",
@@ -1128,20 +1477,6 @@
       "publishedAt": "2026-12-23T23:50:00.000Z",
       "fetchedAt": "2026-12-25T00:35:29.869Z",
       "score": 16.8,
-      "topics": []
-    },
-    {
-      "id": "caacb71ed27628b6",
-      "category": "technology",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T15:00:23.000Z",
-      "fetchedAt": "2026-12-25T00:35:29.869Z",
-      "score": 16.6,
       "topics": []
     },
     {
