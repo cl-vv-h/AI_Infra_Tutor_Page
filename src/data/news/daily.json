@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:56:05.710Z",
+  "generatedAt": "2026-12-26T00:28:14.157Z",
   "status": "ready",
   "lookbackHours": 48,
   "sourceCount": 39,
@@ -13,9 +13,9 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 28,
-      "latestPublishedAt": "2026-12-25T17:30:13.000Z",
-      "selectedCount": 2,
+      "entryCount": 23,
+      "latestPublishedAt": "2026-12-25T23:21:36.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -27,7 +27,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-25T08:19:46.000Z",
+      "latestPublishedAt": "2026-12-25T14:01:20.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -39,9 +39,9 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 128,
-      "latestPublishedAt": "2026-12-25T18:50:00.000Z",
-      "selectedCount": 3,
+      "entryCount": 127,
+      "latestPublishedAt": "2026-12-25T20:54:00.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-25T18:23:08.000Z",
+      "latestPublishedAt": "2026-12-26T00:00:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -66,7 +66,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-25T16:34:33.000Z",
+      "latestPublishedAt": "2026-12-26T00:13:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -105,7 +105,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-24T22:32:42.000Z",
+      "latestPublishedAt": "2026-12-25T23:25:29.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-25T17:18:34.000Z",
+      "latestPublishedAt": "2026-12-25T22:07:57.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -287,7 +287,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-25T18:34:08.000Z",
+      "latestPublishedAt": "2026-12-25T20:24:41.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -457,7 +457,7 @@
       "channel": "feed",
       "entryCount": 20,
       "latestPublishedAt": "2026-12-23T20:11:04.000Z",
-      "selectedCount": 1,
+      "selectedCount": 0,
       "libraryCount": 8
     },
     {
@@ -524,8 +524,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-25T10:21:27.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 31.9,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 30.5,
       "topics": [
         "inference",
         "kernels",
@@ -545,8 +545,24 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T12:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 30.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 28.9,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "ba674d10511f2284",
+      "category": "world",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T19:45:43.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 27.8,
       "topics": [
         "security"
       ]
@@ -561,40 +577,8 @@
       "sourceCountry": "Qatar",
       "sourceType": "news",
       "publishedAt": "2026-12-25T17:57:12.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 28.8,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "d64050e79592ae15",
-      "category": "world",
-      "title": "Finland downed suspected Russian cruise missile, Stubb says",
-      "summary": "The Finnish president said the incident didn't seem to be deliberate. NATO's chief said the alliance would continue strengthening its defenses on its eastern flank.",
-      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "sourceCountry": "Germany",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T13:45:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 27.7,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "d995e52a22fc78bc",
-      "category": "world",
-      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T10:48:41.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 27,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 27.4,
       "topics": [
         "security"
       ]
@@ -609,8 +593,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-25T12:04:37.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 26.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 24.9,
       "topics": [
         "security"
       ]
@@ -625,8 +609,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-25T09:50:43.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 25.7,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 24.3,
       "topics": [
         "security"
       ]
@@ -641,8 +625,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-25T04:29:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 25.4,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 24,
       "topics": [
         "security"
       ]
@@ -657,12 +641,26 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-24T11:36:50.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 25.2,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 23.8,
       "topics": [
         "models",
         "training"
       ]
+    },
+    {
+      "id": "be5bf0d305bcba1d",
+      "category": "world",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T23:21:36.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 23.7,
+      "topics": []
     },
     {
       "id": "2db5b09a11169448",
@@ -674,11 +672,25 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-25T16:34:33.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 24.4,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 23,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "66344aacdd9ba706",
+      "category": "world",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T20:12:52.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 22.9,
+      "topics": []
     },
     {
       "id": "1552dae6ffed3f83",
@@ -690,8 +702,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-24T07:57:30.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 24.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 22.9,
       "topics": [
         "inference",
         "models"
@@ -707,8 +719,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-24T07:51:21.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 24.2,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 22.8,
       "topics": [
         "inference",
         "kernels",
@@ -716,6 +728,20 @@
         "models",
         "training"
       ]
+    },
+    {
+      "id": "4fa4c899d132df30",
+      "category": "ai",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 22.7,
+      "topics": []
     },
     {
       "id": "916eb96ede2350b3",
@@ -727,8 +753,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T07:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 24,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 22.6,
       "topics": []
     },
     {
@@ -741,8 +767,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-25T18:28:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 23.9,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 22.5,
       "topics": []
     },
     {
@@ -755,22 +781,22 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T16:09:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 23.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 21.9,
       "topics": []
     },
     {
-      "id": "cc55b7d617365e9f",
+      "id": "b7d93f152b3bac59",
       "category": "world",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
+      "title": "Sahel Alliance bank lacks technical foundation, economist warns",
+      "summary": "The Alliance of Sahel States launched its Confederal Bank for Investment and Development (BCID-AES) last December with an initial capital of 500 billion CFA francs. But one year later, the initiative still lacks a technical foundation, economists warn.",
+      "url": "https://www.africanews.com/2026/12/25/sahel-alliance-bank-lacks-technical-foundation-economist-warns/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
       "sourceType": "news",
-      "publishedAt": "2026-12-25T15:10:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 23.1,
+      "publishedAt": "2026-12-25T18:52:09.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 21.6,
       "topics": []
     },
     {
@@ -783,22 +809,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-25T14:50:44.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 23,
-      "topics": []
-    },
-    {
-      "id": "b7d93f152b3bac59",
-      "category": "world",
-      "title": "Sahel Alliance bank lacks technical foundation, economist warns",
-      "summary": "The Alliance of Sahel States launched its Confederal Bank for Investment and Development (BCID-AES) last December with an initial capital of 500 billion CFA francs. But one year later, the initiative still lacks a technical foundation, economists warn.",
-      "url": "https://www.africanews.com/2026/12/25/sahel-alliance-bank-lacks-technical-foundation-economist-warns/",
-      "source": "Africanews",
-      "sourceCountry": "Pan-African",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T18:34:08.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 22.9,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 21.6,
       "topics": []
     },
     {
@@ -811,8 +823,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T14:01:20.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 22.8,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 21.4,
       "topics": []
     },
     {
@@ -825,8 +837,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-25T12:18:27.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 22.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 21,
       "topics": []
     },
     {
@@ -839,8 +851,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-25T11:37:59.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 22.2,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 20.8,
       "topics": []
     },
     {
@@ -853,8 +865,22 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-25T05:05:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 21.5,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 20.2,
+      "topics": []
+    },
+    {
+      "id": "0ffb974d91754364",
+      "category": "finance",
+      "title": "Commentary: Luxury needs to shrink or die in new China",
+      "summary": "Big Bling has to figure out how to deal with thrifty Chinese customers and muscular local rivals, say Juliana Liu and Andrea Felsted for Bloomberg Opinion.",
+      "url": "https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T00:13:00.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 19.9,
       "topics": []
     },
     {
@@ -867,8 +893,8 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T12:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 21.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 19.9,
       "topics": []
     },
     {
@@ -881,8 +907,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-25T06:27:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 20.9,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 19.5,
       "topics": []
     },
     {
@@ -895,40 +921,9 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 20.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 18.9,
       "topics": []
-    },
-    {
-      "id": "647a0e8b0d731e80",
-      "category": "finance",
-      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
-      "source": "CNA Business",
-      "sourceCountry": "Singapore",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T23:41:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 19.2,
-      "topics": []
-    },
-    {
-      "id": "45017bc7f1e567a1",
-      "category": "technology",
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "source": "Cloudflare Engineering",
-      "sourceCountry": "United States",
-      "sourceType": "engineering",
-      "publishedAt": "2026-12-23T20:11:04.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 18.3,
-      "topics": [
-        "inference",
-        "models"
-      ]
     },
     {
       "id": "b1873f618d34f3f0",
@@ -940,22 +935,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-24T07:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 18,
-      "topics": []
-    },
-    {
-      "id": "74d999396d435177",
-      "category": "technology",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-23T22:42:08.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 17.9,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 16.6,
       "topics": []
     },
     {
@@ -968,8 +949,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T08:19:46.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 17.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 16,
       "topics": []
     },
     {
@@ -982,8 +963,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T07:52:16.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 17.2,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 15.9,
       "topics": []
     },
     {
@@ -996,8 +977,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-24T15:28:06.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 17.1,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 15.7,
       "topics": []
     },
     {
@@ -1010,8 +991,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-25T11:00:28.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 17,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 15.6,
       "topics": []
     },
     {
@@ -1024,8 +1005,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T18:44:38.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 17,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 15.6,
       "topics": []
     },
     {
@@ -1038,25 +1019,9 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-24T10:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 16.8,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 15.4,
       "topics": []
-    },
-    {
-      "id": "d5c85ec8b55b1e76",
-      "category": "ai",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 16.8,
-      "topics": [
-        "models"
-      ]
     },
     {
       "id": "ee8fd618b5d69f6f",
@@ -1068,8 +1033,22 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-24T09:14:36.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 16.6,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 15.2,
+      "topics": []
+    },
+    {
+      "id": "94a42858049279fc",
+      "category": "technology",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-24T05:05:00.000Z",
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 14.2,
       "topics": []
     },
     {
@@ -1082,8 +1061,8 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-24T07:00:00.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 15,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 13.6,
       "topics": []
     },
     {
@@ -1096,8 +1075,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T22:32:42.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 13.9,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 12.5,
       "topics": []
     },
     {
@@ -1110,8 +1089,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T16:01:28.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 12.3,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 10.9,
       "topics": []
     },
     {
@@ -1124,8 +1103,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T15:00:23.000Z",
-      "fetchedAt": "2026-12-25T18:56:05.710Z",
-      "score": 12,
+      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "score": 10.6,
       "topics": []
     }
   ]
