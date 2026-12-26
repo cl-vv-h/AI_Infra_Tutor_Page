@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:28:14.157Z",
+  "generatedAt": "2026-12-26T06:32:54.538Z",
   "status": "ready",
   "lookbackHours": 48,
   "sourceCount": 39,
@@ -14,7 +14,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 23,
-      "latestPublishedAt": "2026-12-25T23:21:36.000Z",
+      "latestPublishedAt": "2026-12-26T05:23:39.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,8 +40,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 127,
-      "latestPublishedAt": "2026-12-25T20:54:00.000Z",
-      "selectedCount": 2,
+      "latestPublishedAt": "2026-12-26T04:56:00.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-26T00:00:00.000Z",
+      "latestPublishedAt": "2026-12-26T06:13:54.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,7 +65,7 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 20,
+      "entryCount": 19,
       "latestPublishedAt": "2026-12-26T00:13:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
@@ -144,7 +144,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-25T05:05:00.000Z",
+      "latestPublishedAt": "2026-12-26T05:05:00.000Z",
       "selectedCount": 3,
       "libraryCount": 6
     },
@@ -249,7 +249,7 @@
       "channel": "feed",
       "entryCount": 30,
       "latestPublishedAt": "2026-12-25T12:00:00.000Z",
-      "selectedCount": 2,
+      "selectedCount": 1,
       "libraryCount": 0
     },
     {
@@ -261,7 +261,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-25T22:07:57.000Z",
+      "latestPublishedAt": "2026-12-26T06:05:34.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -300,7 +300,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 100,
-      "latestPublishedAt": "2026-12-25T03:21:00.000Z",
+      "latestPublishedAt": "2026-12-26T03:30:00.000Z",
       "selectedCount": 0,
       "libraryCount": 0
     },
@@ -524,8 +524,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-25T10:21:27.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 30.5,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 29,
       "topics": [
         "inference",
         "kernels",
@@ -545,43 +545,41 @@
       "sourceCountry": "International",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T12:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 28.9,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "ba674d10511f2284",
-      "category": "world",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T19:45:43.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 27.8,
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "66e85d6aeede9e6e",
-      "category": "world",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T17:57:12.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
       "score": 27.4,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "ad3b9072e3d6b648",
+      "category": "world",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T05:10:00.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 24.7,
+      "topics": [
+        "training"
+      ]
+    },
+    {
+      "id": "2c02dfbf4299a8a9",
+      "category": "technology",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-26T05:05:00.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 24.6,
+      "topics": []
     },
     {
       "id": "8f7d35a47531d720",
@@ -593,8 +591,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-25T12:04:37.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 24.9,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 23.4,
       "topics": [
         "security"
       ]
@@ -609,8 +607,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-25T09:50:43.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 24.3,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 22.8,
       "topics": [
         "security"
       ]
@@ -625,11 +623,25 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-25T04:29:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 24,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 22.5,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "f7069138e4cfa0ac",
+      "category": "world",
+      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+      "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 22.4,
+      "topics": []
     },
     {
       "id": "a9881f75de36f452",
@@ -641,26 +653,12 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-24T11:36:50.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 23.8,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 22.3,
       "topics": [
         "models",
         "training"
       ]
-    },
-    {
-      "id": "be5bf0d305bcba1d",
-      "category": "world",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-      "source": "BBC World",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T23:21:36.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 23.7,
-      "topics": []
     },
     {
       "id": "2db5b09a11169448",
@@ -672,25 +670,11 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-25T16:34:33.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 23,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 21.5,
       "topics": [
         "security"
       ]
-    },
-    {
-      "id": "66344aacdd9ba706",
-      "category": "world",
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceCountry": "Qatar",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T20:12:52.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 22.9,
-      "topics": []
     },
     {
       "id": "1552dae6ffed3f83",
@@ -702,8 +686,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-24T07:57:30.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 22.9,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 21.4,
       "topics": [
         "inference",
         "models"
@@ -719,8 +703,8 @@
       "sourceCountry": "International",
       "sourceType": "research",
       "publishedAt": "2026-12-24T07:51:21.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 22.8,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 21.3,
       "topics": [
         "inference",
         "kernels",
@@ -739,8 +723,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-25T23:25:29.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 22.7,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 21.2,
       "topics": []
     },
     {
@@ -753,8 +737,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T07:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 22.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 21.1,
       "topics": []
     },
     {
@@ -767,8 +751,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-25T18:28:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 22.5,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 21,
       "topics": []
     },
     {
@@ -781,8 +765,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T16:09:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 21.9,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 20.4,
       "topics": []
     },
     {
@@ -795,8 +779,8 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-25T18:52:09.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 21.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 20.1,
       "topics": []
     },
     {
@@ -809,8 +793,50 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-25T14:50:44.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 21.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 20.1,
+      "topics": []
+    },
+    {
+      "id": "9a9be98a9257f199",
+      "category": "world",
+      "title": "17 people killed in landslides and floods in Ecuador",
+      "summary": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T06:13:54.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 19.9,
+      "topics": []
+    },
+    {
+      "id": "608250c7164f26cd",
+      "category": "world",
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T06:09:11.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 19.9,
+      "topics": []
+    },
+    {
+      "id": "fbff95bad2d68f54",
+      "category": "world",
+      "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+      "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
+      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T06:05:34.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 19.9,
       "topics": []
     },
     {
@@ -823,8 +849,22 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T14:01:20.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 21.4,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 19.9,
+      "topics": []
+    },
+    {
+      "id": "4977150ecc92531f",
+      "category": "world",
+      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+      "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
+      "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-26T04:56:00.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 19.6,
       "topics": []
     },
     {
@@ -837,22 +877,8 @@
       "sourceCountry": "France",
       "sourceType": "news",
       "publishedAt": "2026-12-25T12:18:27.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 21,
-      "topics": []
-    },
-    {
-      "id": "7104bd56409c023d",
-      "category": "world",
-      "title": "Santa visits war-torn Goma, DRC",
-      "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
-      "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
-      "source": "France 24",
-      "sourceCountry": "France",
-      "sourceType": "news",
-      "publishedAt": "2026-12-25T11:37:59.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 20.8,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 19.4,
       "topics": []
     },
     {
@@ -865,8 +891,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-25T05:05:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 20.2,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 18.6,
       "topics": []
     },
     {
@@ -879,22 +905,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-26T00:13:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 19.9,
-      "topics": []
-    },
-    {
-      "id": "7b7d0b0f6f1608ee",
-      "category": "world",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "source": "UN News",
-      "sourceCountry": "International",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 19.9,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 18.4,
       "topics": []
     },
     {
@@ -907,8 +919,8 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-25T06:27:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 19.5,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 18,
       "topics": []
     },
     {
@@ -921,9 +933,25 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 18.9,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 17.4,
       "topics": []
+    },
+    {
+      "id": "b2ed4c08d310040b",
+      "category": "finance",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T19:16:27.000Z",
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 16.2,
+      "topics": [
+        "security"
+      ]
     },
     {
       "id": "b1873f618d34f3f0",
@@ -935,8 +963,8 @@
       "sourceCountry": "Japan",
       "sourceType": "institution",
       "publishedAt": "2026-12-24T07:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 16.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 15.1,
       "topics": []
     },
     {
@@ -949,8 +977,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T08:19:46.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 16,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 14.4,
       "topics": []
     },
     {
@@ -963,22 +991,8 @@
       "sourceCountry": "United Kingdom",
       "sourceType": "news",
       "publishedAt": "2026-12-25T07:52:16.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 15.9,
-      "topics": []
-    },
-    {
-      "id": "3698f8cd09913859",
-      "category": "finance",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-24T15:28:06.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 15.7,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 14.3,
       "topics": []
     },
     {
@@ -991,8 +1005,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-25T11:00:28.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 15.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 14.1,
       "topics": []
     },
     {
@@ -1005,8 +1019,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T18:44:38.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 15.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 14,
       "topics": []
     },
     {
@@ -1019,8 +1033,8 @@
       "sourceCountry": "United States",
       "sourceType": "research",
       "publishedAt": "2026-12-24T10:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 15.4,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 13.9,
       "topics": []
     },
     {
@@ -1033,22 +1047,8 @@
       "sourceCountry": "International",
       "sourceType": "release",
       "publishedAt": "2026-12-24T09:14:36.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 15.2,
-      "topics": []
-    },
-    {
-      "id": "94a42858049279fc",
-      "category": "technology",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-24T05:05:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 14.2,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 13.7,
       "topics": []
     },
     {
@@ -1061,8 +1061,8 @@
       "sourceCountry": "European Union",
       "sourceType": "institution",
       "publishedAt": "2026-12-24T07:00:00.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 13.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 12.1,
       "topics": []
     },
     {
@@ -1075,8 +1075,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T22:32:42.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 12.5,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 11,
       "topics": []
     },
     {
@@ -1089,8 +1089,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T16:01:28.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 10.9,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 9.4,
       "topics": []
     },
     {
@@ -1103,8 +1103,8 @@
       "sourceCountry": "United States",
       "sourceType": "news",
       "publishedAt": "2026-12-24T15:00:23.000Z",
-      "fetchedAt": "2026-12-26T00:28:14.157Z",
-      "score": 10.6,
+      "fetchedAt": "2026-12-26T06:32:54.538Z",
+      "score": 9.1,
       "topics": []
     }
   ]
