@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T07:16:09.249Z",
+  "generatedAt": "2026-12-28T19:22:15.758Z",
   "status": "ready",
   "lookbackHours": 48,
-  "sourceCount": 39,
-  "failedSourceCount": 0,
+  "sourceCount": 38,
+  "failedSourceCount": 1,
   "sourceStates": [
     {
       "name": "BBC World",
@@ -14,7 +14,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 23,
-      "latestPublishedAt": "2026-12-28T07:07:03.000Z",
+      "latestPublishedAt": "2026-12-28T16:36:02.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -27,7 +27,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-28T07:07:03.000Z",
+      "latestPublishedAt": "2026-12-28T09:25:52.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -40,7 +40,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 122,
-      "latestPublishedAt": "2026-12-28T05:02:00.000Z",
+      "latestPublishedAt": "2026-12-28T17:38:00.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -53,7 +53,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 25,
-      "latestPublishedAt": "2026-12-28T06:52:20.000Z",
+      "latestPublishedAt": "2026-12-28T18:41:07.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -65,8 +65,8 @@
       "type": "news",
       "state": "ok",
       "channel": "feed",
-      "entryCount": 18,
-      "latestPublishedAt": "2026-12-28T06:45:50.000Z",
+      "entryCount": 20,
+      "latestPublishedAt": "2026-12-28T17:16:57.000Z",
       "selectedCount": 3,
       "libraryCount": 0
     },
@@ -118,8 +118,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 20,
-      "latestPublishedAt": "2026-12-25T11:00:28.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-28T17:05:07.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -144,7 +144,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-28T05:05:00.000Z",
+      "latestPublishedAt": "2026-12-28T15:25:51.000Z",
       "selectedCount": 3,
       "libraryCount": 6
     },
@@ -167,10 +167,11 @@
       "country": "United States",
       "category": "finance",
       "type": "institution",
-      "state": "ok",
+      "state": "unavailable",
       "channel": "feed",
-      "entryCount": 20,
-      "latestPublishedAt": "2026-12-21T21:00:00.000Z",
+      "httpStatus": 404,
+      "entryCount": 0,
+      "latestPublishedAt": null,
       "selectedCount": 0,
       "libraryCount": 0
     },
@@ -248,7 +249,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 30,
-      "latestPublishedAt": "2026-12-27T12:00:00.000Z",
+      "latestPublishedAt": "2026-12-28T12:00:00.000Z",
       "selectedCount": 2,
       "libraryCount": 0
     },
@@ -261,8 +262,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 24,
-      "latestPublishedAt": "2026-12-28T06:26:54.000Z",
-      "selectedCount": 3,
+      "latestPublishedAt": "2026-12-28T17:15:40.000Z",
+      "selectedCount": 2,
       "libraryCount": 0
     },
     {
@@ -274,8 +275,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-28T06:31:56.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-28T16:42:44.000Z",
+      "selectedCount": 0,
       "libraryCount": 0
     },
     {
@@ -287,8 +288,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-28T06:02:10.000Z",
-      "selectedCount": 1,
+      "latestPublishedAt": "2026-12-28T18:58:56.000Z",
+      "selectedCount": 3,
       "libraryCount": 0
     },
     {
@@ -300,7 +301,7 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 100,
-      "latestPublishedAt": "2026-12-27T13:17:25.000Z",
+      "latestPublishedAt": "2026-12-28T18:20:17.000Z",
       "selectedCount": 0,
       "libraryCount": 0
     },
@@ -326,8 +327,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 50,
-      "latestPublishedAt": "2026-12-23T00:00:00.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-28T00:00:00.000Z",
+      "selectedCount": 1,
       "libraryCount": 8
     },
     {
@@ -469,8 +470,8 @@
       "state": "ok",
       "channel": "feed",
       "entryCount": 10,
-      "latestPublishedAt": "2026-12-22T16:00:00.000Z",
-      "selectedCount": 0,
+      "latestPublishedAt": "2026-12-28T16:00:00.000Z",
+      "selectedCount": 1,
       "libraryCount": 8
     },
     {
@@ -515,6 +516,150 @@
   ],
   "items": [
     {
+      "id": "b533043acce5e18c",
+      "category": "world",
+      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "summary": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T17:52:55.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 28.6,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "bf9dc7d75c8934fd",
+      "category": "world",
+      "title": "Why has the US launched an attack on Cuba?",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T14:19:07.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 27.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "e490f02a2af9c33a",
+      "category": "world",
+      "title": "Deadly attacks in northern Mozambique leave dozens killed and thousands displaced",
+      "summary": "Deadly violence has erupted again in northern Mozambique, with at least eight people, including four security personnel, killed in a gun attack on a market in Cabo Delgado province on Christmas Day.",
+      "url": "https://www.africanews.com/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T17:48:19.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 27.6,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "276504c386798d91",
+      "category": "technology",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T15:13:05.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 27,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "b2bfae6d16c00b08",
+      "category": "world",
+      "title": "Zimbabwe prepares to counter El Niño-linked drought",
+      "summary": "El Niño is threatening to bring drought to Zimbabwe. Low rainfall and high temperatures during planting season have left large areas of farmland short of water, putting food security at risk. Now the country is launching a series of interventions to counter the lack of seasonal rains.",
+      "url": "https://www.africanews.com/2026/12/28/zimbabwe-prepares-to-counter-el-nino-linked-drought/",
+      "source": "Africanews",
+      "sourceCountry": "Pan-African",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T14:07:48.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 26.7,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "0289fd0eba8e1b6f",
+      "category": "world",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T09:35:35.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 26.6,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "4623e38081789424",
+      "category": "technology",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 26.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "85f3e00671a5875e",
+      "category": "ai",
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+      "summary": "Two years after vLLM's hardware plugin RFC, here is how vLLM Ascend evolved across multi-process hooks, CustomOp and PluggableLayer dispatch, customized KV cache, ACLGraph, and cross-repo CI.",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "source": "vLLM Blog",
+      "sourceCountry": "International",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 26.2,
+      "topics": [
+        "inference"
+      ]
+    },
+    {
+      "id": "d5d52479b6abd6aa",
+      "category": "finance",
+      "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T07:35:51.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 26.1,
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "2d3e67128a3cac13",
       "category": "world",
       "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
@@ -524,8 +669,8 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-28T05:02:00.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 25.4,
       "topics": [
         "security"
       ]
@@ -540,8 +685,52 @@
       "sourceCountry": "Germany",
       "sourceType": "news",
       "publishedAt": "2026-12-28T04:52:00.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 28.4,
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 25.4,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "a5f2376ce2e3b9ef",
+      "category": "world",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 25.2,
+      "topics": []
+    },
+    {
+      "id": "30bd4cbe438645d8",
+      "category": "world",
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "source": "UN News",
+      "sourceCountry": "International",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 25.2,
+      "topics": []
+    },
+    {
+      "id": "d0d6cfebb458c4dc",
+      "category": "world",
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T18:15:48.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24.7,
       "topics": [
         "security"
       ]
@@ -556,11 +745,41 @@
       "sourceCountry": "Pan-African",
       "sourceType": "news",
       "publishedAt": "2026-12-28T06:02:10.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 27.7,
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24.7,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "714696cbcb2ebef1",
+      "category": "world",
+      "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+      "summary": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.",
+      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T16:27:24.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24.3,
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "3d7aa7cb05a10d73",
+      "category": "technology",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Engineering",
+      "sourceCountry": "United States",
+      "sourceType": "engineering",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24.2,
+      "topics": []
     },
     {
       "id": "d3dc43c2da44eef0",
@@ -572,11 +791,251 @@
       "sourceCountry": "Singapore",
       "sourceType": "news",
       "publishedAt": "2026-12-27T23:57:53.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 27.2,
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24.1,
       "topics": [
         "security"
       ]
+    },
+    {
+      "id": "3c1cdd9a74ce350a",
+      "category": "technology",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-28T15:25:51.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24,
+      "topics": []
+    },
+    {
+      "id": "55880b1951054584",
+      "category": "technology",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-28T15:13:01.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 24,
+      "topics": []
+    },
+    {
+      "id": "39feeb1bed52fae7",
+      "category": "world",
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceCountry": "Qatar",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T18:41:07.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 23.8,
+      "topics": []
+    },
+    {
+      "id": "e71d4e276a30aa5f",
+      "category": "finance",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
+      "source": "CNA Business",
+      "sourceCountry": "Singapore",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T17:07:31.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 23.4,
+      "topics": []
+    },
+    {
+      "id": "7a89850694011ed1",
+      "category": "world",
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "summary": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours. Cuba swiftly severed its remaining diplomatic ties with the US, ordered American diplomats out of Havana",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "source": "France 24",
+      "sourceCountry": "France",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T16:45:10.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "bf5a2035eeff0db1",
+      "category": "world",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+      "source": "BBC World",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T16:36:02.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "8834d9e516460c08",
+      "category": "world",
+      "title": "Why Cuba's economy is collapsing",
+      "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+      "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "sourceCountry": "Germany",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T16:33:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 23.3,
+      "topics": []
+    },
+    {
+      "id": "d55d3a780d84a6e0",
+      "category": "technology",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "source": "Ars Technica",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T14:00:34.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 22.7,
+      "topics": [
+        "models"
+      ]
+    },
+    {
+      "id": "c127875aa3f83b72",
+      "category": "finance",
+      "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "summary": "",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "source": "Bank of Japan",
+      "sourceCountry": "Japan",
+      "sourceType": "institution",
+      "publishedAt": "2026-12-27T23:50:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 22.1,
+      "topics": []
+    },
+    {
+      "id": "bacd025a206458d8",
+      "category": "technology",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "source": "NASA",
+      "sourceCountry": "United States",
+      "sourceType": "research",
+      "publishedAt": "2026-12-28T05:05:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 21.4,
+      "topics": []
+    },
+    {
+      "id": "8082c9f1cc8d28b1",
+      "category": "ai",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "research",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 17.9,
+      "topics": []
+    },
+    {
+      "id": "9005f491ce95dc77",
+      "category": "ai",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 17.7,
+      "topics": []
+    },
+    {
+      "id": "5dc114e3055bb256",
+      "category": "finance",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T09:25:52.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 17.5,
+      "topics": []
+    },
+    {
+      "id": "66258428334bae89",
+      "category": "ai",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 17,
+      "topics": []
+    },
+    {
+      "id": "28177bdb37fbff79",
+      "category": "finance",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T19:16:26.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 14,
+      "topics": []
+    },
+    {
+      "id": "3ce9867f23fe7e44",
+      "category": "ai",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "sourceCountry": "United States",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 12.4,
+      "topics": []
+    },
+    {
+      "id": "24bc319289996631",
+      "category": "finance",
+      "title": "Record rush to court before no-fault evictions ended",
+      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+      "source": "BBC Business",
+      "sourceCountry": "United Kingdom",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T08:03:38.000Z",
+      "fetchedAt": "2026-12-28T19:22:15.758Z",
+      "score": 11.2,
+      "topics": []
     },
     {
       "id": "a76658a32a743af7",
@@ -643,20 +1102,6 @@
       ]
     },
     {
-      "id": "c127875aa3f83b72",
-      "category": "finance",
-      "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "summary": "",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-      "source": "Bank of Japan",
-      "sourceCountry": "Japan",
-      "sourceType": "institution",
-      "publishedAt": "2026-12-27T23:50:00.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 25.1,
-      "topics": []
-    },
-    {
       "id": "67f40f2e20b47497",
       "category": "world",
       "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
@@ -671,20 +1116,6 @@
       "topics": [
         "security"
       ]
-    },
-    {
-      "id": "bacd025a206458d8",
-      "category": "technology",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "source": "NASA",
-      "sourceCountry": "United States",
-      "sourceType": "research",
-      "publishedAt": "2026-12-28T05:05:00.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 24.5,
-      "topics": []
     },
     {
       "id": "f497de545d1ea557",
@@ -841,48 +1272,6 @@
       "topics": []
     },
     {
-      "id": "8082c9f1cc8d28b1",
-      "category": "ai",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "research",
-      "publishedAt": "2026-12-27T14:50:31.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 20.9,
-      "topics": []
-    },
-    {
-      "id": "9005f491ce95dc77",
-      "category": "ai",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 20.7,
-      "topics": []
-    },
-    {
-      "id": "66258428334bae89",
-      "category": "ai",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 20.1,
-      "topics": []
-    },
-    {
       "id": "446e91b6ee8cf68c",
       "category": "technology",
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -894,62 +1283,6 @@
       "publishedAt": "2026-12-27T05:05:00.000Z",
       "fetchedAt": "2026-12-28T07:16:09.249Z",
       "score": 18.5,
-      "topics": []
-    },
-    {
-      "id": "5dc114e3055bb256",
-      "category": "finance",
-      "title": "You don't need a receipt - your rights to return Christmas presents",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-28T00:45:30.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 18.4,
-      "topics": []
-    },
-    {
-      "id": "28177bdb37fbff79",
-      "category": "finance",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-27T19:16:26.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 17,
-      "topics": []
-    },
-    {
-      "id": "3ce9867f23fe7e44",
-      "category": "ai",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
-      "sourceCountry": "United States",
-      "sourceType": "news",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 15.4,
-      "topics": []
-    },
-    {
-      "id": "24bc319289996631",
-      "category": "finance",
-      "title": "Record rush to court before no-fault evictions ended",
-      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
-      "source": "BBC Business",
-      "sourceCountry": "United Kingdom",
-      "sourceType": "news",
-      "publishedAt": "2026-12-27T08:03:38.000Z",
-      "fetchedAt": "2026-12-28T07:16:09.249Z",
-      "score": 14.2,
       "topics": []
     }
   ]
