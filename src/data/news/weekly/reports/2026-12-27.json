@@ -1,0 +1,129 @@
+{
+  "generatedAt": "2026-12-29T01:37:15.066Z",
+  "periodStart": "2026-12-21",
+  "periodEnd": "2026-12-27",
+  "archiveDates": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "model": "gpt-5.6-luna",
+  "itemCount": 22,
+  "content": "# 本周信号\n\n本期覆盖 2026-12-21 至 2026-12-27 的七个公开归档日。技术信号集中在 agent routing、推理框架版本、rack-scale memory、KV 前缀复用、长上下文并行、VLM token 复用、Ascend speculative decoding 与多模态 disaggregation；同时观察 AI 融资治理、芯片出口、网络安全和地区安全。以下区分报道事实与综合判断。\n\n## AI\n\n- 报道事实：[Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes)介绍面向 agent 的可运行路由 recipes；[v1.4.0rc8](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8)、[v1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)、[v0.36.0rc2](https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2)和 [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)是推理框架发布条目。综合判断：serving 栈继续通过版本化组件和路由层把模型、硬件与请求调度连接起来。\n- 报道事实：[StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains](https://arxiv.org/abs/2612.35240v1)研究 rack-scale memory pooling；[FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving](https://arxiv.org/abs/2612.34721v1)研究分离式稀疏 attention serving 的 prefix reuse。综合判断：显存与 KV 状态管理正在从单机优化扩展到机架级资源和跨阶段复用。\n- 报道事实：[GLM-5.4 on vLLM: Day-0 Support for Large Looped Model](https://vllm.ai/blog/2026-12-23-glm54-day0)记录 vLLM 对 GLM-5.4 的 Day-0 支持；[Exploiting Activation Sparsity in Amazon Ergo](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity)讨论 activation sparsity；[PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training](https://arxiv.org/abs/2612.40826v1)研究长上下文训练的 pipeline parallelism。综合判断：模型结构特性与并行策略越来越需要协同设计。\n- 报道事实：[TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](https://arxiv.org/abs/2612.40534v1)研究视觉 token 复用；[PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs](https://arxiv.org/abs/2612.40521v1)研究 Ascend NPU 上硬件 tile 对齐的 speculative decoding。综合判断：VLM 和 NPU 推理的优化边界都在向硬件感知的 token/解码调度移动。\n\n## 科技\n\n- 报道事实：[Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](https://blog.cloudflare.com/tepd-disaggregation/)讨论超越 prefill/decode 的多模态 LLM 分离；[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)讨论 agent 的实时安全监督。综合判断：系统扩展和运行时治理同时成为 AI 工程的基础设施问题。\n\n## 金融\n\n- 报道事实：[ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)记录 ECB 宏观审慎政策策略更新；[Minutes of the Money Market Committee meeting – December 2026](https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026)记录英国货币市场委员会会议纪要；[Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)](https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm)讨论 AI 与日本经济。综合判断：金融监管和央行对 AI/资本市场的讨论继续影响基础设施投资环境，但归档不足以推导具体企业融资成本。\n\n## 国际形势\n\n- 报道事实：[China vows measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo)报道中国对美国限制 AI 芯片出口法律的回应；[How AI is raising cybersecurity risks for digital banking](https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf)讨论 AI 对数字银行网络安全风险的影响；[Security Council recommends Catherine Pollard as Caretaker UN Secretary-General](https://news.un.org/feed/view/en/story/2026/12/1169042)记录安理会推荐临时秘书长；[Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire](https://www.bbc.co.uk/news/articles/cre33wvjq8qno)报道俄乌桥梁袭击升级；[Russia resumes strikes across Ukraine after ceasefire ends](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo)记录圣诞停火后袭击恢复。综合判断：芯片管制、网络安全、国际机构治理和地区安全共同构成 AI Infra 的外部约束，但本期归档不支持量化供应或部署冲击。\n\n## 跨板块观察\n\n1. 报道事实显示，推理系统同时在路由、KV/内存、并行、token 复用和 disaggregation 上推进；综合判断是，端到端系统边界正取代单个 kernel 成为主要优化对象。\n2. 报道事实显示，芯片出口回应与金融监管、网络安全风险在同一窗口出现；综合判断是，合规、资本和运营韧性将共同影响算力部署节奏，但不应把报道直接外推为确定的供给中断。\n\n## 下周观察清单\n\n- 核验 vLLM、TensorRT-LLM、SGLang 新版本的兼容矩阵、回归结果和实际 workload 条件。\n- 追踪 StarInfer、FolioKV、TokenBox 与 PlateauTree 的内存、带宽、并发和端到端延迟边界；当前归档没有统一横向基准。\n- 观察芯片出口限制是否出现实施细则，以及其对 GPU/NPU 采购、互联和显存配置的可验证影响。\n- 跟踪 AI 相关金融监管与安全事件是否进入官方文件；在证据不足时不量化资本开支或风险溢价。\n",
+  "sources": [
+    {
+      "title": "Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware",
+      "url": "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "v1.4.0rc8",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8",
+      "source": "TensorRT-LLM Releases"
+    },
+    {
+      "title": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "source": "SGLang Releases"
+    },
+    {
+      "title": "StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains",
+      "url": "https://arxiv.org/abs/2612.35240v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving",
+      "url": "https://arxiv.org/abs/2612.34721v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "Exploiting Activation Sparsity in Amazon Ergo",
+      "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "source": "vLLM Blog"
+    },
+    {
+      "title": "v0.36.0rc2",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+      "source": "vLLM Releases"
+    },
+    {
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "vLLM Releases"
+    },
+    {
+      "title": "PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training",
+      "url": "https://arxiv.org/abs/2612.40826v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving",
+      "url": "https://arxiv.org/abs/2612.40534v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+      "url": "https://arxiv.org/abs/2612.40521v1",
+      "source": "arXiv Distributed Systems"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Engineering"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind"
+    },
+    {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Minutes of the Money Market Committee meeting – December 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "source": "BBC World"
+    },
+    {
+      "title": "How AI is raising cybersecurity risks for digital banking",
+      "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source": "UN News"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+      "source": "BBC World"
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "source": "BBC World"
+    }
+  ]
+}
