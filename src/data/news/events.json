@@ -1,9 +1,9 @@
 {
   "version": "news-events/1",
   "coverage": {
-    "dailyCollectedAt": "2027-01-01T22:24:35.518Z",
-    "releasesCollectedAt": "2027-01-01T22:25:06.594Z",
-    "libraryCollectedAt": "2027-01-01T22:24:35.518Z",
+    "dailyCollectedAt": "2027-01-02T06:58:00.958Z",
+    "releasesCollectedAt": "2027-01-02T06:58:28.087Z",
+    "libraryCollectedAt": "2027-01-02T06:58:00.958Z",
     "archiveDates": [
       "2026-09-03",
       "2026-09-04",
@@ -124,13 +124,20 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "missingArchiveDates": [
       "2026-12-03"
     ],
     "failedSources": [
-      "Buenos Aires Times"
+      "Buenos Aires Times",
+      "FlashInfer Releases",
+      "SGLang Releases",
+      "TensorRT-LLM Releases",
+      "Transformers Releases",
+      "Triton Releases",
+      "vLLM Releases"
     ],
     "invalidItems": 30
   },
@@ -806,5 +813,5 @@
       ]
     }
   ],
-  "fingerprint": "25d630e898e598531c1a266bee139387469ede005a9c5be693e929b65bb08599"
+  "fingerprint": "6fa42472539a13fd796595d9df2c73c4333b88fe04c884976712d6d72f7f6f70"
 }
